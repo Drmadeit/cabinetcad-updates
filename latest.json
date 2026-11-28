@@ -1,11 +1,11 @@
 {
-  "version": "0.5.28",
-  "notes": "Drawer bases: three drawers\nA drawer base is three drawers at every width now (typed DB26.25, DB36, and the ready-made DB24). With four in a face-frame base the middle two fronts came out 6-15/16\", too short for a shaker pocket by your 3\" panel rule, so they were plain slabs between two shakers. Want four? Change the drawers in the cabinet's inside.\nOn a phone the dark bar with the pages now runs the full width.",
-  "pub_date": "2026-11-28T21:28:02.138Z",
+  "version": "0.5.29",
+  "notes": "A tidy top bar on the phone\nOn a phone the top bar is three short rows: File, Edit, View, Help with Undo and Redo across from them; the job's name; and one full-width button with the page you're on. Tap it and the ten pages open as even buttons, two across (five across sideways); pick one and it folds away.\nThe web version tells you when a newer version is up (\"CabinetCAD 0.5.30 is ready\", Update now), so a phone never sits on an old copy.",
+  "pub_date": "2026-11-28T21:33:45.607Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDlpUkw0R0Zub1FFbHVkcmpQaU02VWN4aFc3dEREVGVjMmdFUUpwcVpCdlR0YkhZdEE2QmtRZHNyU2V6OFJyT29wanF5RTNQRXVuNWN3T0dkL1A3ZWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTAxMjgwCWZpbGU6Q2FiaW5ldENBRF8wLjUuMjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4yOAprT0lVVkswZXcwZXc3b0VUZ28wZ0h3SkpGbWhYS3NXdG84NEdqUUZ0MHVqVzJvRHdmTUFVcXRBcFZLZ0tXdVg5Q21HUThVbEJlSDNsWDRSY25yZi9BQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.28_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDZMNWNsaFZmZXhrNkV5VGJDZDU0WE8rbmRlOUJrWTBVTWU5S3dtb0Q3TWNLbmd5TmJkdGdJK3owZVMxME8yUE9TWDFJS3dxa3Fub25TVGdwQXFvV0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTAxNjI0CWZpbGU6Q2FiaW5ldENBRF8wLjUuMjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4yOQpWQmJzcUJSMlIwZldBbm5Na0Fkb2lWS3FYenRUWHlHWmlyZFNvcDEzbTk3ZENNNEQ0SlN3cGlib1ZmdFhsZVBqSGFKejk5OTlZU2I0ZVM0Wm5tbkJCQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.29_x64-setup.exe"
     }
   }
 }
