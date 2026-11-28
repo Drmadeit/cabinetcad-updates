@@ -1,11 +1,11 @@
 {
-  "version": "0.5.29",
-  "notes": "A tidy top bar on the phone\nOn a phone the top bar is three short rows: File, Edit, View, Help with Undo and Redo across from them; the job's name; and one full-width button with the page you're on. Tap it and the ten pages open as even buttons, two across (five across sideways); pick one and it folds away.\nThe web version tells you when a newer version is up (\"CabinetCAD 0.5.30 is ready\", Update now), so a phone never sits on an old copy.",
-  "pub_date": "2026-11-28T21:33:45.607Z",
+  "version": "0.5.30",
+  "notes": "Type a code in the cabinet's name\nType a code into a cabinet's name box (DB26.325, W3036, SB33) and press Enter: it asks to make that cabinet into it, in the same spot (OK), or just name it (Cancel). One Undo puts it back.\nOn a phone or tablet the cabinet list and the cabinet's panel can't be slid away by accident any more; they're always there, one under the other.",
+  "pub_date": "2026-11-28T21:40:32.161Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDZMNWNsaFZmZXhrNkV5VGJDZDU0WE8rbmRlOUJrWTBVTWU5S3dtb0Q3TWNLbmd5TmJkdGdJK3owZVMxME8yUE9TWDFJS3dxa3Fub25TVGdwQXFvV0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTAxNjI0CWZpbGU6Q2FiaW5ldENBRF8wLjUuMjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4yOQpWQmJzcUJSMlIwZldBbm5Na0Fkb2lWS3FYenRUWHlHWmlyZFNvcDEzbTk3ZENNNEQ0SlN3cGlib1ZmdFhsZVBqSGFKejk5OTlZU2I0ZVM0Wm5tbkJCQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.29_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9KVndaV0x2RmI3cnlNaGFTVkhqVkhNMytyOEpNNmpiS1VRWE1jZGhucGRGKzNDc3laTFBONHVkdHcxQ3VtczVsTTl6WDBjNEwzRWZtMHR6WkQ0d2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTAyMDMwCWZpbGU6Q2FiaW5ldENBRF8wLjUuMzBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4zMApTYnhyQ2UrOW5RME5tODU2T0RFTHRmZUdXTDE5RlJNTGxrSVpYcllqV1Q1dTVlTktxZ2piOWNuWExXbnNIQjR1Z0poTFZ2c2NEdm8zS2VnZTQvT3dDQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.30_x64-setup.exe"
     }
   }
 }
