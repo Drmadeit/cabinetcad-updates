@@ -1,11 +1,11 @@
 {
-  "version": "0.5.24",
-  "notes": "Onsrud and Whiteside bits\nMachine setup › My bits › Add from the catalog now has Onsrud (60-100MC Marathon compressions, 1/4\", 3/8\", 1/2\") and Whiteside (2+2 compressions UD2102, UD4122, UD5122, UD5162) beside Amana. Sizes are from the makers' own pages. Neither publishes feeds with the bit, so type your feeds before the bit can be used.",
-  "pub_date": "2026-11-28T20:33:01.575Z",
+  "version": "0.5.25",
+  "notes": "Pull sizes by a table\nJob settings › Pulls and knobs › Pull size › by a table: for designers who size pulls by the drawer: narrow fronts (under 18\") a 5\", middle ones a 7-9/16\", wide ones (over 30\") a 12-5/8\". Every number in the table is a setting. Your way (one 128 mm pull everywhere) is still the default.",
+  "pub_date": "2026-11-28T20:59:39.449Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDQyWTdveGI1QXhVdlA3MTJlRWJPZ2VTdnVSOVpZTmF5d2JJQTJ5RFJpUlluRGhOMjJhN25GY1RjaFNZWEwrN2FVRmw5V3lLekg4b0FKWDY5VmhMTEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk3OTgwCWZpbGU6Q2FiaW5ldENBRF8wLjUuMjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4yNApXVlZkbE9iNVlCODBncmprVDN4Z3QxWHdqK1FWQnlJMEtZRXkzejBHVm9OVlplTEtYRmtSeTFKSHA4SXIwNmdXdzlzY0UvSEVWQU1peVZIaWU1Z2ZCdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.24_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDMzeGU1YlZrUzM0NmRSeWl6MkE2VndydURWOGRuZjNsYVRZUnpqOGoyVHRsUVRKMWFGejRBVVJMaEl4UVJPY2luOXcwVHVFcVZiS3Y2a2xMajZCa2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk5NTc4CWZpbGU6Q2FiaW5ldENBRF8wLjUuMjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4yNQppMThsODB5MmwzRVhxb21oc0dHak9TdWVybm9MdGpIRUFxek1iOHh0bXpMYzJmQ2FvQzZ3R2VxVzRRNWYxc0duaFUwWGx5M3V3WXE3ZlpEaEdlS2NBQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.25_x64-setup.exe"
     }
   }
 }

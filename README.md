@@ -1,11 +1,11 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.5.24 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.5.24_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.5.25 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.5.25_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.5.24: Onsrud and Whiteside bits
+What's new in 0.5.25: Pull sizes by a table
 
-- Machine setup › My bits › Add from the catalog now has Onsrud (60-100MC Marathon compressions, 1/4", 3/8", 1/2") and Whiteside (2+2 compressions UD2102, UD4122, UD5122, UD5162) beside Amana. Sizes are from the makers' own pages. Neither publishes feeds with the bit, so type your feeds before the bit can be used.
+- Job settings › Pulls and knobs › Pull size › by a table: for designers who size pulls by the drawer: narrow fronts (under 18") a 5", middle ones a 7-9/16", wide ones (over 30") a 12-5/8". Every number in the table is a setting. Your way (one 128 mm pull everywhere) is still the default.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
