@@ -1,11 +1,11 @@
 {
-  "version": "0.5.36",
-  "notes": "Make it a: type a code by the drawing\nUnder the cabinet's drawing: \"Make it a\" with a box for a code. Type W2436, DB18, SB33, W3624-24 (36 wide, 24 tall, 24 deep) or microwave base 24, see what it makes, press Enter, and the cabinet becomes it in its own spot. Just a cabinet opens with the cursor already in the box.",
-  "pub_date": "2026-11-28T23:20:07.768Z",
+  "version": "0.5.37",
+  "notes": "Menus fit the phone\nOn a phone, File, Edit, View and Help open from the left edge, as wide as the screen. Help's list was cut off on the left.",
+  "pub_date": "2026-11-28T23:23:06.568Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDZXS3Q3MUxYdEdubGNIckYwMVdUanp5NS9kQTFQN3E0Ynlkc0xZSEwzVEtKTFNUWVdZNlVsQjdoa3VYSzMvZG0ydU1ySlczUW91cWxaa2RiU2NpU3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTA4MDA2CWZpbGU6Q2FiaW5ldENBRF8wLjUuMzZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4zNgp4VDZ3TGtLak9Jd3RNeGsvNmhhL041Ym9vaHFDK09IZVp1LzdjZFUxdTc2dCtzUjEyMk1xWS9aKzBwY3M2WXZhV2lJcGhJMXFmWGQ1TmQrMmE2Vm5BUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.36_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFtclRHcWs1VVY1YTZGRysvZ2VxSlBnTGJVWTVrNEt1RDhTT3MwaXJkYWZ3UXVHaG1WbHUxeVVPZllwV29sNDlNbkd0WUpNdTUrQkFQNVo0MDEwSXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTA4MTg1CWZpbGU6Q2FiaW5ldENBRF8wLjUuMzdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4zNwpFS01qejJtN0NmWnRCTlJIakZhOTJqK0dWY2VjQy91MTlpTVZ2dFpiSjRUOCs3bGgxZDlVcU53cnpEaExNU2tTRE1OY3lqeUFBaXpmSGF0byswNjRCQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.37_x64-setup.exe"
     }
   }
 }
