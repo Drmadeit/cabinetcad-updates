@@ -1,11 +1,11 @@
 {
-  "version": "0.5.23",
-  "notes": "Lazy susan doors meet at the corner\nA lazy susan's two doors are now the same width and meet tight at the inside corner, like your J&K LS36: the folding door runs to the corner and the other butts against its back. On an LS36 they're 11-1/8\" each (they were 11\" and 11-3/4\" with a 1/8\" gap). The old way is still a choice: Corner cabinet settings › Corner doors.",
-  "pub_date": "2026-11-28T20:27:56.892Z",
+  "version": "0.5.24",
+  "notes": "Onsrud and Whiteside bits\nMachine setup › My bits › Add from the catalog now has Onsrud (60-100MC Marathon compressions, 1/4\", 3/8\", 1/2\") and Whiteside (2+2 compressions UD2102, UD4122, UD5122, UD5162) beside Amana. Sizes are from the makers' own pages. Neither publishes feeds with the bit, so type your feeds before the bit can be used.",
+  "pub_date": "2026-11-28T20:33:01.575Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlEa1ZnMVJtc1lmTWlhbDZWNXZBT0NDT1VYWWJMQ0JGVTlVTjF0NW8yL09OVUJNV05ESUpidWNzd2xEZ2QvcEppYTdQTWFnV2tneE5zU29La2pXSndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk3Njc1CWZpbGU6Q2FiaW5ldENBRF8wLjUuMjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4yMwpYN3Znb0JNWmVBMlFjUVA4WDlmQXIxdzk1MENaQklSUlJzWWRCN3d1NlN4UEIxZnhMS2dpV0JON3FoZXp6NUl3cjZGRzROTjZFWW5iayt2Y1NtTVpEdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.23_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDQyWTdveGI1QXhVdlA3MTJlRWJPZ2VTdnVSOVpZTmF5d2JJQTJ5RFJpUlluRGhOMjJhN25GY1RjaFNZWEwrN2FVRmw5V3lLekg4b0FKWDY5VmhMTEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk3OTgwCWZpbGU6Q2FiaW5ldENBRF8wLjUuMjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4yNApXVlZkbE9iNVlCODBncmprVDN4Z3QxWHdqK1FWQnlJMEtZRXkzejBHVm9OVlplTEtYRmtSeTFKSHA4SXIwNmdXdzlzY0UvSEVWQU1peVZIaWU1Z2ZCdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.24_x64-setup.exe"
     }
   }
 }
