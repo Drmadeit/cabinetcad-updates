@@ -1,11 +1,11 @@
 {
-  "version": "0.5.31",
-  "notes": "Side panels say what they are\nA slid-away side panel's tab now says what it is: \"Cabinet list\" on the left (every cabinet in the job), and the picked cabinet's name with \"settings\" on the right (\"B24 settings\"). They were \"Cabinets\" and \"Cabinet\".",
-  "pub_date": "2026-11-28T21:43:32.016Z",
+  "version": "0.5.32",
+  "notes": "One part at a time on the phone\nOn a phone, three buttons along the bottom of Design: Cabinet list, Drawing, Settings. Each shows just that part, instead of one very long page. Tapping a cabinet in the list opens its settings.\nOn a tablet: the drawing across the top, the cabinet list and the settings side by side under it.\nOn a phone the top bar stays put while you scroll, and the File / Edit / View lists, the CNC page's checks, the purchase list and pop-ups all fit the screen.",
+  "pub_date": "2026-11-28T22:10:34.871Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDl4ZmcyREVjTmhjU3laRzNLM0RaN1R2eDZLL05oQnJxa3VhREc1T0hDckFkbnB0VVlLU1VvNTZxR294aTF3eDBuQjBQRGQvYm9MMEFSK0xVWUd1RkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTAyMjEwCWZpbGU6Q2FiaW5ldENBRF8wLjUuMzFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4zMQpGdlI1R2NweE16bkQ3Ky95am5NeVlaYUJMN25NMUhSeEY1cllEcDZmekwwRzAvSnY5SjJtN1hJaHdON0FSc1VSazVjRmdEYzFick4rS3lFdW9zbE1CUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.31_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDZaVTlsYXR1c0J0TjN4Unl4RVl3REl6clB3ZDhKWnZQQURvZXZpaTM2dUFsZ1ZWMFpxaUM0SE00b0VHZmY5YURtaklqZjJIR0RxaVFLTVNBdS8vS2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTAzODMzCWZpbGU6Q2FiaW5ldENBRF8wLjUuMzJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4zMgo5TDF5MTluNmZnaEROWTRGU1FYY2dhWmpySVB1K0JXYjJmUnVpbUluRW56SXdOZERVVW95U0VtbVBuZVdTYU42UzJiSmhtSmtLTEZzN0d5UnNtMnFEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.32_x64-setup.exe"
     }
   }
 }
