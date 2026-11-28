@@ -1,11 +1,11 @@
 {
-  "version": "0.5.38",
-  "notes": "Tidy under the drawing\nUnder the cabinet's drawing: its name as a heading, then Make it a, then Width, Height and Depth side by side in one even row. The look button moved to the top corner so it doesn't cover Depth.",
-  "pub_date": "2026-11-28T23:46:26.176Z",
+  "version": "0.5.39",
+  "notes": "Hood builder and Sketchpad up top\nThe page buttons: Home, Design, Cut list, Drawings, CNC, Hood builder, Sketchpad, Job settings, Assistant, Community. Hood builder opens the job's hood (or asks: a new one or one you saved?); Sketchpad opens 3D, where New block starts a shape.\nPurchase list and History moved to the View menu.",
+  "pub_date": "2026-11-28T23:51:22.962Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFqd1NEM1FXakFlbzh2Vko3MmVKYWxlN3FmUVgwUkRCY2orRkF6WG9VbDRVcitKTk1sbDk5dnV6SFJlZDU3c0F5azlzTldpeThaeDNGblZ1aytrUGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTA5NTg0CWZpbGU6Q2FiaW5ldENBRF8wLjUuMzhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4zOApQSUUyQUZEdHVRQ010MUNPRlBqMFYxWjBDL2dlUWx4cUxPZndYWlgveW50bnRMRUVlam5VL1VwSlRVNklEb3VNanFCRVN2QkhUV1hnMHRkUWx3dGVDdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.38_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNjUzR5cStuRjcvSDNpWlU4RDFQd3F5VkVqaGROU1VtT1g3bTFFVHdXcDlJSTJwc3l1M3M2RXRNamMyK2FLS3hlcTdodEZMODRLaFJIT092THhBMnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTA5ODgxCWZpbGU6Q2FiaW5ldENBRF8wLjUuMzlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4zOQo5SWpHR1ErazdaSEFTNVJoMUtyTFI4cHVBUWtxRWtJMWxVM2wxK0Y4cDlvVUcrUVdqUHNhblBTUGpFcWpuMm9CV0k1WmZNaE1hZmI2dUpDS3NNWUlEZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.39_x64-setup.exe"
     }
   }
 }
