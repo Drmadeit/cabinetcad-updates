@@ -1,11 +1,11 @@
 {
-  "version": "0.5.21",
-  "notes": "Sharp corners with the V-bit\nCarving with the V-bit: every corner comes out sharp. At each turn the bit goes out along the corner's 45° line, rising, so its sloped side cuts the corner to a point and nothing past the groove's edges. A straight bit never does this. Air-cut the first one.",
-  "pub_date": "2026-11-28T18:49:15.371Z",
+  "version": "0.5.22",
+  "notes": "Pull holes drilled on the CNC\nJob settings › Pulls and knobs › Drill the pull and knob holes on the CNC: each door and drawer front's holes, where the pulls already go, drilled through with the fronts. Off to start, so nothing changes until you turn it on. Set the hole size for your screws (5 mm to start); air-cut the first sheet.",
+  "pub_date": "2026-11-28T19:15:32.346Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHpSZnVhRVJ2RXFhSFlJcmRCaktsOFZTc3RpZ0JyWElDYzJmNWRRWUNKWkc5V2RtSXdqcG8zYWVXZjFSSFhZRTVSL2xycHJDNGhuVWdyYm9JL1lINmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODkxNzU0CWZpbGU6Q2FiaW5ldENBRF8wLjUuMjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4yMQpYOHl4UFphRmE0US85UnN2S2xrWGRVa0JLdHVEa2NwbEIxK2JYT0lOZEhVYWZkL0xid0tBK201Vi9nYnhwbzc3ZmszV3AzUEZGQVltTkYybi9HMzJBZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.21_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDluSzhOYlFsVFdrcnVEUUNxQ09oaDd4RnFlN3lKTjFhNG1SRThwUE1lWVFiNFhRSlo0eGN0MkVMR1JoUElrZTlZcjRGWFpkWk5BWDZMMmtkME5OeFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODkzMzMwCWZpbGU6Q2FiaW5ldENBRF8wLjUuMjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4yMgp2dFFROWdVbUNRQjJObndtNnRjTXVaUXNuUjBnVGlTZjVPdDkwejAzT2NUS1ZvY0xLWGVUWEsyK2hvK1R1RTBoV0FnRXJmSXJxRWZWNVBEcDFBR3hBdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.22_x64-setup.exe"
     }
   }
 }
