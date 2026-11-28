@@ -1,11 +1,11 @@
 {
-  "version": "0.5.10",
-  "notes": "Report a problem\nHelp › Report a problem: write what happened and what you expected, and it opens your email with the report filled in and addressed. Tick Include this job to save a copy to attach.",
-  "pub_date": "2026-11-28T13:34:36.170Z",
+  "version": "0.5.11",
+  "notes": "Report a problem or suggest a feature\nHelp › Report a problem or suggest a feature: pick a bug or an idea, write it, and your email opens with it filled in and addressed.",
+  "pub_date": "2026-11-28T13:38:20.144Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHkvUHNad1dTMC9walNtZjBxbC81WUNRSW5oeS9oVHAzU3lZR040cTgxb2tZSGt5NTdtSjFac0xXZy94ekxPZVB3MGZ2R1BnWGdid0pNSGJkWkJFS1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODcyODc0CWZpbGU6Q2FiaW5ldENBRF8wLjUuMTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4xMAo2YitmdWlYMUNOSnRxN1o3YzNkdytjdjdlSWk1aDR6YXZqN1lteFVHZ3BGZDB4MElDZXAwakFIV09KMVlMODJnSXZvbDV6NlRuYk1ncVd1blI4OWVCdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.10_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDBGUjdjWUVwTmdCcDZtMG11UXVHMkpNVUFtb0ZpWmlqeGNjWksvczVhS2VjbDNXL2xadFFpazFXWHRKSWd6Vnp6RWQwRmxVVUYxQ0dLeE95N3VkNlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODczMDk4CWZpbGU6Q2FiaW5ldENBRF8wLjUuMTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4xMQpBQlVCNFZpaWd5cVJXL21IM0J1WDdaZnFadzh5dkJ6Y1pqN2ZVT1d3RWlhbVVlek1NY01NMWIxSVdnSEFobFFRdFVnbnBvdTdJaSticHg4RGRuR1lDdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.11_x64-setup.exe"
     }
   }
 }
