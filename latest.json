@@ -1,11 +1,11 @@
 {
-  "version": "0.5.25",
-  "notes": "Pull sizes by a table\nJob settings › Pulls and knobs › Pull size › by a table: for designers who size pulls by the drawer: narrow fronts (under 18\") a 5\", middle ones a 7-9/16\", wide ones (over 30\") a 12-5/8\". Every number in the table is a setting. Your way (one 128 mm pull everywhere) is still the default.",
-  "pub_date": "2026-11-28T20:59:39.449Z",
+  "version": "0.5.26",
+  "notes": "Pull drilling layout for the jig\nPurchase list › Pull and knob drilling: every front with a pull or knob, one row per jig setup (same size, same holes; a left and right door share a row, flip the jig). Each row says where to set it: \"10-5/16\" over, 3\" up; the other hole 128 mm up\", or for a drawer \"centered across, 3-1/2\" up; 128 mm centers\". It prints with the purchase list.",
+  "pub_date": "2026-11-28T21:02:24.056Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDMzeGU1YlZrUzM0NmRSeWl6MkE2VndydURWOGRuZjNsYVRZUnpqOGoyVHRsUVRKMWFGejRBVVJMaEl4UVJPY2luOXcwVHVFcVZiS3Y2a2xMajZCa2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk5NTc4CWZpbGU6Q2FiaW5ldENBRF8wLjUuMjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4yNQppMThsODB5MmwzRVhxb21oc0dHak9TdWVybm9MdGpIRUFxek1iOHh0bXpMYzJmQ2FvQzZ3R2VxVzRRNWYxc0duaFUwWGx5M3V3WXE3ZlpEaEdlS2NBQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.25_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFJcFNoS3VKbFVIdGxGOURvSUFwUlZ0bmNnSmp6VUF3bkxXWFE4STBsRVM0UExmc3VIUk5vdmxSNCtKdGF4bWdHVm5WK0JkS1o1VENtMzE0TWdtNXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk5NzQyCWZpbGU6Q2FiaW5ldENBRF8wLjUuMjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4yNgpjY1V5aThvd1NZcnpBNDBpb29aS0RTaytJT2gzNVp5QW16VUd4S3R1RUpZbkgyVWlDVkJaZVpySlBLMjRVU3R6QW13UTNyOWZkcnV2U1Z4Qjk5RTJEUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.26_x64-setup.exe"
     }
   }
 }
