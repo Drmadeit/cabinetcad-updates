@@ -1,11 +1,11 @@
 {
-  "version": "0.5.12",
-  "notes": "5x10 machines\nA 5x10 machine: set its table travel in Edit › Machine setup › Machine, and if it's loaded with 5x10 sheets, set the sheet size there too (60\" × 120\"). Left at 0, each material's own 4x8 sheet is used, as before.",
-  "pub_date": "2026-11-28T13:48:41.664Z",
+  "version": "0.5.13",
+  "notes": "Carving, and a notice for testers\nCarving: right-click a loose panel › Carve on it. Text, a rectangle or circle outline, or a pocket, centered or where you say, with any carving bit in your rack. A picture shows the panel as it'll come out, and it goes to the CNC. Air-cut the first one.\nTesters see a short notice the first time the app opens: set up your own machine, air-cut every new program, check the cut list. Help › About this test version shows it again.",
+  "pub_date": "2026-11-28T14:38:38.085Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDlhUGV0OGdrdnFhNkNKVXpsQ1RXc1o0bVhlaU1OaHJZU0dQWHlId2dSMTBCRDlOejVaMkprWDdmMUhnMWJkeVRBRFA3R1UvcGJsV0FtN3RPSVkraHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODczNzIwCWZpbGU6Q2FiaW5ldENBRF8wLjUuMTJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4xMgpucDJlSVVxVFFidjJMTDNvWFhXOGdWOExJWDk3bG9hZzRPNVFJdmNNc3lzb0I2dFM4enkxTjhnbm1OWlZIa2NzSlI2VWwvV2xodUlRQTZPNENQZDlEQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.12_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCsrcjhpS3Q4TkhlL2o2NG1EY0RZQ2VRWEVRWUQvWUJFV1B6S3RRUXhsWkFSZmR6bmtiZ1lYemU5dVhpQVBZUEozTEo1Z3FGc3krZkdCMnZDdDhQOVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc2NzE2CWZpbGU6Q2FiaW5ldENBRF8wLjUuMTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4xMwp1VG5Hb00rOEVGdmtVRW5uQ1I3UjQwd2NmdG02UXZwR1UrYXFWK1k5Y0NYN25sOFdIU2RPQXlDdDBsZjlGRnp1SXZEWW1odnV1MEVqMXlyTnAzSzREQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.13_x64-setup.exe"
     }
   }
 }
