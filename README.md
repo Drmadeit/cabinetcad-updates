@@ -1,13 +1,11 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.5.35 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.5.35_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.5.36 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.5.36_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.5.35: Size boxes under the drawing, whole drawer boxes
+What's new in 0.5.36: Make it a: type a code by the drawing
 
-- Width, Height and Depth boxes right under the cabinet's drawing: type the size there.
-- A rounded size says so in your words ("You typed 24-37/64". We get it, you're trying to be precise, but we're rounding it to the nearest 1/16"...") with a Change it button that opens the setting.
-- The drawing shows the whole drawer box (both sides, front, back and bottom). Before, only one side was drawn, floating inside the cabinet. The cut list and CNC programs are unchanged.
+- Under the cabinet's drawing: "Make it a" with a box for a code. Type W2436, DB18, SB33, W3624-24 (36 wide, 24 tall, 24 deep) or microwave base 24, see what it makes, press Enter, and the cabinet becomes it in its own spot. Just a cabinet opens with the cursor already in the box.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.

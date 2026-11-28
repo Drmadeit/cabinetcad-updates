@@ -1,11 +1,11 @@
 {
-  "version": "0.5.35",
-  "notes": "Size boxes under the drawing, whole drawer boxes\nWidth, Height and Depth boxes right under the cabinet's drawing: type the size there.\nA rounded size says so in your words (\"You typed 24-37/64\". We get it, you're trying to be precise, but we're rounding it to the nearest 1/16\"...\") with a Change it button that opens the setting.\nThe drawing shows the whole drawer box (both sides, front, back and bottom). Before, only one side was drawn, floating inside the cabinet. The cut list and CNC programs are unchanged.",
-  "pub_date": "2026-11-28T22:28:22.102Z",
+  "version": "0.5.36",
+  "notes": "Make it a: type a code by the drawing\nUnder the cabinet's drawing: \"Make it a\" with a box for a code. Type W2436, DB18, SB33, W3624-24 (36 wide, 24 tall, 24 deep) or microwave base 24, see what it makes, press Enter, and the cabinet becomes it in its own spot. Just a cabinet opens with the cursor already in the box.",
+  "pub_date": "2026-11-28T23:20:07.768Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9HRHpqeCt2S0taU1ZoakhLQXlZcWNwWThUeVZUN2F3QUN1eEF2c2J6Z1VlVTdCU243MFF3NmlZTVd0QVZMN1pNYWNkdEcvVHBYNmo2RnFLbXVBN0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTA0OTAwCWZpbGU6Q2FiaW5ldENBRF8wLjUuMzVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4zNQpOYXBHM2tjeGRqeHdWc2o3bHo3SjFpNWhxRjErZTQvSG04TUZxY0R2RnhTcnJVbERFUktFRkZ4TDUydUNFd2lrcGs1bEladVcycmIvOG5XUzJ3K2lDQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.35_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDZXS3Q3MUxYdEdubGNIckYwMVdUanp5NS9kQTFQN3E0Ynlkc0xZSEwzVEtKTFNUWVdZNlVsQjdoa3VYSzMvZG0ydU1ySlczUW91cWxaa2RiU2NpU3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTA4MDA2CWZpbGU6Q2FiaW5ldENBRF8wLjUuMzZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4zNgp4VDZ3TGtLak9Jd3RNeGsvNmhhL041Ym9vaHFDK09IZVp1LzdjZFUxdTc2dCtzUjEyMk1xWS9aKzBwY3M2WXZhV2lJcGhJMXFmWGQ1TmQrMmE2Vm5BUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.36_x64-setup.exe"
     }
   }
 }
