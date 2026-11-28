@@ -1,0 +1,1 @@
+import{o as e}from"./index-nEIcGlk5.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
