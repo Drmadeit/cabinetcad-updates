@@ -1,11 +1,11 @@
 {
-  "version": "0.5.32",
-  "notes": "One part at a time on the phone\nOn a phone, three buttons along the bottom of Design: Cabinet list, Drawing, Settings. Each shows just that part, instead of one very long page. Tapping a cabinet in the list opens its settings.\nOn a tablet: the drawing across the top, the cabinet list and the settings side by side under it.\nOn a phone the top bar stays put while you scroll, and the File / Edit / View lists, the CNC page's checks, the purchase list and pop-ups all fit the screen.",
-  "pub_date": "2026-11-28T22:10:34.871Z",
+  "version": "0.5.33",
+  "notes": "Nobody cuts 1/128\"\nA size typed finer than 1/64\" (DB26.325, or 26.325 in a Width box) is rounded to the nearest 1/64\" (26-21/64\"), and the screen tells you so, in shop talk: \"Hey f@#% face, 26.325\"? You're being wayyy too much right now...\". View › Shop talk turns it plain for testers or customers. Millimeters stay as typed.",
+  "pub_date": "2026-11-28T22:16:39.894Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDZaVTlsYXR1c0J0TjN4Unl4RVl3REl6clB3ZDhKWnZQQURvZXZpaTM2dUFsZ1ZWMFpxaUM0SE00b0VHZmY5YURtaklqZjJIR0RxaVFLTVNBdS8vS2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTAzODMzCWZpbGU6Q2FiaW5ldENBRF8wLjUuMzJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4zMgo5TDF5MTluNmZnaEROWTRGU1FYY2dhWmpySVB1K0JXYjJmUnVpbUluRW56SXdOZERVVW95U0VtbVBuZVdTYU42UzJiSmhtSmtLTEZzN0d5UnNtMnFEQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.32_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDExb1hsN0xaN3ErUE5zKzBJSHkrODdZajdNYTZpYlJmeDVGWEc5OERBakZEbVBCUnJPSGNlR3hDUTVoN1oybUhPSUZPUW1EN0ZlYm8ra04wNUN2RFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTA0MTk4CWZpbGU6Q2FiaW5ldENBRF8wLjUuMzNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4zMwowR1RaaHlEWXM5YVhOdnVjcU5aQU84ajVuamlMQWFQRzZxUmlCQ2pIY3ZUMjJZdVVUdmJKS3lMeklsbGgwajVHS1RoU204cVQrQk11ZUN0VU5sZHpEUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.33_x64-setup.exe"
     }
   }
 }
