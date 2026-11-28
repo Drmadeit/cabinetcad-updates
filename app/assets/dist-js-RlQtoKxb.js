@@ -1,0 +1,1 @@
+import{o as e}from"./index-CL_kMOIA.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
