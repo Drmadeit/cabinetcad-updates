@@ -1,1 +1,0 @@
-import{o as e}from"./index-Cw81xMn_.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
