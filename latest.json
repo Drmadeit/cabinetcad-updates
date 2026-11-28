@@ -1,11 +1,11 @@
 {
-  "version": "0.5.9",
-  "notes": "Updates from the downloads page\nFrom this version on, CabinetCAD checks your downloads page when it opens and offers each new version with one click (Update now).",
-  "pub_date": "2026-11-28T13:19:46.230Z",
+  "version": "0.5.10",
+  "notes": "Report a problem\nHelp › Report a problem: write what happened and what you expected, and it opens your email with the report filled in and addressed. Tick Include this job to save a copy to attach.",
+  "pub_date": "2026-11-28T13:34:36.170Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRXWXFoZHNsTWgrczBUeE9BNGVvNU5UWC8vc2RkMmdNSWhleDhMNTI0eHhtenNnNEg2cG1rNG1HcDZkbjBvZG1pd3ZwZkhKZi90SVkzZGY2VFp4REE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODcxOTgyCWZpbGU6Q2FiaW5ldENBRF8wLjUuOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjkKWm93RGJWaEJhVTFPZlVVUlNWVnBlMnRkQ1h6R3YyVnRKM0lxZlZodlZRQVppcEFQNmJQV2IzRlB3UGlaSmxhK3dPbXhiekluQ25rYmk3dllxK2NtQ3c9PQo=",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHkvUHNad1dTMC9walNtZjBxbC81WUNRSW5oeS9oVHAzU3lZR040cTgxb2tZSGt5NTdtSjFac0xXZy94ekxPZVB3MGZ2R1BnWGdid0pNSGJkWkJFS1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODcyODc0CWZpbGU6Q2FiaW5ldENBRF8wLjUuMTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4xMAo2YitmdWlYMUNOSnRxN1o3YzNkdytjdjdlSWk1aDR6YXZqN1lteFVHZ3BGZDB4MElDZXAwakFIV09KMVlMODJnSXZvbDV6NlRuYk1ncVd1blI4OWVCdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.10_x64-setup.exe"
     }
   }
 }
