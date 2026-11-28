@@ -1,11 +1,11 @@
 {
-  "version": "0.5.16",
-  "notes": "Every program worked out in 3D\nEvery CNC program is now run over a 3D model of the sheet, with each bit's real shape, before it can go out. It's held if anything is cut into a part where it shouldn't be (a gouge in a door's frame, a pocket too deep), a pocket isn't cleared to its depth, or a part isn't cut free all the way round. The CNC page says where.",
-  "pub_date": "2026-11-28T16:44:48.756Z",
+  "version": "0.5.17",
+  "notes": "Watch it cut\nCNC page › open a sheet › Watch it cut (3D): the program played over the sheet, the wood taken away as each bit goes. Play, pause, step from one bit to the next, or drag to any point; tick 3D to turn the sheet with the mouse.",
+  "pub_date": "2026-11-28T17:05:50.004Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDlkbERPMjhWVTNEaXFPR0hzbEczK1kzVUh1Mm1JQ3A4Y2E4cVE2YmthUEx0OXI1V1JtYjhlTkhIeUo4RXlCTDZBdUhGcXBkaEJFK0t5d2pEb3FLTUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODg0Mjg3CWZpbGU6Q2FiaW5ldENBRF8wLjUuMTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4xNgp5NVU2ZWZqMndlRjZKZjIrTk1KYjg5RE9lSXp4VzdIT0NVRmRKeDcyZUNPTGRLR0N5TWk4MGg3T0xURWRLMlMxS1ZDaVRVM1ZKb3JNUkFzblgrNkNDZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.16_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdOSHNpZ2MwY2xDZDhiNVZ1MllyQ3JBNzZVdXVhS3FkeVUrbWROSlp6WE5YQ1JXQ0cxSXdmbjVOSkVVaTlWOWllZW4wSjZRVVNaRVVCQXVMSkcyUmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODg1NTQ4CWZpbGU6Q2FiaW5ldENBRF8wLjUuMTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4xNwpTMkRka21rTGtxWVBQSHY3cm96Zm10OWNvdllMZ3lnL25DR2s5Mm05L3JnOUFscWJqVzl6ZG9lOGw1OS9ZZEpuRU9KQVNlVThwdjNrdXN1UEZwdlZDUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.17_x64-setup.exe"
     }
   }
 }
