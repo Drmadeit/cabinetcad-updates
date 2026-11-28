@@ -1,11 +1,13 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.5.34 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.5.34_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.5.35 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.5.35_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.5.34: Cabinet sizes to the 1/16"
+What's new in 0.5.35: Size boxes under the drawing, whole drawer boxes
 
-- A cabinet's width, height or depth goes to the nearest 1/16" (DB26.325 is DB26-5/16), with the same shop talk. It's a setting: Ready-made cabinets › Cabinet sizes round to. Other lengths, like overlays and reveals, still read to 1/64".
+- Width, Height and Depth boxes right under the cabinet's drawing: type the size there.
+- A rounded size says so in your words ("You typed 24-37/64". We get it, you're trying to be precise, but we're rounding it to the nearest 1/16"...") with a Change it button that opens the setting.
+- The drawing shows the whole drawer box (both sides, front, back and bottom). Before, only one side was drawn, floating inside the cabinet. The cut list and CNC programs are unchanged.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.

@@ -1,11 +1,11 @@
 {
-  "version": "0.5.34",
-  "notes": "Cabinet sizes to the 1/16\"\nA cabinet's width, height or depth goes to the nearest 1/16\" (DB26.325 is DB26-5/16), with the same shop talk. It's a setting: Ready-made cabinets › Cabinet sizes round to. Other lengths, like overlays and reveals, still read to 1/64\".",
-  "pub_date": "2026-11-28T22:22:08.960Z",
+  "version": "0.5.35",
+  "notes": "Size boxes under the drawing, whole drawer boxes\nWidth, Height and Depth boxes right under the cabinet's drawing: type the size there.\nA rounded size says so in your words (\"You typed 24-37/64\". We get it, you're trying to be precise, but we're rounding it to the nearest 1/16\"...\") with a Change it button that opens the setting.\nThe drawing shows the whole drawer box (both sides, front, back and bottom). Before, only one side was drawn, floating inside the cabinet. The cut list and CNC programs are unchanged.",
+  "pub_date": "2026-11-28T22:28:22.102Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVHT2d3WkxjeUFkTTNGb2MwZ21pUTlpamFZUUJ0U01pZTNWUWtXMTlscUUzUkdKNzJQTUFXcWFtN1l1RDZQRmxrckd0dVdTaWtKM1FxMUtnVE5ZZmdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTA0NTI3CWZpbGU6Q2FiaW5ldENBRF8wLjUuMzRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4zNApaV3o3K1k1V2Z1bTFzemFIWE9pNjk1czd0UVovaGIvZ2JTU0lKV25oSmxObFJMZnRvN1dDcTdoQ1NIeGtRTlhnYndEMjE4Uk43dU96MG8yWG5XSFlCZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.34_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9HRHpqeCt2S0taU1ZoakhLQXlZcWNwWThUeVZUN2F3QUN1eEF2c2J6Z1VlVTdCU243MFF3NmlZTVd0QVZMN1pNYWNkdEcvVHBYNmo2RnFLbXVBN0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTA0OTAwCWZpbGU6Q2FiaW5ldENBRF8wLjUuMzVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4zNQpOYXBHM2tjeGRqeHdWc2o3bHo3SjFpNWhxRjErZTQvSG04TUZxY0R2RnhTcnJVbERFUktFRkZ4TDUydUNFd2lrcGs1bEladVcycmIvOG5XUzJ3K2lDQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.35_x64-setup.exe"
     }
   }
 }
