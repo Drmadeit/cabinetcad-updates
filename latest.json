@@ -1,11 +1,11 @@
 {
-  "version": "0.5.17",
-  "notes": "Watch it cut\nCNC page › open a sheet › Watch it cut (3D): the program played over the sheet, the wood taken away as each bit goes. Play, pause, step from one bit to the next, or drag to any point; tick 3D to turn the sheet with the mouse.",
-  "pub_date": "2026-11-28T17:05:50.004Z",
+  "version": "0.5.18",
+  "notes": "Test pieces on scrap\nCNC page › Cut a test piece on scrap: pick a part (doors and drawer fronts first), which corner or the middle, and the size. You get a short program that cuts just that piece, with its real machining, from a piece of scrap clamped at X0 Y0. Every check runs on it, you can watch it cut, and it saves as a program or an air cut.",
+  "pub_date": "2026-11-28T17:34:26.164Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdOSHNpZ2MwY2xDZDhiNVZ1MllyQ3JBNzZVdXVhS3FkeVUrbWROSlp6WE5YQ1JXQ0cxSXdmbjVOSkVVaTlWOWllZW4wSjZRVVNaRVVCQXVMSkcyUmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODg1NTQ4CWZpbGU6Q2FiaW5ldENBRF8wLjUuMTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4xNwpTMkRka21rTGtxWVBQSHY3cm96Zm10OWNvdllMZ3lnL25DR2s5Mm05L3JnOUFscWJqVzl6ZG9lOGw1OS9ZZEpuRU9KQVNlVThwdjNrdXN1UEZwdlZDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.17_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJ2NFArQ25uWXJsSWs0OEkwNWpNZm5Hanp6TER2MWhCcXk5YlVoc1hEaURXSi81Vk53V3NocTZIcnYrZEFCMk5WNExwMFFsWmtQK3N4bW1PekZrSVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODg3MjY0CWZpbGU6Q2FiaW5ldENBRF8wLjUuMThfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4xOAptLzlOL0dVaGxNYWUvV2pPZi85aXRIakNYL3o2aHpxRGJ5WHo2RWc1YUl2UHJVMzIxZFBtVmo3M2hoWGpaOUVhc3AyTnZiZm1Yd1NzZCtxZmxURlJDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.18_x64-setup.exe"
     }
   }
 }
