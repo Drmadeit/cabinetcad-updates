@@ -1,11 +1,11 @@
 {
-  "version": "0.5.19",
-  "notes": "The web version\nCabinetCAD in a web browser, for breaks: the same screens from a web address. Save and Open keep jobs in that browser; File › Download this job takes one to the shop computer, where the desktop app opens it.",
-  "pub_date": "2026-11-28T17:47:46.889Z",
+  "version": "0.5.20",
+  "notes": "Pop-ups scroll on a phone\nOn a phone, a pop-up window taller than the screen (like Before you start) scrolls inside itself, and the page behind it stays put.",
+  "pub_date": "2026-11-28T17:54:18.054Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHd2Mi9PU0gwOU0yZ0NmNENwbm5sbDBaQm1qQjhyQ20xWWtmb3FwQ3ZXVzZENlp0QlQ2MWpFTkVnM1A0a2dlZTRBVDdXWHZsOWlCaVl1ck8xUTIra1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODg4MDY1CWZpbGU6Q2FiaW5ldENBRF8wLjUuMTlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4xOQpZNmp5eHZ2QU1Qajk2US9udC8rdHFMS0dnOFB5dFVTVXQxYUkwa1lGeXdsc1dkYWU4d2wzdE5weG1SeHdCeFFhRGJRZ0M5amtmVmZDSVF2UGs2NWlEUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.19_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNiaXBVbGxESFFPNVkxYjE4cURFTHBkQ0h6NjFyeTZhZnhYKzBxU0JUS0VRK21LUlZkR240dmpsbHdJMXIzdUVLcXBIOTJrQkhvSXlyUk5HM1VrcGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODg4NDU2CWZpbGU6Q2FiaW5ldENBRF8wLjUuMjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4yMApUVkVTTlNGK3gxa2xKaHhjdnp1UVU1Z21FU2VrQVhJR21SREtUNDJsRFRPaGtxN2VUYzlZRnI5dVNVcktEaHBjSUdLcENnN3JscnVJS1E5MkRPb05EZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.20_x64-setup.exe"
     }
   }
 }
