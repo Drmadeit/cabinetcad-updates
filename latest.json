@@ -1,11 +1,11 @@
 {
-  "version": "0.5.15",
-  "notes": "No bit wider than its pocket\nEvery CNC program is now read back and held if any bit wider than a pocket or a dado cuts inside it (a 2-1/2\" cutter in a 2\" shaker pocket can't go out). The CNC page lists the line and the bit.",
-  "pub_date": "2026-11-28T16:04:29.233Z",
+  "version": "0.5.16",
+  "notes": "Every program worked out in 3D\nEvery CNC program is now run over a 3D model of the sheet, with each bit's real shape, before it can go out. It's held if anything is cut into a part where it shouldn't be (a gouge in a door's frame, a pocket too deep), a pocket isn't cleared to its depth, or a part isn't cut free all the way round. The CNC page says where.",
+  "pub_date": "2026-11-28T16:44:48.756Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHpUeWhCUVJjYzUwcyt6UmNxNHJkeVNFeWJQV0FQM0I5Um1YU1RrbjdsNFhrd2kvbWRoTWR4NjZ3Z2s2N0t2bkxtVEFhZXB6dVJ5ZTljeE1EdlJGOUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODgxODY3CWZpbGU6Q2FiaW5ldENBRF8wLjUuMTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4xNQpwUm5DcDAyUjdLak9wZTQ4WENQR0xFdHpZWW1pZnRmVHRHakJtbHZzbmpkMnJIaWxSekZYQTZiV3REQndLbnI2MlZGU0prMlJTRHdpTXJUY1Z0eEFEZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.15_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDlkbERPMjhWVTNEaXFPR0hzbEczK1kzVUh1Mm1JQ3A4Y2E4cVE2YmthUEx0OXI1V1JtYjhlTkhIeUo4RXlCTDZBdUhGcXBkaEJFK0t5d2pEb3FLTUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODg0Mjg3CWZpbGU6Q2FiaW5ldENBRF8wLjUuMTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4xNgp5NVU2ZWZqMndlRjZKZjIrTk1KYjg5RE9lSXp4VzdIT0NVRmRKeDcyZUNPTGRLR0N5TWk4MGg3T0xURWRLMlMxS1ZDaVRVM1ZKb3JNUkFzblgrNkNDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.16_x64-setup.exe"
     }
   }
 }
