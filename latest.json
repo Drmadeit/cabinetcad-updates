@@ -1,11 +1,11 @@
 {
-  "version": "0.5.20",
-  "notes": "Pop-ups scroll on a phone\nOn a phone, a pop-up window taller than the screen (like Before you start) scrolls inside itself, and the page behind it stays put.",
-  "pub_date": "2026-11-28T17:54:18.054Z",
+  "version": "0.5.21",
+  "notes": "Sharp corners with the V-bit\nCarving with the V-bit: every corner comes out sharp. At each turn the bit goes out along the corner's 45° line, rising, so its sloped side cuts the corner to a point and nothing past the groove's edges. A straight bit never does this. Air-cut the first one.",
+  "pub_date": "2026-11-28T18:49:15.371Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNiaXBVbGxESFFPNVkxYjE4cURFTHBkQ0h6NjFyeTZhZnhYKzBxU0JUS0VRK21LUlZkR240dmpsbHdJMXIzdUVLcXBIOTJrQkhvSXlyUk5HM1VrcGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODg4NDU2CWZpbGU6Q2FiaW5ldENBRF8wLjUuMjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4yMApUVkVTTlNGK3gxa2xKaHhjdnp1UVU1Z21FU2VrQVhJR21SREtUNDJsRFRPaGtxN2VUYzlZRnI5dVNVcktEaHBjSUdLcENnN3JscnVJS1E5MkRPb05EZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.20_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHpSZnVhRVJ2RXFhSFlJcmRCaktsOFZTc3RpZ0JyWElDYzJmNWRRWUNKWkc5V2RtSXdqcG8zYWVXZjFSSFhZRTVSL2xycHJDNGhuVWdyYm9JL1lINmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODkxNzU0CWZpbGU6Q2FiaW5ldENBRF8wLjUuMjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4yMQpYOHl4UFphRmE0US85UnN2S2xrWGRVa0JLdHVEa2NwbEIxK2JYT0lOZEhVYWZkL0xid0tBK201Vi9nYnhwbzc3ZmszV3AzUEZGQVltTkYybi9HMzJBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.21_x64-setup.exe"
     }
   }
 }
