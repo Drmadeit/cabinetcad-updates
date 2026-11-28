@@ -1,11 +1,11 @@
 {
-  "version": "0.5.30",
-  "notes": "Type a code in the cabinet's name\nType a code into a cabinet's name box (DB26.325, W3036, SB33) and press Enter: it asks to make that cabinet into it, in the same spot (OK), or just name it (Cancel). One Undo puts it back.\nOn a phone or tablet the cabinet list and the cabinet's panel can't be slid away by accident any more; they're always there, one under the other.",
-  "pub_date": "2026-11-28T21:40:32.161Z",
+  "version": "0.5.31",
+  "notes": "Side panels say what they are\nA slid-away side panel's tab now says what it is: \"Cabinet list\" on the left (every cabinet in the job), and the picked cabinet's name with \"settings\" on the right (\"B24 settings\"). They were \"Cabinets\" and \"Cabinet\".",
+  "pub_date": "2026-11-28T21:43:32.016Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9KVndaV0x2RmI3cnlNaGFTVkhqVkhNMytyOEpNNmpiS1VRWE1jZGhucGRGKzNDc3laTFBONHVkdHcxQ3VtczVsTTl6WDBjNEwzRWZtMHR6WkQ0d2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTAyMDMwCWZpbGU6Q2FiaW5ldENBRF8wLjUuMzBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4zMApTYnhyQ2UrOW5RME5tODU2T0RFTHRmZUdXTDE5RlJNTGxrSVpYcllqV1Q1dTVlTktxZ2piOWNuWExXbnNIQjR1Z0poTFZ2c2NEdm8zS2VnZTQvT3dDQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.30_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDl4ZmcyREVjTmhjU3laRzNLM0RaN1R2eDZLL05oQnJxa3VhREc1T0hDckFkbnB0VVlLU1VvNTZxR294aTF3eDBuQjBQRGQvYm9MMEFSK0xVWUd1RkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTAyMjEwCWZpbGU6Q2FiaW5ldENBRF8wLjUuMzFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4zMQpGdlI1R2NweE16bkQ3Ky95am5NeVlaYUJMN25NMUhSeEY1cllEcDZmekwwRzAvSnY5SjJtN1hJaHdON0FSc1VSazVjRmdEYzFick4rS3lFdW9zbE1CUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.31_x64-setup.exe"
     }
   }
 }
