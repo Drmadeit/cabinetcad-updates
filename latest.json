@@ -1,11 +1,11 @@
 {
-  "version": "0.5.37",
-  "notes": "Menus fit the phone\nOn a phone, File, Edit, View and Help open from the left edge, as wide as the screen. Help's list was cut off on the left.",
-  "pub_date": "2026-11-28T23:23:06.568Z",
+  "version": "0.5.38",
+  "notes": "Tidy under the drawing\nUnder the cabinet's drawing: its name as a heading, then Make it a, then Width, Height and Depth side by side in one even row. The look button moved to the top corner so it doesn't cover Depth.",
+  "pub_date": "2026-11-28T23:46:26.176Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFtclRHcWs1VVY1YTZGRysvZ2VxSlBnTGJVWTVrNEt1RDhTT3MwaXJkYWZ3UXVHaG1WbHUxeVVPZllwV29sNDlNbkd0WUpNdTUrQkFQNVo0MDEwSXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTA4MTg1CWZpbGU6Q2FiaW5ldENBRF8wLjUuMzdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4zNwpFS01qejJtN0NmWnRCTlJIakZhOTJqK0dWY2VjQy91MTlpTVZ2dFpiSjRUOCs3bGgxZDlVcU53cnpEaExNU2tTRE1OY3lqeUFBaXpmSGF0byswNjRCQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.37_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFqd1NEM1FXakFlbzh2Vko3MmVKYWxlN3FmUVgwUkRCY2orRkF6WG9VbDRVcitKTk1sbDk5dnV6SFJlZDU3c0F5azlzTldpeThaeDNGblZ1aytrUGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTA5NTg0CWZpbGU6Q2FiaW5ldENBRF8wLjUuMzhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4zOApQSUUyQUZEdHVRQ010MUNPRlBqMFYxWjBDL2dlUWx4cUxPZndYWlgveW50bnRMRUVlam5VL1VwSlRVNklEb3VNanFCRVN2QkhUV1hnMHRkUWx3dGVDdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.38_x64-setup.exe"
     }
   }
 }

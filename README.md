@@ -1,11 +1,11 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.5.37 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.5.37_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.5.38 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.5.38_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.5.37: Menus fit the phone
+What's new in 0.5.38: Tidy under the drawing
 
-- On a phone, File, Edit, View and Help open from the left edge, as wide as the screen. Help's list was cut off on the left.
+- Under the cabinet's drawing: its name as a heading, then Make it a, then Width, Height and Depth side by side in one even row. The look button moved to the top corner so it doesn't cover Depth.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
