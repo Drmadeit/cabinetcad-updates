@@ -1,11 +1,11 @@
 {
-  "version": "0.5.22",
-  "notes": "Pull holes drilled on the CNC\nJob settings › Pulls and knobs › Drill the pull and knob holes on the CNC: each door and drawer front's holes, where the pulls already go, drilled through with the fronts. Off to start, so nothing changes until you turn it on. Set the hole size for your screws (5 mm to start); air-cut the first sheet.",
-  "pub_date": "2026-11-28T19:15:32.346Z",
+  "version": "0.5.23",
+  "notes": "Lazy susan doors meet at the corner\nA lazy susan's two doors are now the same width and meet tight at the inside corner, like your J&K LS36: the folding door runs to the corner and the other butts against its back. On an LS36 they're 11-1/8\" each (they were 11\" and 11-3/4\" with a 1/8\" gap). The old way is still a choice: Corner cabinet settings › Corner doors.",
+  "pub_date": "2026-11-28T20:27:56.892Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDluSzhOYlFsVFdrcnVEUUNxQ09oaDd4RnFlN3lKTjFhNG1SRThwUE1lWVFiNFhRSlo0eGN0MkVMR1JoUElrZTlZcjRGWFpkWk5BWDZMMmtkME5OeFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODkzMzMwCWZpbGU6Q2FiaW5ldENBRF8wLjUuMjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4yMgp2dFFROWdVbUNRQjJObndtNnRjTXVaUXNuUjBnVGlTZjVPdDkwejAzT2NUS1ZvY0xLWGVUWEsyK2hvK1R1RTBoV0FnRXJmSXJxRWZWNVBEcDFBR3hBdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.22_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlEa1ZnMVJtc1lmTWlhbDZWNXZBT0NDT1VYWWJMQ0JGVTlVTjF0NW8yL09OVUJNV05ESUpidWNzd2xEZ2QvcEppYTdQTWFnV2tneE5zU29La2pXSndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk3Njc1CWZpbGU6Q2FiaW5ldENBRF8wLjUuMjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4yMwpYN3Znb0JNWmVBMlFjUVA4WDlmQXIxdzk1MENaQklSUlJzWWRCN3d1NlN4UEIxZnhMS2dpV0JON3FoZXp6NUl3cjZGRzROTjZFWW5iayt2Y1NtTVpEdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.23_x64-setup.exe"
     }
   }
 }
