@@ -1,11 +1,11 @@
 {
-  "version": "0.5.18",
-  "notes": "Test pieces on scrap\nCNC page › Cut a test piece on scrap: pick a part (doors and drawer fronts first), which corner or the middle, and the size. You get a short program that cuts just that piece, with its real machining, from a piece of scrap clamped at X0 Y0. Every check runs on it, you can watch it cut, and it saves as a program or an air cut.",
-  "pub_date": "2026-11-28T17:34:26.164Z",
+  "version": "0.5.19",
+  "notes": "The web version\nCabinetCAD in a web browser, for breaks: the same screens from a web address. Save and Open keep jobs in that browser; File › Download this job takes one to the shop computer, where the desktop app opens it.",
+  "pub_date": "2026-11-28T17:47:46.889Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJ2NFArQ25uWXJsSWs0OEkwNWpNZm5Hanp6TER2MWhCcXk5YlVoc1hEaURXSi81Vk53V3NocTZIcnYrZEFCMk5WNExwMFFsWmtQK3N4bW1PekZrSVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODg3MjY0CWZpbGU6Q2FiaW5ldENBRF8wLjUuMThfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4xOAptLzlOL0dVaGxNYWUvV2pPZi85aXRIakNYL3o2aHpxRGJ5WHo2RWc1YUl2UHJVMzIxZFBtVmo3M2hoWGpaOUVhc3AyTnZiZm1Yd1NzZCtxZmxURlJDZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.18_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHd2Mi9PU0gwOU0yZ0NmNENwbm5sbDBaQm1qQjhyQ20xWWtmb3FwQ3ZXVzZENlp0QlQ2MWpFTkVnM1A0a2dlZTRBVDdXWHZsOWlCaVl1ck8xUTIra1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODg4MDY1CWZpbGU6Q2FiaW5ldENBRF8wLjUuMTlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4xOQpZNmp5eHZ2QU1Qajk2US9udC8rdHFMS0dnOFB5dFVTVXQxYUkwa1lGeXdsc1dkYWU4d2wzdE5weG1SeHdCeFFhRGJRZ0M5amtmVmZDSVF2UGs2NWlEUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.19_x64-setup.exe"
     }
   }
 }
