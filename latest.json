@@ -1,11 +1,11 @@
 {
-  "version": "0.5.39",
-  "notes": "Hood builder and Sketchpad up top\nThe page buttons: Home, Design, Cut list, Drawings, CNC, Hood builder, Sketchpad, Job settings, Assistant, Community. Hood builder opens the job's hood (or asks: a new one or one you saved?); Sketchpad opens 3D, where New block starts a shape.\nPurchase list and History moved to the View menu.",
-  "pub_date": "2026-11-28T23:51:22.962Z",
+  "version": "0.5.40",
+  "notes": "Make B24 a ... over the drawing\nThe code box is over the cabinet's drawing and reads \"Make B24 a [code]\". On a phone the keyboard comes up without pushing the drawing away. Width, Height and Depth stay under the drawing.",
+  "pub_date": "2026-11-28T23:54:59.643Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNjUzR5cStuRjcvSDNpWlU4RDFQd3F5VkVqaGROU1VtT1g3bTFFVHdXcDlJSTJwc3l1M3M2RXRNamMyK2FLS3hlcTdodEZMODRLaFJIT092THhBMnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTA5ODgxCWZpbGU6Q2FiaW5ldENBRF8wLjUuMzlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4zOQo5SWpHR1ErazdaSEFTNVJoMUtyTFI4cHVBUWtxRWtJMWxVM2wxK0Y4cDlvVUcrUVdqUHNhblBTUGpFcWpuMm9CV0k1WmZNaE1hZmI2dUpDS3NNWUlEZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.39_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHpBVjJ5bWV5K2hsdmlFdWFZNmdGTkhqWUVwQndycmpCcVEyL2dMRDJrUHZRWWsvOTVJMUFTQkJKenpBWWhlUFZ2VWpOa2JUUWtBUWZBcUMvQUU1WVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTEwMDk4CWZpbGU6Q2FiaW5ldENBRF8wLjUuNDBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS40MApJMmg1RWxzYm03OXRXeHFTRVlXc1FaUlZCQXgyL0c3RHhMN0hBOE54SmJOVU5jRytuVTZOTTNzVG5uRjliVFZQV28wZDh5NmtUQWFJYjhUWnl5dy9BQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.40_x64-setup.exe"
     }
   }
 }
