@@ -1,11 +1,11 @@
 {
-  "version": "0.5.27",
-  "notes": "Works on a phone\nOn a phone (upright or sideways) or a tablet, the web version scrolls like a normal page, so you can always get back to the top. The row of pages wraps instead of making everything tiny, and the room plan comes first, then the cabinet you picked, then the list of cabinets. The desktop screen is unchanged.",
-  "pub_date": "2026-11-28T21:19:21.682Z",
+  "version": "0.5.28",
+  "notes": "Drawer bases: three drawers\nA drawer base is three drawers at every width now (typed DB26.25, DB36, and the ready-made DB24). With four in a face-frame base the middle two fronts came out 6-15/16\", too short for a shaker pocket by your 3\" panel rule, so they were plain slabs between two shakers. Want four? Change the drawers in the cabinet's inside.\nOn a phone the dark bar with the pages now runs the full width.",
+  "pub_date": "2026-11-28T21:28:02.138Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDU4OTcxU21kUEprNzI1N0FQeE5CaytFWmc1ZXhGdkJWd1RvNXVMUDhPNG1YRG9hSnFYU1hGS1NmT2YzbDM0aFlkK2p1MTdueUQ0dkpJZjM1aldZVlFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTAwNzYwCWZpbGU6Q2FiaW5ldENBRF8wLjUuMjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4yNwpRSTJFRDBnVmtKQXFlMjVZSlRGSDlmRi9UMll5dVR5Q29SVmhDSS9BbHJlSDNjYXg0M0NjZVlEbmRKamVlNUVaSHNVRElTN2NHeHRGdTR4M3BpallEUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.27_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDlpUkw0R0Zub1FFbHVkcmpQaU02VWN4aFc3dEREVGVjMmdFUUpwcVpCdlR0YkhZdEE2QmtRZHNyU2V6OFJyT29wanF5RTNQRXVuNWN3T0dkL1A3ZWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTAxMjgwCWZpbGU6Q2FiaW5ldENBRF8wLjUuMjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4yOAprT0lVVkswZXcwZXc3b0VUZ28wZ0h3SkpGbWhYS3NXdG84NEdqUUZ0MHVqVzJvRHdmTUFVcXRBcFZLZ0tXdVg5Q21HUThVbEJlSDNsWDRSY25yZi9BQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.28_x64-setup.exe"
     }
   }
 }
