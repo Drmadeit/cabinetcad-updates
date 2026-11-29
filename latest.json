@@ -1,11 +1,11 @@
 {
-  "version": "0.5.56",
-  "notes": "Short part names: B18LE, B18BK, B18TDF\nParts are named the cabinet then the part, on the cut list and the labels: B24LE (left end), B24BK (back), B24BT (bottom), B24TDF (top drawer front), B24LD / B24RD (doors), B24D1S (drawer 1's sides)... The words stay beside them, small. The cut list's search finds them by code too.\nSettings › This job › Part names: short codes or words.",
-  "pub_date": "2026-11-29T02:09:26.122Z",
+  "version": "0.5.57",
+  "notes": "Plain part names, a cut list where you need it\nParts have no-brainer names: Left end, Right end (finished), Back, Top drawer front, Drawer 1 side... The short code (B24LE) is small beside it. Labels lead with the name.\nCabinet builder: ☰ Cut list shows just that cabinet's parts, and you can rename any part right there (clear it to put its own name back). The Hood builder shows the hood's parts the same way.\nRoom and 3D: ☰ Job cut list and ⚙ Job settings beside the cabinet list. On Job settings, a checkbox makes your changes the shop's own for every new job too.",
+  "pub_date": "2026-11-29T02:18:22.201Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHpzZE02U1hTS2RCQ1I2WVpoTU5ReGF2aDl1OS9NOGZCZy9hVnR3SG1JakthbWlOQzBIRlUvRWl4ckxvSE5TdktycG1uT2Z4UHlaTU4rMWw4Yloxb2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE4MTY0CWZpbGU6Q2FiaW5ldENBRF8wLjUuNTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS41Ngp0Mm9scEJyMmJkZHM2MlVUeHUzOGxLTW5nQkFxazBucVI0VTE0eFo2aDVtelVXTzk4K05GSXdiMUc5eDZ4VE8zVVQ3OW1Ud2ZTa3FSTnAyUkFvWEhEZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.56_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHcxRUt6WXN6UW4wMnptcVBvcTJRYS95NGREbGZBMVUwWmVRc2hCUFR4SERaN3hCQmdSL2pFRWlQa2ZzRzZtMWo1bTNMeXNrWGtndmtyUnJXYkxlMGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE4NzAwCWZpbGU6Q2FiaW5ldENBRF8wLjUuNTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS41NwpYZ29nMjVldkJ2ZXJoUW1xOVVzTC9XMjlOUjRxTXVydktxaXVyMUNjWlNhajl3b3h3UGpVM1E2WVVpTE5WaU1iNVR2aStBVTNJeWdIU3RxdFFzU1NCdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.57_x64-setup.exe"
     }
   }
 }
