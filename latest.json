@@ -1,11 +1,11 @@
 {
-  "version": "0.6.9",
-  "notes": "Your jobs, easier to tell apart\nHome's jobs list says how much is in each job (empty, 12 pieces) and, for today and yesterday, the time it was saved, so four Untitled jobs can be told apart.\nEach job has an × to take it off the list. Only the list: the job itself is kept, and saving it again puts it back.\nDark mode on a phone: the page bar is a soft dark blue instead of a bright band.",
-  "pub_date": "2026-11-29T21:09:46.993Z",
+  "version": "0.6.10",
+  "notes": "A cleaner Home on a phone\nOn a phone, Your jobs shows just the job names: no dates, counts or addresses. A bigger screen still shows them.\nThe page cards on a phone (Home, Design, Drawings…) all read the same, and the page you're on is a colored card with a colored edge (this came in 0.6.9).",
+  "pub_date": "2026-11-29T21:16:14.938Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHp4eU5wakZVMlcxK2RGYzFHTjJER0p2TWxsSm5CZ2RiTm9xVGhNVW5MSnNOOWh3UjZROXpGSCtXTWVzYnRtR0FQcHNtRDFKemhtNDlVN0FPcXBFSXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTg2NTg1CWZpbGU6Q2FiaW5ldENBRF8wLjYuOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjkKc1o5SDl4UkN6UlFDQStPc0ViTHVUUmxQTXI2Ym1jN0cxd1ZDbjlHdWFUbjVsdU9YQjMvcXZIZ2NvRzV6SHZWY1c3eUZlWFVMM3JXL2Qra1hraVJuRFE9PQo=",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRpUXY3eFI1QmxpQkZSUFJuYmhpeXFqSThzU2t1NVBFcHd4dmpVWStlc3hUM090RjNBMEJzTnJvK1Bnbm0zZU1KMVY5cUxzMEtRbmwzQ1dETWFBbFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTg2OTczCWZpbGU6Q2FiaW5ldENBRF8wLjYuMTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4xMApPNmdjc0hnWlduaHA2U2QvTS9mVjI1aUovd1ppbUQvbWVKUnlZZGZlQkxJSE9oWEk1RnFNdWRmaFZyU3FuWDZDdy9pREZQTVQyYnVkdFlsdEZsK1hEdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.10_x64-setup.exe"
     }
   }
 }
