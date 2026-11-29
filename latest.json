@@ -1,11 +1,11 @@
 {
-  "version": "0.5.71",
-  "notes": "Sketchpad: draw any shape with Line\nLine on the tool bar: click point to point on a face (or the floor), click the first point to close the shape, then push it out, pull it in, or cut it right through. On the floor it stands up as a piece of that shape: an L, a triangle, anything.\nLines go square on their own when drawn close to square, in SketchUp's colors: red, green or blue. The arrow keys lock them: → red, ← green, ↑ blue (again to let go).\nType a length and Enter for an exact line, toward the mouse. Backspace takes back the last point; Enter closes the shape.",
-  "pub_date": "2026-11-29T10:38:07.298Z",
+  "version": "0.5.72",
+  "notes": "Sketchpad: Move and Rotate, SketchUp style\nMove: press on a shape and drag it, or click it, move, click again. Grab it by a corner and drop it on another shape's corner: they butt up exactly, no measuring.\nIt goes square along red or green near square (or held there with → and ←). Type a distance and Enter to move it exactly that far.\nCtrl while moving makes a copy. Right after, type x4 and Enter for a row of 4, all the same distance apart.\nRotate: click a shape and turn it about its own middle in 15° steps, click to set; or type an angle (45, -30) and Enter. ⟲ 90° and 90° ⟳ on its card.",
+  "pub_date": "2026-11-29T10:55:19.551Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9IMzZtUFljL25jazZVUDE1OHdKZGxyQXR1VGxYVURCLzB1NGZCMUVUb2RzQjIzbHM3aTNPb0JFOG5pYzBYQWo0c25Fc0JPeklzWnBuZENHbHFDWlF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ4Njg1CWZpbGU6Q2FiaW5ldENBRF8wLjUuNzFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS43MQpvbTdYeEpscW5SdllvK0VOcnJqdllOQi8vVE5iN2ZGdjQ4dUFjUlRpTUZjSkVuYkNnUXMwUTlXZmxZZzBQQlRuUThJUWU1UHQ1dFZMYUxGYnMrUVRDZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.71_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFRdU9Bbmx1QWdEb3R0YUkyQkF6c2VwQnQzV3U4a3VXWXJaR2M0RmNGcHFNdXBFbFE3SjJZUHdhUittZnJPOFVOU0tpV1NFVVBZaEJEVnZEUi9Sa2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ5NzE3CWZpbGU6Q2FiaW5ldENBRF8wLjUuNzJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS43MgpHbmJqT0t2K2FBQWxKcVQzWlZ3S0dPQ2cwS0pONW9kVjRDREIvbmhpWU5Ta0dCZjM4VnhQaWJrQ1hEenBBdk1OKzRFNDk0TGNMc2xENmVSc292VzFBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.72_x64-setup.exe"
     }
   }
 }
