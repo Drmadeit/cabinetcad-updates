@@ -1,11 +1,11 @@
 {
-  "version": "0.5.45",
-  "notes": "Hood builder goes straight in\nHood builder (the page button or the Hood card) opens the builder straight away when you haven't saved any hoods; the \"new or one you saved?\" question only comes up when there's one to pick. Design takes you back out of it.",
-  "pub_date": "2026-11-29T00:51:52.394Z",
+  "version": "0.5.46",
+  "notes": "Cabinet parameters\nA cabinet's own settings are called Cabinet parameters everywhere (the ⚙ button, the phone's bottom switch, the View menu), so they aren't mixed up with Job settings.",
+  "pub_date": "2026-11-29T01:06:18.795Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDF1N1ZKSld2WXpCZjlHTXowckQ0Z3JrclIveDFIT3VEc1ZJM29hSzlsVkc0ZEtEWU1lcmdVK2ZaZHNHZ1d5S05SYWQyY3hBZngyODZlcXVFSXRaOWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTEzNTExCWZpbGU6Q2FiaW5ldENBRF8wLjUuNDVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS40NQpZTUpMcTYvck01cktwUUxLUlRLSEVqM2xoTjVicDl1SnJyQXlZYS9MQ0x2UnZnenF2cXRKbXdNcHpodk44d3RXTkRKdzd3VHllMkZaenIzR1RrT2VDdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.45_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDlXT0xYSmpselRNdWNyalVrYkYrK3ZDanJ4bGtGQ3BaSmtlQnVmNTVWNUhWOUIxRWJEZGJnSzk3YkxuNS81aEcwZUFQZXZjN0hEWUJGNFdUV3AxOGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE0Mzc3CWZpbGU6Q2FiaW5ldENBRF8wLjUuNDZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS40NgpRTWVRM09YTE1rdHVlb21nUUEyMnB3Z1V1NGw2VmxOU2Q4Vk5WMjJOdTljcmxHbkJ3ZzI1WGZGVWUyN1BHZXQ4UUZYVU1HZitiNVVZKyt4OW94TERCQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.46_x64-setup.exe"
     }
   }
 }
