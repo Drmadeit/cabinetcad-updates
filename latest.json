@@ -1,11 +1,11 @@
 {
-  "version": "0.5.49",
-  "notes": "CNC zone, Hood builder and Sketchpad on Home\nHome has three tools under the start cards: CNC zone (a panel straight to G-code: size it, carve on it, cut it), Hood builder and Sketchpad.\nThree sample jobs under Your jobs (made-up customers and addresses, marked sample) to try things on while CabinetCAD is in alpha.",
-  "pub_date": "2026-11-29T01:22:47.703Z",
+  "version": "0.5.50",
+  "notes": "Sketchpad always opens\nThe Sketchpad button did nothing without a room (from Home, or on Just a cabinet). Now it makes the room if there isn't one and opens 3D, ready for New block.",
+  "pub_date": "2026-11-29T01:27:29.963Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC8zN0MwZDVJQmhQNUg0dEhJUkdFcHNTYWJJUklpK0l5NnRZakoxSG9Nam4zMkVMdEREL2ZXMG1xeU9FTUR1Q1duWUZ0WG9IdUc0N0dHMmFIbCttTFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE1MzY1CWZpbGU6Q2FiaW5ldENBRF8wLjUuNDlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS40OQpZeE5scS8wMWphWktTbWpmQm9BU2twTkp5dEhFdGpzUEU4TUNxdmxpMFZXU0xLTnh5VUhKQUZZSDNDbHRycmN4SXQ5emtBSGVNa09BNEo3N0xPcVdDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.49_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDQ1Z21qVURnS2UwQVo3VkIrKzJqZjNOcGJtdDZUZ2RTcytSOHFMSHl0V1l0R00ySlN1SUZLRG5SM0w4b25DVVJoNzN4bEdydWZZRVFHcFhkTkdKL3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE1NjQ4CWZpbGU6Q2FiaW5ldENBRF8wLjUuNTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS41MApyTlNHeHFLQWVrTEtkcDFuNk81aTd2ZGwvRGNVL21KaTI3Z21qbjdONnRoQzlIUEUrTWx5aU1iQTZEdGNmcisrVmszKzRHNUl1T21QOWsxRlFZYW9Edz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.50_x64-setup.exe"
     }
   }
 }
