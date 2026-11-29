@@ -1,11 +1,11 @@
 {
-  "version": "0.5.73",
-  "notes": "Sketchpad: no boxes to fill in, just draw\nNo dimension boxes pop up any more. Draw with the mouse (press, drag, let go; or click, click) and type numbers straight in: 12,6 Enter makes the rectangle 12 by 6, even after it's drawn.\nOnce a rectangle, circle or shape is drawn, the mouse pushes it out or pulls it in live (on the floor it raises it); click to set, or type 1 (or -1) and Enter.\nBox draws its footprint on the floor the same way, then you raise it: press, drag, let go, move up, click. Or 36,24 Enter, 30 Enter.\nA line along the bottom of the 3D view says what's next. Want the boxes? Right-click a tool (press and hold on a touch screen) › Enter dimensions.",
-  "pub_date": "2026-11-29T11:05:13.225Z",
+  "version": "0.5.74",
+  "notes": "Sketchpad: components (linked copies)\nRight-click a shape: Name it, Make component, Turn 90°, or Delete. No card needed.\nMake a shape a component and its copies stay linked: change the shape of one (a pocket, a chamfer, a push) and every copy changes. Four table legs, one edit.\nPick one and its linked copies show light blue. Make unique (right-click) cuts one loose so it can change on its own.",
+  "pub_date": "2026-11-29T11:18:12.253Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9oeGVFVVJXTnE0cnlZdFBveHAzTnhkRDg2MkhMbm96dkhjT2U5SVViL05IYy9ndTRmWW13YldNelhMZjlGT1cralhJd3lSRzluTEEyeUs5amZ1RkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTUwMzExCWZpbGU6Q2FiaW5ldENBRF8wLjUuNzNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS43Mwp3bDArOXlEUExodGQrclJvdzhYVW9NeVNCaTNWWWpjT0ZBTUJPWWtiUmtDbHJUZW9nRDJNRmNmcE9QZjRDdWtoNERxeE92UitPN0NOaTFqb3UyeStBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.73_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNPWmp5bnNYMWpUc0tXbTZvYTMwMVNaeGR4VmJaTFlNTWlWS3QyZVJFL1R4dWNOR1lrNkFqTWI3bXRMUjdIWm5zNUhmTGtpZzlZZk5NNUJqVENDNHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTUxMDkwCWZpbGU6Q2FiaW5ldENBRF8wLjUuNzRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS43NAo0T3hUNkVLVjNiV09zZzB4Vm9CcUI2RDV6NUZaVjNKb1JXV0tlQW05SlhJVFhPL080QXFqNWNEOTlZZVhpRUw0N01tY0VGZHp0OWVXUTMvTTFLWHdBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.74_x64-setup.exe"
     }
   }
 }
