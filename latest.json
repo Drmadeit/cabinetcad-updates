@@ -1,11 +1,11 @@
 {
-  "version": "0.5.48",
-  "notes": "Updates in What's new\nOn Home, What's new leads with a newer version when one is ready: Update available, what's in it, and Update now. Anywhere else it's the band across the top, which never stops you working (Later hides it).",
-  "pub_date": "2026-11-29T01:15:43.855Z",
+  "version": "0.5.49",
+  "notes": "CNC zone, Hood builder and Sketchpad on Home\nHome has three tools under the start cards: CNC zone (a panel straight to G-code: size it, carve on it, cut it), Hood builder and Sketchpad.\nThree sample jobs under Your jobs (made-up customers and addresses, marked sample) to try things on while CabinetCAD is in alpha.",
+  "pub_date": "2026-11-29T01:22:47.703Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdwM3NQOGlGK0crWXhFMmhSbVh5bDBmR004U3lBRTl4M0NCUm8yV1NCdUdIUHJoT1kwdWNXc0xVRHVqOE0rUTVIZlNoYVNwdlp4bW5PSStkUVR2R2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE0OTQyCWZpbGU6Q2FiaW5ldENBRF8wLjUuNDhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS40OApjclVmQWw3OU5SSGJkUXlNMlVCanp4YURuYVpnK1pyaUs5WGdpaXIrZjF4bGdvQ0h3MjN6NTE1M3JxeVVveXZOSkZmd3pROGF5a252L2ExRXVRdVRBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.48_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC8zN0MwZDVJQmhQNUg0dEhJUkdFcHNTYWJJUklpK0l5NnRZakoxSG9Nam4zMkVMdEREL2ZXMG1xeU9FTUR1Q1duWUZ0WG9IdUc0N0dHMmFIbCttTFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE1MzY1CWZpbGU6Q2FiaW5ldENBRF8wLjUuNDlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS40OQpZeE5scS8wMWphWktTbWpmQm9BU2twTkp5dEhFdGpzUEU4TUNxdmxpMFZXU0xLTnh5VUhKQUZZSDNDbHRycmN4SXQ5emtBSGVNa09BNEo3N0xPcVdDUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.49_x64-setup.exe"
     }
   }
 }
