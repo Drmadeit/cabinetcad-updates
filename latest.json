@@ -1,11 +1,11 @@
 {
-  "version": "0.5.85",
-  "notes": "A clearer CNC page, Job settings and labels\nCNC page: a line stuck to the top shows what's left (Materials, Shop choices, Problems, Save programs); tap one to jump there. One blue button (Save) instead of eleven. The checks before a program saves are exactly as strict as before.\nWatch it cut shows the sheet's parts before you press Play, and it and the bench view fit the window. Sheet cards are grouped by material.\nJob settings: ← Back to Design, the settings in cards (Box, Fronts, Drilling, Room, Shop) with a search box, and choice boxes wide enough to read.\nLabels: boxed, with the big number and part, the part's outline and a small footer. Print one test page first.",
-  "pub_date": "2026-11-29T12:45:04.992Z",
+  "version": "0.5.86",
+  "notes": "Sketchpad: hide the room\nHide the room (top of Sketchpad's view) takes the kitchen's walls and cabinets out of the way, so you can draw on the floor and your shapes; Show the room puts them back to sketch against them.",
+  "pub_date": "2026-11-29T12:50:27.629Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDF0a1VCVzFUdnJwK0p3dS9QOXFvU2FhUUt6UnJEYTVxa3ZlTkkrUXpib04wRkt1ZWV1QnRrN0czNEZTM3ZkdkpyaWxJdDhmWTJlN0tVUzdySU5EVndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU2MzAzCWZpbGU6Q2FiaW5ldENBRF8wLjUuODVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS44NQpJZlVIb2JFUUlncTNhaGtrS3lNUWF4RW02TWd3SUFYWlJNMnhpWU5sM1huS0RINzU0c0pnbUNQcUEwZFBvUTNGa2lhOU1sZ3l4SWlxbDlSdVJ2Q1ZBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.85_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVSUDMyaUNsSHVHU256SEFNWmRSWEFjdlVGL24raFdTeHh1dWt3VGxaUFFSeHdvZWxWdmgybUZWLzc5UEYxNWhjRUFyRkZYdHk0SEVBM1k1SXhRdEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU2NjI2CWZpbGU6Q2FiaW5ldENBRF8wLjUuODZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS44NgpuNTQ3cFpSNEFBUStTcDNMWmVRWlRPOFdIR0F5cUlUTEtzcnlSQmU3U1lZMFEzRVU2cDJTYVY1N3dLSW5IeXRUeUh6RVRKQm9JZjNrWnZHSTg0TFRDUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.86_x64-setup.exe"
     }
   }
 }
