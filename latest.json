@@ -1,11 +1,11 @@
 {
-  "version": "0.5.87",
-  "notes": "Cleaner drawings and lists\nCabinet names on the elevations are never crossed by door, drawer or hood lines: base names in the toe kick, upper names just under the cabinet, on a white tag.\nIsland drawings print bigger, with no empty wall box. \"Your shop\" no longer prints; a note by Print asks for your shop's name.\nHood builder: one name box, a Build notes card, choices and parts list wide enough to read, and a warm-toned model on a floor.\nCut list columns line up across materials; every purchase table starts with the quantity.",
-  "pub_date": "2026-11-29T13:05:05.724Z",
+  "version": "0.5.88",
+  "notes": "Make It Buildable: mitered corners\nMake it buildable now asks Corners: butt or mitered. Mitered: every panel is its face's full outside size, and each edge that meets another panel is cut at 45°, so no end grain shows. The cut list names them (\"Bench top (mitered on 3 edges)\"). Cut by hand for now.",
+  "pub_date": "2026-11-29T13:10:32.129Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJEdTVEYW1ydW9iOU1sTlFodFQrV09EWnNRRzI4N3hUY2tZeDJJRzJVdWlPelpLdnh2OVNEUm51aDBEV1BSZG44bzJwQ1c3ZDlkd0hXdXRLTzVJa1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU3NTA0CWZpbGU6Q2FiaW5ldENBRF8wLjUuODdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS44Nwp6U3RpQVBKZ1E0QjRjMGU3YU41SXh6K1Nwb1VoVVZrSmlsclJlcG92UkRxdFg2c1ZJQXB0dHVQdHJyQzl4cGhVbFVMN3ZmWk1OT3llenR1cWwrWmxDQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.87_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtWNlpqZVBQdkpoRGpNVDA1M3Jrb2l2amhWcEVXYmJzelVOZFhzU2VqdHhtdVJDTS9QTFNmcnRSVG92ZXBCOGUrM3EyTlBRSU9DUjdZcnN1Rno5R0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU3ODI5CWZpbGU6Q2FiaW5ldENBRF8wLjUuODhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS44OApBajMvZklNTXNqMXpVazZIS3E4YzBHWndQR2NXaXE2MWNrNFpmb2NjVXNsQ2NKc3NsZDF2b0xpdVc2RlVCZkVJS2k3WU1xQVQvV1pKKzNMUExVUkREUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.88_x64-setup.exe"
     }
   }
 }
