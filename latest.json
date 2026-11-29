@@ -1,11 +1,11 @@
 {
-  "version": "0.5.65",
-  "notes": "A guide for your own AI\nAn AI connected to CabinetCAD (yours, or the built-in Assistant) gets a full guide: how CabinetCAD works, the cabinet codes (DB24-4, W3624-24...), part names, where settings live, every command, and what it must never do (send to the CNC, call a program safe).\nHelp › Copy the guide for your AI: paste it into any AI (ChatGPT, Claude...) at the start of a chat and it knows how CabinetCAD works.",
-  "pub_date": "2026-11-29T03:45:48.087Z",
+  "version": "0.5.66",
+  "notes": "Sketchpad gets a tool bar\nSketchpad has a tool bar down the left: Select, Box, Push/Pull, Move, Copy, Name and Delete. The tool you're in is lit up.\nBox: type the width, depth and height, then Draw it. Start from nothing.\nMove nudges the picked shape left, right, back or out by a distance you type, or turns it 90°. Copy makes a row of copies (how many, which way, how far apart; they start side by side). Name gives it its own name.",
+  "pub_date": "2026-11-29T03:55:29.243Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDg4Y3BsNWhRcEJYdFJSOHMyYnVhdFVyWDY3dVk4WHhZM2l2WENCcktKbW1WM2dRbmRRK21LQjFteWw3WXZtM0Y1YkxjMitxMzc4WjUxdUxzdS9Eb1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTIzOTQ2CWZpbGU6Q2FiaW5ldENBRF8wLjUuNjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS42NQprU2ZnU1hZRXNzRGxadjdjbzBUZTNtOE9RQ2FwOHBpNlFJenk3cVdOMzlUR0Jsa1JNbENSM3o0M3VnOVVzVnB0YXFOeEVhQlZJZ0FoaFYzM3Axa2JBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.65_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9sS1lkNlhteHY4UXNlZytMdHIwVnY2WnZFeUlPRDJWMUpzU2NWeEZjWnZoVks2TzBtaWNvd1dDbU1xYmRXbFUrT0JZKzVMTEJRSlNIa0tLcGxhcWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTI0NTI3CWZpbGU6Q2FiaW5ldENBRF8wLjUuNjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS42NgoyUkJUenJWMzZZbjZFNUt4Y294di9oRVdrczk5eDJlOXREeHI2SE5jTnlhSE1WNEVZRm1vdXRzei9NNzUzenpTT3FmamNka3F1T2RMV3pvSHdtclZBdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.66_x64-setup.exe"
     }
   }
 }
