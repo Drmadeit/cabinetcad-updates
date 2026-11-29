@@ -1,11 +1,11 @@
 {
-  "version": "0.5.81",
-  "notes": "Sketchpad pieces on the cut list\nA flat piece drawn in Sketchpad (a shelf, a panel, a top: up to 2\" thick) goes on the cut list and the purchase list at its real size, in the sheet the shop has at that thickness, grain the long way.\nFor now they're marked cut by hand: Sketchpad pieces don't go to the CNC until their pockets and holes are checked on the machine. A shape that isn't a flat piece (a box, a column) gets a note on the cut list saying why it isn't there yet.",
-  "pub_date": "2026-11-29T12:24:56.139Z",
+  "version": "0.5.82",
+  "notes": "Every job saves itself\nNo more Save worries: a job keeps itself a moment after every change (in the browser on the web, in its file on the desktop app). The top says \"Saved · just now\". Switching jobs or opening a sample never asks \"will be lost?\" any more.\nWarnings and notes no longer push the drawing down: a chip by the job's name shows how many, tap it for the list with each one's button. Short notes float for a few seconds and go.\nFill a gap in the middle of a run: right-click the gap (Fill this gap), and Add end fillers finds gaps mid-run too. Typing \"filler\" offers them.\nSheet maps and CNC lists use the same part names as the cut list and labels (Back, Left end), not UBack or UEnd (L).",
+  "pub_date": "2026-11-29T12:29:00.294Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdoYmJIaEQzSlZxZitFbHNhV004QjBLZVNmK0lZa25Mc0FSN0RENXNsVVkrZ0E0SUdZczlOS2lmMDlLQmV2dHZId09Eek1sYzlYbXpnazJQWjBmanc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU1MDk0CWZpbGU6Q2FiaW5ldENBRF8wLjUuODFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS44MQoxQ3NvcWtUVGF4OHQ4Y1puQlcvS1NvVCtOWXB3MkxRNTB4cEpHUzFCMG1YWkZNelRGaTdtNTYySnNITGw1aXFxMTJaNklKRGYrVXhSQzZmQkV0TFVEUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.81_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDAra1ZWYjc5dEwxQVh4R2JubUswd2Q0QTBYcW0zQU1lVWV4eVdQYnZyZXVnTmU4dHpEWWhrNlJaVWl2K0hXb0Radmp2ZVBDSzc2R3BIUm1XVElxT1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU1MzM4CWZpbGU6Q2FiaW5ldENBRF8wLjUuODJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS44MgpGWmd0bWNIMDNEVUp0eHZINktUZVRQYUlsT2wvcUdUNzBrN0FJR0Y1LzRlczBzbWY4YWZRVy9NSEduWDdyWkpHdmVxN0I3OG9vMmFycTVyNjZHZ2ZBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.82_x64-setup.exe"
     }
   }
 }
