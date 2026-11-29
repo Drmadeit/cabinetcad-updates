@@ -1,11 +1,11 @@
 {
-  "version": "0.5.53",
-  "notes": "Cabinet builder; Your jobs one row each\nJust a cabinet is now Cabinet builder.\nYour jobs: one row per job, the name on the left, the customer and address on the right.\nCheck for updates on Home answers right in the What's new card, beside the button.",
-  "pub_date": "2026-11-29T01:50:43.111Z",
+  "version": "0.5.54",
+  "notes": "Sketchpad, a screen of its own\nSketchpad opens on its own: the 3D room the whole width, no cabinet list, no cabinet panel, no Cabinet / Room / 3D switch, just its name, what to do, and Done (back to the room).\nThe stray \"0 more\" in the note strip is gone.",
+  "pub_date": "2026-11-29T01:55:44.329Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdEQWtmQWJvaVh4Q3hZbWJ1OXZ1Q1FvZDlkZis2MXd5MUloR28wb0VyNXdyVE9ydzM3Wk5YVkxpck9KdkNzWTdjbDY4S2VOMGxrdTMraFBGNHRWN0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE3MDQxCWZpbGU6Q2FiaW5ldENBRF8wLjUuNTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS41Mwo2ZGx6MVN6dFVCOXlOb1hZaXArYzJFTWVBS3ZGM0dQdU5TMk4xOXN4K0JaVk5jV1ovdGdKYVhJZHBhK0FIV0ZWcFVzRGV3ZGhicGFhN0FMdFhKMENDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.53_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhMNmRwVW5QREYyejNDckNIcUtveUdNcVQvSDlPN25IeWhYS0xoMytMTktUYmdXN21iNTJQU2RvalAvbFUxNkpoSkIwbnlwY0pZdHhvMy8zeHNXaVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE3MzQyCWZpbGU6Q2FiaW5ldENBRF8wLjUuNTRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS41NApqN2FoYWJ6S3hXZzFUSG8vQ1NLM2Q1ak9VZ2hIQk1DNi9GbmlFcFBmb0F4bXowY25ZSlQzOCtCcWZ0VWhqSXZkQUVOWTQ0aW9vKy9abmM2OFpnNXBDUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.54_x64-setup.exe"
     }
   }
 }
