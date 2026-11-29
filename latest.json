@@ -1,11 +1,11 @@
 {
-  "version": "0.6.2",
-  "notes": "Make it a… folds away\nThe Make it a… box folds to a small tab until you want it: move the mouse over it (or tap it) and the code box opens; it folds again when you leave it empty. Escape folds it too.\nIt's in the Hood builder as well: type B24 there and the hood becomes that cabinet, in its place (one step to undo).",
-  "pub_date": "2026-11-29T17:00:18.075Z",
+  "version": "0.6.3",
+  "notes": "Learn Sketchpad in two minutes; a round of break-it fixes\nMake a side table: the first time you open Sketchpad, a small card beside the tool bar walks you through drawing a leg, copying it into four, putting the top on the legs, rounding its edge and joining it. It moves on by itself as you do each step, and Skip is always there. Start it again any time from Help.\nHelp has one-page guides for people coming from SketchUp or from Fusion: their keys and habits next to ours, including where we differ.\nHover over any Sketchpad tool for its key and what it does, with a small picture.\nA break-it run of thousands of random steps found and fixed: a piece put in from the library could bring a Cut this on the CNC tick nobody ticked (now never); a tiny hole or shelf spacing could freeze the program (now refused); a damaged library file could crash the cut list; copied joined pieces stayed joined to the originals.",
+  "pub_date": "2026-11-29T17:58:47.261Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9YMHZxVE9BVG14b1NYZzc0cE5yYXh1aXF4SGovRnZ5S3Z1WnlvM3hSbW9MQ0trRUlhUzdCazZiV1NhN2oyb1h1bUNEa0hmbWNrUklWSXZRdGNYaVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcxNjE2CWZpbGU6Q2FiaW5ldENBRF8wLjYuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjIKdHlqQ2xQakJweTRWbEtKcU9DWXhQbXVJUVR2bXdwZkpJSGJHeWZIRXd0TTZlenpkMWRqY1Q2azc2Tndad2srdWN6YnMyNFYrUWZVM0YvakthME5lQkE9PQo=",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRlWEFKOGRVKy9RSE96eFNlakxXZWozbFA4cXpYK0xKS1duekJsWE9xL0ptOWU4NWNRdW5xL3hIME15cno3cjNZRjdUc2F2SjM3Y1EvdkNXaXBvN1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTc1MTI1CWZpbGU6Q2FiaW5ldENBRF8wLjYuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjMKek0yTkNCb0xBTVZKV1kvbFc0bjdWWUZJbGlHcXhsSjJoT0NXY005VW83alNUdmdUOFd4TmdybFYwS0NIalI3U1dmalh2WVlTOUpvaWhpaXpXTFRTREE9PQo=",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.3_x64-setup.exe"
     }
   }
 }
