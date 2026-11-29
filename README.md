@@ -1,12 +1,14 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.6.10 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.6.10_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.6.11 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.6.11_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.6.10: A cleaner Home on a phone
+What's new in 0.6.11: Your jobs, tidier
 
-- On a phone, Your jobs shows just the job names: no dates, counts or addresses. A bigger screen still shows them.
-- The page cards on a phone (Home, Design, Drawings…) all read the same, and the page you're on is a colored card with a colored edge (this came in 0.6.9).
+- Your jobs is a bar that folds: tap the arrow to fold it away. Tap Your jobs › to see all of them (Home shows the newest five).
+- Job names line up on the left and SAMPLE on the right, in its own column.
+- + New job sits beside Practice job, under the list, and stays there when the list is folded.
+- This week is off Home: it's in the File menu (and the search box) when you want it.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
