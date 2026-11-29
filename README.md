@@ -1,14 +1,15 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.5.99 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.5.99_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.6.0 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.6.0_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.5.99: Sketchpad pieces on the CNC (when you tick them), My library, and a faster Sketchpad
+What's new in 0.6.0: Sketchpad joinery, section cuts and instant opening; a banding choice
 
-- A flat rectangle drawn in Sketchpad and given a sheet material can go on the CNC: right-click it › Cut this on the CNC. It's nested with the cabinet parts and cut around its outline only, with the same bit, ramps and onion skin. Air-cut it first.
-- Only plain rectangles qualify, and only when you tick them. Anything with pockets, holes, curves or edge profiles stays cut by hand and says why. A banded piece is cut smaller by the banding's thickness (asked before any program), and a ticked piece can be cut again from the shop floor. The AI can't tick it.
-- My library: right-click a shape or group › Save to my library, then put it in any job from the Library panel (click it, then click in the room, or drag it). It comes with sample legs, a bun foot, a knob, crown, cove and an ogee edge.
-- Sketchpad is much faster on big models: moving, undo and redo no longer rebuild every shape.
+- Joinery in Sketchpad: pick two touching pieces, right-click › Join these, and choose a dado, rabbet, mortise and tenon, dowels, pocket screws or screws. The joint is cut into both pieces, shown on the drawing and the cut list, and the dowels and screws go on the purchase list. Joint sizes are starting guesses, and jointed pieces are cut by hand for now.
+- Section cut (key X): click a face to slice the model there and see inside (pocket depths, dados, a drawer in its box). Drag to move the cut; X again turns it off.
+- Hide a shape or group, or show only the picked ones, from its right-click menu.
+- Big Sketchpad models show at once and fill in, instead of freezing on open.
+- A new shop choice: cut banded parts smaller by the banding's thickness. It starts at no (the parameter file you sent bands nothing), so nothing you cut changes unless you turn it on. If you do, air-cut first.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
