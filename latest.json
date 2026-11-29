@@ -1,11 +1,11 @@
 {
-  "version": "0.5.98",
-  "notes": "CNC page readable on a phone\nOn a phone, each shop choice on the CNC page now reads top to bottom: its name, the value box, what it does, then That's how I do it. The value box no longer covers the name.\nOn a phone, \"Make <cabinet> a\" puts its words above the code box, so a long name isn't cut off.",
-  "pub_date": "2026-11-29T15:35:05.532Z",
+  "version": "0.5.99",
+  "notes": "Sketchpad pieces on the CNC (when you tick them), My library, and a faster Sketchpad\nA flat rectangle drawn in Sketchpad and given a sheet material can go on the CNC: right-click it › Cut this on the CNC. It's nested with the cabinet parts and cut around its outline only, with the same bit, ramps and onion skin. Air-cut it first.\nOnly plain rectangles qualify, and only when you tick them. Anything with pockets, holes, curves or edge profiles stays cut by hand and says why. A banded piece is cut smaller by the banding's thickness (asked before any program), and a ticked piece can be cut again from the shop floor. The AI can't tick it.\nMy library: right-click a shape or group › Save to my library, then put it in any job from the Library panel (click it, then click in the room, or drag it). It comes with sample legs, a bun foot, a knob, crown, cove and an ogee edge.\nSketchpad is much faster on big models: moving, undo and redo no longer rebuild every shape.",
+  "pub_date": "2026-11-29T15:51:20.900Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDk5MWpoWnBMNnN1V2g4eFJENmhHeFpSVkh0ME5BWUh5UytMOFhFbjJvZERYQ09tUDNMOWQ5bXJSS3dlaG9NT1JzZkxZSE9wZTB5bnpaM2tRS0pRWWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY2NTAwCWZpbGU6Q2FiaW5ldENBRF8wLjUuOThfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS45OApWTlJuWk1LTHRBUXFvdGlUaVJwRmJqTXN3RzJqL2pjSEk4bWNad3hoWXhKc0FFVHhpa3NSZGNjV2twVUlVaGVIMDBvMTNkWEFJeVc1UWVlMy9PNUtBZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.98_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHgwbHhxcm11dHIvSDVROUQ3OVhLZ1FYM0F0UVpkODhCcE5GcFA3TWtmR1FrTzA1U2VSSDd1bmZXcFRiRUNsWlc5Tk41REZWbForM05OaXFLS0lZTXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY3NDc4CWZpbGU6Q2FiaW5ldENBRF8wLjUuOTlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS45OQo5QjVSNzM4eVY2RTJuWk1LVmgrdFNHaW1qNDFjU0NGZEQvMmw2c2k3cEJqSlVVVnp3N1o1eFd4OTByVWpsM3RwM1A1a3A2QW45MG5rS1g0VWFnYU5BZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.99_x64-setup.exe"
     }
   }
 }
