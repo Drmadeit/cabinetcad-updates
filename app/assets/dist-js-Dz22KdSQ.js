@@ -1,0 +1,1 @@
+import{o as e}from"./index-CK2Ln7G5.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
