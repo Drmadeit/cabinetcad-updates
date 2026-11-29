@@ -1,11 +1,11 @@
 {
-  "version": "0.5.86",
-  "notes": "Sketchpad: hide the room\nHide the room (top of Sketchpad's view) takes the kitchen's walls and cabinets out of the way, so you can draw on the floor and your shapes; Show the room puts them back to sketch against them.",
-  "pub_date": "2026-11-29T12:50:27.629Z",
+  "version": "0.5.87",
+  "notes": "Cleaner drawings and lists\nCabinet names on the elevations are never crossed by door, drawer or hood lines: base names in the toe kick, upper names just under the cabinet, on a white tag.\nIsland drawings print bigger, with no empty wall box. \"Your shop\" no longer prints; a note by Print asks for your shop's name.\nHood builder: one name box, a Build notes card, choices and parts list wide enough to read, and a warm-toned model on a floor.\nCut list columns line up across materials; every purchase table starts with the quantity.",
+  "pub_date": "2026-11-29T13:05:05.724Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVSUDMyaUNsSHVHU256SEFNWmRSWEFjdlVGL24raFdTeHh1dWt3VGxaUFFSeHdvZWxWdmgybUZWLzc5UEYxNWhjRUFyRkZYdHk0SEVBM1k1SXhRdEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU2NjI2CWZpbGU6Q2FiaW5ldENBRF8wLjUuODZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS44NgpuNTQ3cFpSNEFBUStTcDNMWmVRWlRPOFdIR0F5cUlUTEtzcnlSQmU3U1lZMFEzRVU2cDJTYVY1N3dLSW5IeXRUeUh6RVRKQm9JZjNrWnZHSTg0TFRDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.86_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJEdTVEYW1ydW9iOU1sTlFodFQrV09EWnNRRzI4N3hUY2tZeDJJRzJVdWlPelpLdnh2OVNEUm51aDBEV1BSZG44bzJwQ1c3ZDlkd0hXdXRLTzVJa1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU3NTA0CWZpbGU6Q2FiaW5ldENBRF8wLjUuODdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS44Nwp6U3RpQVBKZ1E0QjRjMGU3YU41SXh6K1Nwb1VoVVZrSmlsclJlcG92UkRxdFg2c1ZJQXB0dHVQdHJyQzl4cGhVbFVMN3ZmWk1OT3llenR1cWwrWmxDQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.87_x64-setup.exe"
     }
   }
 }
