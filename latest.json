@@ -1,11 +1,11 @@
 {
-  "version": "0.5.91",
-  "notes": "Command box, hoods over the range, and only you confirm what the CNC uses\nCommand box: press Ctrl+K (or /, or the search button) and type to add a cabinet, find a part, open a setting, run an action or open a job. 1, 2 and 3 switch Design's views; ? lists every key.\nHood over the range from the Hood builder, drawn with its slope when it's tapered, with plain part names (Left hood base side).\nOnly you can confirm a material or a shop choice: the AI helper can suggest and set ordinary values, but anything the CNC relies on that you haven't checked stays waiting for your OK.",
-  "pub_date": "2026-11-29T13:32:13.584Z",
+  "version": "0.5.92",
+  "notes": "Prices on the purchase list, and a shop cost sheet\nThe purchase list shows what each line costs. Purchase list › Shop cost sheet adds labor, overhead and profit, and gives a price for the job. It's private: for you, not the customer.\nNone of the starting prices are yours yet: they're placeholders, and the sheet says \"Not your prices yet\" until you set them. A price of 0 means not priced, never free.\nSketchpad: the first press-and-drag draws a box straight away (it used to turn the view), and a stray Backspace no longer throws a shape away. Delete does, or Backspace on a Mac.",
+  "pub_date": "2026-11-29T13:37:36.319Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVxZVBaalEzeHNyQm4vZFF4NXJHQThBYmdPLzRGMGNvV21PV1Z1QUNNU1VOa3hoV3MzeWR2UFZSOXE3UEV6YktVaUcvSk52ZURlMTlDZnR3b1JOZFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU5MTMyCWZpbGU6Q2FiaW5ldENBRF8wLjUuOTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS45MQpmZ01OTndTTmVwY2N6WGhYRmlJbVNQR3ZkeHdRUjF2SHV6Q0ovVXV0K2NTempBNHU1ZWpFa3ZXVlIrWExmWG45dldXbnM4WW9uNjFWd21ma29NMFRDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.91_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDZwdmx6YW9DVkZ2VUE2V0pBZDFJM0ZaMDVSK0VscUdiM1NCMDZrZnhoWWdSakZRZjQ3MVRTSTZGNVJkUWp4L012NzRHcVJqbnM4bkY3eWxBekhPN3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU5NDU0CWZpbGU6Q2FiaW5ldENBRF8wLjUuOTJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS45MgpKNnlTdytNMWFneG5qaFhSbFp6MGdlZ2RicmlVYmlRL2tBanhSempvOS94T0IvRU13THVyWEozeVRrUXdHYURMeFE5cVNESlI4S0JwMzZ2cnhFRGhEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.92_x64-setup.exe"
     }
   }
 }
