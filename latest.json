@@ -1,11 +1,11 @@
 {
-  "version": "0.5.47",
-  "notes": "Updates you can't miss\nA new version shows as a bold blue band across the top with a big Update now button, never folded into \"1 note about the job\".",
-  "pub_date": "2026-11-29T01:10:59.599Z",
+  "version": "0.5.48",
+  "notes": "Updates in What's new\nOn Home, What's new leads with a newer version when one is ready: Update available, what's in it, and Update now. Anywhere else it's the band across the top, which never stops you working (Later hides it).",
+  "pub_date": "2026-11-29T01:15:43.855Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHd6cEVkY0lJWG1LbTY4ZGoxTnZpeTU4V3ZBWXkxUDg3OW9XV082NENCQTVKYWoyclV5MDZDWURFdXhsWjRUMnB5K3NveGxpUkR0OEdSZXZ3dHd0T0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE0NjU3CWZpbGU6Q2FiaW5ldENBRF8wLjUuNDdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS40NwptYnJhRm9JUnpadVhFdWJvdTZuNG1wRzJUcDZWRXNES1Y0MVFUSVJGUnRNTVJ1MnhEVFhkZ1N0RlpYdUxWeTRRWUI4NzBEVVZwZE05RXFmWncxcExBQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.47_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdwM3NQOGlGK0crWXhFMmhSbVh5bDBmR004U3lBRTl4M0NCUm8yV1NCdUdIUHJoT1kwdWNXc0xVRHVqOE0rUTVIZlNoYVNwdlp4bW5PSStkUVR2R2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE0OTQyCWZpbGU6Q2FiaW5ldENBRF8wLjUuNDhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS40OApjclVmQWw3OU5SSGJkUXlNMlVCanp4YURuYVpnK1pyaUs5WGdpaXIrZjF4bGdvQ0h3MjN6NTE1M3JxeVVveXZOSkZmd3pROGF5a252L2ExRXVRdVRBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.48_x64-setup.exe"
     }
   }
 }
