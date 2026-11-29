@@ -1,11 +1,11 @@
 {
-  "version": "0.5.74",
-  "notes": "Sketchpad: components (linked copies)\nRight-click a shape: Name it, Make component, Turn 90°, or Delete. No card needed.\nMake a shape a component and its copies stay linked: change the shape of one (a pocket, a chamfer, a push) and every copy changes. Four table legs, one edit.\nPick one and its linked copies show light blue. Make unique (right-click) cuts one loose so it can change on its own.",
-  "pub_date": "2026-11-29T11:18:12.253Z",
+  "version": "0.5.75",
+  "notes": "Sketchpad: named sizes\nName a size once and use it anywhere: with nothing being drawn, type leg = 28 and Enter. Then type leg (or leg - 3/4, 2 * leg, (width - 1-1/2) / 2) wherever you'd type a number.\nChange a size and every shape that used it changes: four linked legs at leg = 28 become 30\" when leg = 30.\nSizes on the tool bar lists them all: what each is and what it comes to; change one in place.\nSketchpad always shows a 1-foot grid and the red, green and blue axes, and an empty job now opens with a floor to draw on.",
+  "pub_date": "2026-11-29T11:40:05.764Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNPWmp5bnNYMWpUc0tXbTZvYTMwMVNaeGR4VmJaTFlNTWlWS3QyZVJFL1R4dWNOR1lrNkFqTWI3bXRMUjdIWm5zNUhmTGtpZzlZZk5NNUJqVENDNHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTUxMDkwCWZpbGU6Q2FiaW5ldENBRF8wLjUuNzRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS43NAo0T3hUNkVLVjNiV09zZzB4Vm9CcUI2RDV6NUZaVjNKb1JXV0tlQW05SlhJVFhPL080QXFqNWNEOTlZZVhpRUw0N01tY0VGZHp0OWVXUTMvTTFLWHdBZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.74_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFabTRNTDRuYjRpL2Q3UUE5dkw5WG55THdtYUVUZnU1c2pQbS9EZzBhNnVWVHE0bFRsL05MR21SS1ZCTktjUXBNMDNpTUhuVDYrL3BxaGhSaFpIbUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTUyNDAzCWZpbGU6Q2FiaW5ldENBRF8wLjUuNzVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS43NQpBQnRvVkpLaGNtdkpQek1BbGppVEVGUk54WGJIVEZZQmhycmw1cjcrMmpoODd3VEhrTWFZb1dlTFdGVkRQRm9QNWpFYzQvdDMzMWc0OEl5YkMycWFBdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.75_x64-setup.exe"
     }
   }
 }
