@@ -1,14 +1,15 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.5.75 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.5.75_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.5.76 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.5.76_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.5.75: Sketchpad: named sizes
+What's new in 0.5.76: Fixes from the shop tests
 
-- Name a size once and use it anywhere: with nothing being drawn, type leg = 28 and Enter. Then type leg (or leg - 3/4, 2 * leg, (width - 1-1/2) / 2) wherever you'd type a number.
-- Change a size and every shape that used it changes: four linked legs at leg = 28 become 30" when leg = 30.
-- Sizes on the tool bar lists them all: what each is and what it comes to; change one in place.
-- Sketchpad always shows a 1-foot grid and the red, green and blue axes, and an empty job now opens with a floor to draw on.
+- Drawer fronts are named by where they sit: on a drawer base the top front (the short one) is Top drawer front (DB18TopDF), the bottom one BotDF, and Drawer 1 is the top drawer. They were upside down, so labels could send fronts to the wrong place.
+- Drawings fit the screen: the whole page shows at once on the laptop, iPad and phone (scale bar and page number too), and fits again when the window changes or the iPad turns. Printing is unchanged.
+- A lazy susan seen from the next wall shows its door and its name on the elevation, instead of a blank box.
+- A cabinet that isn't in the room but still counts in the cut list, sheets and hardware now gets a warning that stays until it's placed or taken out (Take it out).
+- On the web version, saved jobs show on Home's Your jobs, one click to open.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.

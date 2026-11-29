@@ -1,11 +1,11 @@
 {
-  "version": "0.5.75",
-  "notes": "Sketchpad: named sizes\nName a size once and use it anywhere: with nothing being drawn, type leg = 28 and Enter. Then type leg (or leg - 3/4, 2 * leg, (width - 1-1/2) / 2) wherever you'd type a number.\nChange a size and every shape that used it changes: four linked legs at leg = 28 become 30\" when leg = 30.\nSizes on the tool bar lists them all: what each is and what it comes to; change one in place.\nSketchpad always shows a 1-foot grid and the red, green and blue axes, and an empty job now opens with a floor to draw on.",
-  "pub_date": "2026-11-29T11:40:05.764Z",
+  "version": "0.5.76",
+  "notes": "Fixes from the shop tests\nDrawer fronts are named by where they sit: on a drawer base the top front (the short one) is Top drawer front (DB18TopDF), the bottom one BotDF, and Drawer 1 is the top drawer. They were upside down, so labels could send fronts to the wrong place.\nDrawings fit the screen: the whole page shows at once on the laptop, iPad and phone (scale bar and page number too), and fits again when the window changes or the iPad turns. Printing is unchanged.\nA lazy susan seen from the next wall shows its door and its name on the elevation, instead of a blank box.\nA cabinet that isn't in the room but still counts in the cut list, sheets and hardware now gets a warning that stays until it's placed or taken out (Take it out).\nOn the web version, saved jobs show on Home's Your jobs, one click to open.",
+  "pub_date": "2026-11-29T11:56:37.693Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFabTRNTDRuYjRpL2Q3UUE5dkw5WG55THdtYUVUZnU1c2pQbS9EZzBhNnVWVHE0bFRsL05MR21SS1ZCTktjUXBNMDNpTUhuVDYrL3BxaGhSaFpIbUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTUyNDAzCWZpbGU6Q2FiaW5ldENBRF8wLjUuNzVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS43NQpBQnRvVkpLaGNtdkpQek1BbGppVEVGUk54WGJIVEZZQmhycmw1cjcrMmpoODd3VEhrTWFZb1dlTFdGVkRQRm9QNWpFYzQvdDMzMWc0OEl5YkMycWFBdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.75_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9PZ3RUQitYU2ppeURRMWNTYW1tS1U0WmdiSTZVUHF5d0QzVXVCbW1NZnNHZ2U2b1oydzJ2NWFsZXpsUG81V1Z5ckQ2Z1RucituTUZqcTVBais3K2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTUzMzk2CWZpbGU6Q2FiaW5ldENBRF8wLjUuNzZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS43NgpvQUVFd0xvUDZQRmd2UXNSSStIQVJrNVFLVWlwWXhrSE9MS0Zma3J2K0YwVkdhWiswelZUWjkvM1h2K1JTQ1FJdHFOSncyMW4ydHUraWIwdXNtc3pCdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.76_x64-setup.exe"
     }
   }
 }
