@@ -1,11 +1,11 @@
 {
-  "version": "0.6.6",
-  "notes": "A new look, and dark mode\nA cleaner, more modern look across the whole app: one set of colors with one accent, the same buttons everywhere, clean line icons in place of the old symbols and emoji, and even text sizes. Nothing works differently, and the CNC page's warnings are just as easy to see.\nDark mode: it follows your computer or phone, or pick Light or Dark under View. Drawings and sheet maps stay white like paper.\nTwo tabs (or the app and the web version) open on the same job no longer write over each other's newer work, and taking out a job's last cabinet is saved.\nTyping a code over a hood, a corner cabinet or a panel makes that cabinet (it used to say it couldn't), and a hood made into a base comes down to the floor.",
-  "pub_date": "2026-11-29T19:35:13.685Z",
+  "version": "0.6.7",
+  "notes": "The phone pass, the hood's parts, and Sketchpad by finger\nOn a phone, every page leads with what to do and folds the rest: the cabinet card, the cut list, the purchase list and cost sheet, and Job settings. Each fold shows its heading and count, so nothing is hidden without saying it's there. Press and hold a cabinet for its menu.\nHome on a phone or iPad puts your jobs first. Sketchpad on a phone has one strip of tools across the top (slide it sideways), with what to do next right under it, and the model gets the rest of the screen.\nJobs on and off your phone: File › Share this job sends it by AirDrop, Messages or email, and File › Open a job file… opens one from the Files app. The cut list shares the same way.\nHood builder: pulled apart, tap a part to see its name, size and material. The Drawings page can add an exploded hood page with numbered parts. A hood too big for a sheet (a 60\" front) says so and suggests a seam or 5x10 sheets; it never goes into a program oversize.\nSketchpad by finger on an iPad or phone: tap to place points, drag to push or pull, press and hold for the menu, and a number pad for every size.",
+  "pub_date": "2026-11-29T20:01:04.151Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtJNGE3L2c0Y1I0eldiZyt3dmhmT3N4VlBXMmc0Zm5ydWVjalgwU09kQnZ2WlRBRUhlWW1rRFlHOENWdXZzTGxTNWErQmRUak1IK2xoOHQzUGhhaUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTgwOTEwCWZpbGU6Q2FiaW5ldENBRF8wLjYuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjYKcWtNdE9vc041VG9GU08raGhlR3BFc2hUa1dENGtxZVlkZ3hHUVdlbExOYlJBSThVMXhQSUFZOVpNZ0dDbHJCcGowRGNHb25TZFk2VjJPN1BlcWZHRFE9PQo=",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDdMWDlTVG83MGoxT01OZk9jVGdLQWdQdnRFSHc4MFE0b0FOcXJ2WUhoV1FHbmJlZElLZm8rdlV6ck9CTzF2M0lKUkpXNlhPc1E0UHZkL2tpQVFiK1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTgyNDU4CWZpbGU6Q2FiaW5ldENBRF8wLjYuN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjcKb3RsVDNveXNVSE53ZnJla3lMaFJKRmU2REJRVEZEd3lZQmFrZGROblFSeWcxZVYrY2dkZ3hwSlgyMmcxVVB5cEM0QnVtQ1UwNStKZVlIcUp3S0p2Qnc9PQo=",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.7_x64-setup.exe"
     }
   }
 }
