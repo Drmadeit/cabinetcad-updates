@@ -1,11 +1,11 @@
 {
-  "version": "0.5.42",
-  "notes": "DB24-3 is the standard DB24\nDB24-3 makes the standard three-drawer DB24, named DB24. Only a count other than three (DB24-4, DB24-2) changes the name.",
-  "pub_date": "2026-11-29T00:37:31.916Z",
+  "version": "0.5.43",
+  "notes": "The Cabinet view, uncluttered\nOn a computer or tablet, the Cabinet view gives the drawing the whole width. ☰ Cabinets opens the list of cabinets as a card (picking one closes it); ⚙ Settings opens the cabinet's settings as a card. The Room and 3D views keep the list beside the plan, where you need it. The phone is unchanged.",
+  "pub_date": "2026-11-29T00:42:30.392Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhNTHdxOElSK2ovN0RkZUNucjRSSEpyR2xHTlZiS1dLb0prbzNEdkYvVS9OR1phTzl4cEtndWJ4eWVUbkN0M1dQamhQY0luZEIwK25rU0JtRUJMSFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTEyNjUwCWZpbGU6Q2FiaW5ldENBRF8wLjUuNDJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS40MgpvTVppTzBFc042ZCtuSmI3WEVGUnZ1cjdlYStIMGcvTWJzTEQraW9yWEhkSFhuQWpVY2REZ09TS0llMHBvQW9LOHNvWXJseVFIQ1V4V214TTh3SHJBQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.42_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDZvUmJabHl0UlViUnM0U1h4eFkwVVdzWG9QREhvSG04UFNmQm5uUzhobG9Bek5DT2FvYnNKUUd0cEZEWDcxYkhkNWpXR2VhdjNJUHc0TzZGMUM2WVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTEyOTQ5CWZpbGU6Q2FiaW5ldENBRF8wLjUuNDNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS40MworeW9Wd1VaVjlrWjZLYTZQQkEzK1lOTmtMcVlYckVvUWprbEtNcWpaOGRVWjYzY3NjdTNRYXFlZ044WG1FQ1lPVkNKbTcyQndML0FqVmNPcjZhZC9EUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.43_x64-setup.exe"
     }
   }
 }

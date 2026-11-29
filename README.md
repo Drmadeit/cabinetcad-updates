@@ -1,11 +1,11 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.5.42 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.5.42_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.5.43 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.5.43_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.5.42: DB24-3 is the standard DB24
+What's new in 0.5.43: The Cabinet view, uncluttered
 
-- DB24-3 makes the standard three-drawer DB24, named DB24. Only a count other than three (DB24-4, DB24-2) changes the name.
+- On a computer or tablet, the Cabinet view gives the drawing the whole width. ☰ Cabinets opens the list of cabinets as a card (picking one closes it); ⚙ Settings opens the cabinet's settings as a card. The Room and 3D views keep the list beside the plan, where you need it. The phone is unchanged.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
