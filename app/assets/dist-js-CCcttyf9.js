@@ -1,0 +1,1 @@
+import{o as e}from"./index-BECH_759.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
