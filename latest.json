@@ -1,11 +1,11 @@
 {
-  "version": "0.5.96",
-  "notes": "CNC safety check; Sketchpad arcs, dimensions, drawings and export\nAnything the AI changes now waits for you: the CNC page lists its changes, and no program goes to the machine until you press Accept (or Undo them). Only you can accept.\nA safety check of every way into a G-code file found and closed eight more gaps. Face-frame stile and rail widths and pull positions are now asked before they're used (they were guesses). A toe ladder left over from before a change is held, not cut. Moving a bit to another slot marks saved programs out of date. The G-code itself didn't change.\nSketchpad Arc tool (key A): click the start and end, then bulge it or type the radius. Typing r2 while drawing rounds a corner. Curved sides push, pull and cut like any other.\nSketchpad Dimension tool (key D): click two points and pull it out; it stays on the model and follows changes.\nSketchpad work on the Drawings page (front, top and end views with sizes and a parts list), and export as STL, OBJ, or DXF for a flat piece. Never G-code.",
-  "pub_date": "2026-11-29T14:45:20.553Z",
+  "version": "0.5.97",
+  "notes": "Sketchpad: Follow Me for moldings, materials, saved views\nFollow Me (key W), for moldings: draw a crown or ogee profile, press W, click the edges of a face (or its middle for all the way round) and Enter. It's mitered at the corners and follows the box when it changes. Drawn square to an edge, it cuts an edge profile instead.\nMoldings go on the cut list as solid wood, one piece per run at its long-point length, with the lineal feet.\nMaterials: right-click a shape › Material and finish. Make it maple ply, oak or a paint color. Wood shows its grain the way it runs (and you can turn it), a face can have its own finish or edgebanding, and the cut list and purchase list use the material.\nSaved views: keep a 3D view by name and get back to it in one click; put it on the Drawings page as a picture.",
+  "pub_date": "2026-11-29T15:13:40.693Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDdLY0NKampGc0lEQjEzanJqc2lhS2dENDczN3JiSTJZd0pTdnlyd2NsMW9qemROeGZieEplUlN5Z0kwL21zU2JBdWdraUtFYTVDcS9Zd2g2RlRSZ3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTYzNTE4CWZpbGU6Q2FiaW5ldENBRF8wLjUuOTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS45NgpiMktYWnExVFVtZ0VSd1lyNGFWRUpSZmlKWlFvMTlrVWVBSlQxUWNObHJxREtMWHk5TmRldmNwTGU5Qm9TYzhRK2p3MzV6aGRCQmljZFh2ZWRLTmNDdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.96_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHg3WUJ0NC8zM1ZIMmNWRHdmcmR3cFZlamtIZDZ3d0IrdDVSelhCelRSZ0UzNVdDZk1DRGl5aVF3S3AyaUEyL3NSTWFFc1BWSW5LMmVTQXg0SzJNQ2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY1MjE4CWZpbGU6Q2FiaW5ldENBRF8wLjUuOTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS45Nwo2a3lXbjI2KzlVc0dNcS9RMGZGUHN3SGF2ZUF6M09DdXhpVk1JVXp1WEJ3M0JGM2R4elVqNW9TQ2tLUzFGZlZKTVIyOEdEZjRQV0hQQ1p2c1R3LzlEdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.97_x64-setup.exe"
     }
   }
 }
