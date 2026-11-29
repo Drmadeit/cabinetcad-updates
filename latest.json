@@ -1,11 +1,11 @@
 {
-  "version": "0.5.93",
-  "notes": "Sketchpad: build up, not just across\nDraw a Box on the top of a shape and the new piece sits right there: a tabletop on its legs, a drawer box on a shelf.\nMove and Copy take a third number for up: type 0,0,30 and Enter to lift a shape 30\". Copy a shelf with 0,0,12, then type x4 for 4 copies stacked 12\" apart.\nThe shape's card has Up off the floor, to set the height exactly.",
-  "pub_date": "2026-11-29T13:52:38.791Z",
+  "version": "0.5.94",
+  "notes": "Sketchpad: Tape measure, whole-face round-overs, square moves; prices you can trust\nTape measure (key T): click two points to read the distance. Click an edge, type a distance and Enter to put a guide line there that shapes snap to.\nRound-over: click the middle of a face to round over (or chamfer) all four edges in one step, with one number to change.\nMoves stay square unless you mean it: near red or green they snap square, otherwise the readout says how far off. Type 18,0 to place a shape exactly across and out.\nShift+Z zooms to fit your shapes, and pockets are shaded so you can see how deep they are.\nShop cost sheet: the price says when it rests on guesses (spare sheets and waste count too), a $0 rate reads as no rate rather than free labor, and floating shelves get build and hang time.",
+  "pub_date": "2026-11-29T13:58:48.253Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVjL0ZqenkraHZyb2NobnRKVXkwWmZDeDVRdjJrQ2ZEbUd6dUpNV3U4QTFPcHczdzVVL2hKQStmbXE2N0p2a0NZNnVxNXdLRUpKVHZpZEIrS2dNd1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTYwMzU3CWZpbGU6Q2FiaW5ldENBRF8wLjUuOTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS45MwprMGtLUmRVN2lPWlluM1ZVQmNYL2N0N2tReHMySzhkcmMzSWJxakdBUzJkM2RzcUt3WEJwMWQ3cWJSRDZvUmZYOGQ4MHNEV2lVT3FqQVFYWFZaeHNBZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.93_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNIeDVNZ1BnKzR3dXBFcmxEOG5rUkZ6bnZuQ2taYXdaL25kWkwra3p4cVBad2JRTDRZME1OeDQ5eWR5cjFoeDhGc3c3ZTdmZ010YmlPZGRNOW5ZTVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTYwNzI2CWZpbGU6Q2FiaW5ldENBRF8wLjUuOTRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS45NApDeUdidld6dHB1SjJOWkhxNTByclM1enFSalBzY05KczVxQU9IQ2ZyTThDWEVsWCtGQnE5WmJ6UkowQVN0VnQzTTRpK2pKSWc1eUlJQmR2cFBtR1pEUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.94_x64-setup.exe"
     }
   }
 }
