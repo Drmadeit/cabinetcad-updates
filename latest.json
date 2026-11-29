@@ -1,11 +1,11 @@
 {
-  "version": "0.5.44",
-  "notes": "Ready-made cabinets as cards\nThe \"+ More...\" list is gone: every ready-made cabinet is a card you can see, grouped (Bases, Vanities, Uppers, Tall, Corners, Appliances, Other pieces), with the code and what it is. Tap one to add it. The cabinets already in the job are listed under them.\nThe Cabinet view's drawing stays put when the Cabinets card is open (it vanished for a moment).",
-  "pub_date": "2026-11-29T00:47:37.470Z",
+  "version": "0.5.45",
+  "notes": "Hood builder goes straight in\nHood builder (the page button or the Hood card) opens the builder straight away when you haven't saved any hoods; the \"new or one you saved?\" question only comes up when there's one to pick. Design takes you back out of it.",
+  "pub_date": "2026-11-29T00:51:52.394Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9hNTZ4djUvRW9Xb3d3dm80eW5NTTZTMXc2KzRWSmpxSEdLU3RmUnNYYmdQbCt3YmdpMFhLQTYzR3VLWTBIYVU0L0F6eGErNVV6UTFjekZMOUJUaHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTEzMjU2CWZpbGU6Q2FiaW5ldENBRF8wLjUuNDRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS40NApjOVQzR1NPbXNuL2RxR1Y2Skx4dEo2S1hhZi8vUEZjendiLzJpNW5FM2JoYWdJMjFiRHQwZUt3YXh6SldNSUcxcENFTlYwc0FDSHNpNWhDb1IvM3FCQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.44_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDF1N1ZKSld2WXpCZjlHTXowckQ0Z3JrclIveDFIT3VEc1ZJM29hSzlsVkc0ZEtEWU1lcmdVK2ZaZHNHZ1d5S05SYWQyY3hBZngyODZlcXVFSXRaOWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTEzNTExCWZpbGU6Q2FiaW5ldENBRF8wLjUuNDVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS40NQpZTUpMcTYvck01cktwUUxLUlRLSEVqM2xoTjVicDl1SnJyQXlZYS9MQ0x2UnZnenF2cXRKbXdNcHpodk44d3RXTkRKdzd3VHllMkZaenIzR1RrT2VDdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.45_x64-setup.exe"
     }
   }
 }
