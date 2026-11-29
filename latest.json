@@ -1,11 +1,11 @@
 {
-  "version": "0.6.11",
-  "notes": "Your jobs, tidier\nYour jobs is a bar that folds: tap the arrow to fold it away. Tap Your jobs › to see all of them (Home shows the newest five).\nJob names line up on the left and SAMPLE on the right, in its own column.\n+ New job sits beside Practice job, under the list, and stays there when the list is folded.\nThis week is off Home: it's in the File menu (and the search box) when you want it.",
-  "pub_date": "2026-11-29T21:40:30.783Z",
+  "version": "0.6.13",
+  "notes": "No more blank screen after Update now\nUpdate now in Safari could leave a blank page: it went to an address Safari had kept from an earlier update, whose files were gone. Now it always goes to a fresh address and gets the newest version.\nA new version takes charge as soon as it's downloaded (without reloading what you're in), so a phone can't get stuck on an old copy.\nIf the app ever doesn't finish loading, it says so, with what went wrong and a Load it fresh button. Your jobs are kept.\nOpening or refreshing the app lands on Home, with Back to your job on top.",
+  "pub_date": "2026-11-29T21:58:24.914Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHpQMk1CdDJObUdXSHB0Qm02SDJMMWx5Mi9OZmFSTUZUQ0xhS0duc1BaZk85ZWFvS0dibVJQWE5uNmZhQWhIQlNJVjFTS1FvY3Y1UmJvWDlCaTBQbHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTg4NDI5CWZpbGU6Q2FiaW5ldENBRF8wLjYuMTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4xMQpNbjdLcGltSkJrUk5OYVBnTUJ5dXZ6L09TTVpFQk0wUXQxK3JlUGhUakNHL2g3eFEvdENBNm8zSFFXcU1TOTVTMnNrSzM4d2MxdFV0WDhUclhlaGNBZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.11_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtQS3g4aEc5a2hQNGRueXhUWUx2dGJUcU9sc0l6QitZdjV6Uld2NDdDaTVpRTZ5Mks3OVFBTTJuNHNia2hDYWpWNWtxOGQ5NVpHTWZnRlhxRllXOWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTg5NTAzCWZpbGU6Q2FiaW5ldENBRF8wLjYuMTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4xMwplM2VXMVZGNDRNOGpWWUZCYktZM0FSMDRaZHFhSzdUMjV4N1hnK1h4SVIvUjFlb3FSekJvMzRjZVRMNC9PYm8yTUd5aUFFaWZRa3Yva1B1Z1Q4TFhEdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.13_x64-setup.exe"
     }
   }
 }
