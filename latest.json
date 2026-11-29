@@ -1,11 +1,11 @@
 {
-  "version": "0.5.94",
-  "notes": "Sketchpad: Tape measure, whole-face round-overs, square moves; prices you can trust\nTape measure (key T): click two points to read the distance. Click an edge, type a distance and Enter to put a guide line there that shapes snap to.\nRound-over: click the middle of a face to round over (or chamfer) all four edges in one step, with one number to change.\nMoves stay square unless you mean it: near red or green they snap square, otherwise the readout says how far off. Type 18,0 to place a shape exactly across and out.\nShift+Z zooms to fit your shapes, and pockets are shaded so you can see how deep they are.\nShop cost sheet: the price says when it rests on guesses (spare sheets and waste count too), a $0 rate reads as no rate rather than free labor, and floating shelves get build and hang time.",
-  "pub_date": "2026-11-29T13:58:48.253Z",
+  "version": "0.5.95",
+  "notes": "This week's order; Sketchpad groups, and sizes that drive everything\nThis week, on Home: tick the jobs for the week, see their hours against your working days, and print one order for the supplier, with one set of spares for the whole week (not one per job). No prices or shop notes on the printout.\nSketchpad groups: Shift-click to pick more shapes, or drag a box on the empty floor. Group them and name it (Side table), double-click to go inside. They move, copy, turn and delete together.\nNamed sizes drive every number: change width = 30 to 36 and a centered opening stays centered, an inset one stays inset. The step chips show and change every size and distance.\nOffset (key O): click a face, type 3/4, and push or pull the inset outline.",
+  "pub_date": "2026-11-29T14:09:42.907Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNIeDVNZ1BnKzR3dXBFcmxEOG5rUkZ6bnZuQ2taYXdaL25kWkwra3p4cVBad2JRTDRZME1OeDQ5eWR5cjFoeDhGc3c3ZTdmZ010YmlPZGRNOW5ZTVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTYwNzI2CWZpbGU6Q2FiaW5ldENBRF8wLjUuOTRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS45NApDeUdidld6dHB1SjJOWkhxNTByclM1enFSalBzY05KczVxQU9IQ2ZyTThDWEVsWCtGQnE5WmJ6UkowQVN0VnQzTTRpK2pKSWc1eUlJQmR2cFBtR1pEUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.94_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJUMnk2cWFnczluWlRyY2tMQXZhNUg2RGo2OHp6emtGc2N4d2l2UWhUdGlUdlVHWWhuK1FucW9EYm5DVXBKcGpKaGsyS0p1TzJMK3ZjbmV1TlRNWGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTYxMzgxCWZpbGU6Q2FiaW5ldENBRF8wLjUuOTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS45NQpXMHpLaCt1aUltbWs3L0gyckhZaGxhRHVDdWw3Z2dBbjZ2eEtJaHVrdkpmWis1OVVIYmN0b3VnOGxJdkdmeUM1UUdWd1R1U1o1a1B6OEJnMTdCalVBdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.95_x64-setup.exe"
     }
   }
 }

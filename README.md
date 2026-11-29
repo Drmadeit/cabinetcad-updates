@@ -1,15 +1,14 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.5.94 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.5.94_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.5.95 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.5.95_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.5.94: Sketchpad: Tape measure, whole-face round-overs, square moves; prices you can trust
+What's new in 0.5.95: This week's order; Sketchpad groups, and sizes that drive everything
 
-- Tape measure (key T): click two points to read the distance. Click an edge, type a distance and Enter to put a guide line there that shapes snap to.
-- Round-over: click the middle of a face to round over (or chamfer) all four edges in one step, with one number to change.
-- Moves stay square unless you mean it: near red or green they snap square, otherwise the readout says how far off. Type 18,0 to place a shape exactly across and out.
-- Shift+Z zooms to fit your shapes, and pockets are shaded so you can see how deep they are.
-- Shop cost sheet: the price says when it rests on guesses (spare sheets and waste count too), a $0 rate reads as no rate rather than free labor, and floating shelves get build and hang time.
+- This week, on Home: tick the jobs for the week, see their hours against your working days, and print one order for the supplier, with one set of spares for the whole week (not one per job). No prices or shop notes on the printout.
+- Sketchpad groups: Shift-click to pick more shapes, or drag a box on the empty floor. Group them and name it (Side table), double-click to go inside. They move, copy, turn and delete together.
+- Named sizes drive every number: change width = 30 to 36 and a centered opening stays centered, an inset one stays inset. The step chips show and change every size and distance.
+- Offset (key O): click a face, type 3/4, and push or pull the inset outline.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
