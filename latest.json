@@ -1,11 +1,11 @@
 {
-  "version": "0.5.40",
-  "notes": "Make B24 a ... over the drawing\nThe code box is over the cabinet's drawing and reads \"Make B24 a [code]\". On a phone the keyboard comes up without pushing the drawing away. Width, Height and Depth stay under the drawing.",
-  "pub_date": "2026-11-28T23:54:59.643Z",
+  "version": "0.5.41",
+  "notes": "DB24-4: the drawer count after the dash\nA drawer base takes its drawer count after a dash: DB24-4 is four drawers, DB24-2 two, DB30-5 five (DB22-7/8-4 works too). No count is three.",
+  "pub_date": "2026-11-29T00:32:21.025Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHpBVjJ5bWV5K2hsdmlFdWFZNmdGTkhqWUVwQndycmpCcVEyL2dMRDJrUHZRWWsvOTVJMUFTQkJKenpBWWhlUFZ2VWpOa2JUUWtBUWZBcUMvQUU1WVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTEwMDk4CWZpbGU6Q2FiaW5ldENBRF8wLjUuNDBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS40MApJMmg1RWxzYm03OXRXeHFTRVlXc1FaUlZCQXgyL0c3RHhMN0hBOE54SmJOVU5jRytuVTZOTTNzVG5uRjliVFZQV28wZDh5NmtUQWFJYjhUWnl5dy9BQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.40_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDViUUJ4QWR6REU5UFpkS1ZsSDhNOTB0SXpjNitpTE1vSnltNWZwV0FQemlhZk5MeHREZi9aUEdVSWVOcVU3bWNSeWJsOG02K3RYbFo2aGVZM2hwL3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTEyMzM5CWZpbGU6Q2FiaW5ldENBRF8wLjUuNDFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS40MQpTT0ppc053WVVNNVNsT3NjNjhreTZrd0drTEFPTjVXNVJLL0YweGZwTTVlbVNVb09maEVUV0xwOFBzaGJPTHovYTJzY0RJOGlIRGp1YytJYmJYTXVDQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.41_x64-setup.exe"
     }
   }
 }
