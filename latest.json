@@ -1,11 +1,11 @@
 {
-  "version": "0.5.58",
-  "notes": "Labels: the cabinet big, the part under it\nLabels: the cabinet big (B18), the room and wall beside it small (Kitchen · Island, so two B18s are told apart), the part in plain words under it.\nCodes in short words: B18TopDF, B18MidDF, B18BotDF, B18LDoor, B18Bot, B18Back, B18TopStr, B18LEnd, B18Drw1Side...",
-  "pub_date": "2026-11-29T02:25:24.011Z",
+  "version": "0.5.59",
+  "notes": "Hood builder fixed\nThe Hood builder opens again (0.5.43's tidier Cabinet view hid it).\nThe hood's cut list is a ☰ Cut list button in the Hood builder's header; it opens as a card over the picture instead of a list under it.",
+  "pub_date": "2026-11-29T02:31:52.691Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDlhb2ROUGtjMDRlM2NEbEx0c1AxRWwvWXVIcUoxckpzTU4rS0t2ZTJPcnUvWStrcTFDaG5hL1FKOXFmaldTc0xUc2FtdCtsZVNTdmVTWmVQMVR5VlF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE5MTIyCWZpbGU6Q2FiaW5ldENBRF8wLjUuNThfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS41OAprL2toVzVwb1p5VmJtNGc5VTJCRzJiQnc1UlJpR21lamhHbkVCSWdTdHNIMWRRYkpDS0dObUczWWNvYjJoUDRhUStIc25VVXNSaHdLank5cVVrUmpCQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.58_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhNNlNkOE9LOUlhdW52S3FBM3AwWjBxcm5GK1Qrd05uSnIzMlZPOXlwRFRzOVlXSWVoTFJOSHVJbnFVTEVCWVNZYWpSdW9kTXo1bnNwNlp2N1R5YlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE5NTExCWZpbGU6Q2FiaW5ldENBRF8wLjUuNTlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS41OQo0YkZyQUJMU3oxcnVtNlNMWlZZcGZwQkNmQWtvbjdpencwM3JleEUzUnYxUk5JdUM0a0lCS3ZndUsvMGFYN1BkQlVwaHNFUzMybUFPODRxY1NhOTZCQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.59_x64-setup.exe"
     }
   }
 }

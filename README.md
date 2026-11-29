@@ -1,12 +1,12 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.5.58 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.5.58_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.5.59 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.5.59_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.5.58: Labels: the cabinet big, the part under it
+What's new in 0.5.59: Hood builder fixed
 
-- Labels: the cabinet big (B18), the room and wall beside it small (Kitchen · Island, so two B18s are told apart), the part in plain words under it.
-- Codes in short words: B18TopDF, B18MidDF, B18BotDF, B18LDoor, B18Bot, B18Back, B18TopStr, B18LEnd, B18Drw1Side...
+- The Hood builder opens again (0.5.43's tidier Cabinet view hid it).
+- The hood's cut list is a ☰ Cut list button in the Hood builder's header; it opens as a card over the picture instead of a list under it.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
