@@ -1,16 +1,16 @@
-// CabinetCAD 0.6.14: the files for working offline. Written by the build (app/src/offline.ts).
-const STORE = "cabinetcad-0.6.14-06efe73e";
+// CabinetCAD 0.6.15: the files for working offline. Written by the build (app/src/offline.ts).
+const STORE = "cabinetcad-0.6.15-a856538c";
 const PICTURES = "cabinetcad-pictures";
 const FILES = [
  "./",
- "./assets/__vite-browser-external-GQeekddN.js",
- "./assets/dist-js-DqbgJhHi.js",
- "./assets/dist-js-XOlsMXxm.js",
- "./assets/index-BZNDHBmW.css",
- "./assets/index-OVyCB1zd.js",
+ "./assets/__vite-browser-external-DlrVK7F4.js",
+ "./assets/dist-js-ButAXT2z.js",
+ "./assets/dist-js-CcUL8G9P.js",
+ "./assets/index-B8Vam_s5.css",
+ "./assets/index-Ygws-4eb.js",
  "./assets/manifold-B_yLhOkb.wasm",
- "./assets/node.browser-pmUosXmt.js",
- "./assets/node.browser-s-MMU1p5.js",
+ "./assets/node.browser-BelsGMsU.js",
+ "./assets/node.browser-DDZBEAaa.js",
  "./icons/icon-256.png",
  "./icons/icon-512.png",
  "./index.html",
