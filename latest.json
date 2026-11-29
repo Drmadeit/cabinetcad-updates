@@ -1,11 +1,11 @@
 {
-  "version": "0.5.62",
-  "notes": "Hood builder and Sketchpad back on the bar\nThe top bar: Home, Design, Drawings, CNC, Hood builder, Sketchpad, then Assistant and Community smaller. Settings (my shop, this job, this cabinet) is in the View menu.",
-  "pub_date": "2026-11-29T03:19:31.421Z",
+  "version": "0.5.63",
+  "notes": "Settings where you already are\nNo Settings page to dig for: your shop (machine and bits) is in CNC zone and on the CNC page; the job's settings open straight from ⚙ Job settings in the designer; a cabinet's from ⚙ Cabinet parameters in the Cabinet view.",
+  "pub_date": "2026-11-29T03:30:15.045Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDIyQzRoSXZyUVROMFlwcUpoSUxCSVFncUduMDBvVW5rT0RsTUEvZFBSczlFcEtjc2xkSm13RHU4WmxHLzViVS83WHBRQmtmUzU2V2NxZTFzNUhYM3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTIyMzY5CWZpbGU6Q2FiaW5ldENBRF8wLjUuNjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS42MgpQWjlzYjdDRzdTbitFeHpQK1FzVzgydWt2aWk5WlFTT2l0YWtQQm9hb200RzlBWUY1NmUrRlRiN3lOYUswRzlsejFCMmpwWFI3Z3RITXN3Z0tZZGhEdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.62_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFTQmp0M2lMajdDU29IZHAyelJJbFZ2VEZGalowVU5rbGxrYjRxd3pkdXFVSVJxTVA0RmhtUVNHM0VqbkNPUjQ3bDZLY2pLekUxZldha3NqRjkxYUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTIzMDEzCWZpbGU6Q2FiaW5ldENBRF8wLjUuNjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS42MwpFanBrcWNuUnJEZk1GaFdiTkNXWGpzYngySVlaRVdQMmxMOG9USGFvYTYyK1VJektiWEg0TnBBSksrM3p1WVNJaHBOWTRuVlVtNGx6OCtWQ2ZRN2ZBdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.63_x64-setup.exe"
     }
   }
 }
