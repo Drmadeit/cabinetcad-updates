@@ -1,11 +1,11 @@
 {
-  "version": "0.6.14",
-  "notes": "More room on Home, on a phone\nOn a phone, Home starts with your jobs: no big CabinetCAD heading, and no job name or \"Nothing to save yet\" up top while you're on Home (they're back once you're in a job; File › Save as saves).",
-  "pub_date": "2026-11-29T22:08:50.850Z",
+  "version": "0.6.15",
+  "notes": "The tools in one card, on a phone\nOn a phone, Cabinet builder, CNC zone, Hood builder and Sketchpad sit in one card as four buttons, matching Your jobs above them.",
+  "pub_date": "2026-11-29T22:17:03.427Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRwcVhIeVFubG5RTnBWUExhd2hIeVVJdi9nUEpPQ1VJRlZ1Rnc5UnJnSDBCRENGaFUvMzhlQVVwMTlNVHBoUHZjNUpxbXJLQ1FCVU5OTDRULzR6YkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTkwMTI5CWZpbGU6Q2FiaW5ldENBRF8wLjYuMTRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4xNApBMjZqSEptc1Z3eXZDclBKcG45enlKTmVzSHpXN2pTbVJkc0llbllid29makNyWUQ0WWx3SlNwVnRhRlNlOStvZ3VicFpWcDBmOWdEYkRISmN2d2tEdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.14_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9vZFVHQndEajJWbCtkSWpQTXNHbExrSjFqSjFoQytkOW5MNUpzaytMWjY2QWxCRXkwSnVENjRjY0x4ODlpNThjcW1jVDFkRkhTVnRRUDd6MmEyU0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTkwNjIxCWZpbGU6Q2FiaW5ldENBRF8wLjYuMTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4xNQpxemVZRUxTc0VJZ1lMR0cxdmpObmpnTXJyNFM3dXp2bURUUVFrTmtteGdjT0NmUnhDc0xTdW5aYyszQThjbWxTRi93aU41dGpwMDFzbHBHWEJFNXlCZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.15_x64-setup.exe"
     }
   }
 }
