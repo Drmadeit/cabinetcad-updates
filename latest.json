@@ -1,11 +1,11 @@
 {
-  "version": "0.6.16",
-  "notes": "Home fits one phone screen\nOn a phone, Your jobs starts folded: tap it, or start typing in Find a job, and it opens.\nFrom the community folds on a phone, like What's new. Home now fits on one phone screen.",
-  "pub_date": "2026-11-29T22:26:35.755Z",
+  "version": "0.6.17",
+  "notes": "Pulling the hood apart on a phone\nOn a phone, pulling the hood apart no longer pops a parts list under the model. Tap a part to see its name, size and material. On a computer the list stays beside the picture.",
+  "pub_date": "2026-11-29T22:36:37.710Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJXOUdsRURKQVlRMDhYUXJIN3NRWk9EYlBGeE8yNS9GZFF6bFpjU25UT2dLQ1VQaU14VUhjemxXWmNsTExhTzd0NmxMTjQyTldYTno0dG8veUNMREE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTkxMTkzCWZpbGU6Q2FiaW5ldENBRF8wLjYuMTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4xNgovOXR2NndCTThLdkNGblBBNkt4ZFduNUFWaDFLOS9qQlVrSnNkSWtvMEVNSmlyUFl1ajJFRHczdjZPVGU2NFY0WDBlT3JQVS9ZZnluZFRqajhmNWdBZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.16_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDZpZXpGY2QxWlRGRDVaZm1BaThTTGVuWGFYUlVxZ0wvTkQ0MUFPd3liQ01rL2Joa2pOQmVFQjU1QlRaOU5QKzIxVm4ybmNwZmdvN3IySldkVTB1elEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTkxNzk2CWZpbGU6Q2FiaW5ldENBRF8wLjYuMTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4xNwpXZnJZOVMzV0lIaE9oMVBzZnk1TmRhQ2txWlJxb0NIRkxiYmZNUFJheXRIMGVIanJLS1dYTmRMQkJZSURlVW9OcmwyUVJ2M3BCdnRSSDRZVjBPRkRCdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.17_x64-setup.exe"
     }
   }
 }
