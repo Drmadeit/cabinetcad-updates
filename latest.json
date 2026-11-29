@@ -1,11 +1,11 @@
 {
-  "version": "0.5.92",
-  "notes": "Prices on the purchase list, and a shop cost sheet\nThe purchase list shows what each line costs. Purchase list › Shop cost sheet adds labor, overhead and profit, and gives a price for the job. It's private: for you, not the customer.\nNone of the starting prices are yours yet: they're placeholders, and the sheet says \"Not your prices yet\" until you set them. A price of 0 means not priced, never free.\nSketchpad: the first press-and-drag draws a box straight away (it used to turn the view), and a stray Backspace no longer throws a shape away. Delete does, or Backspace on a Mac.",
-  "pub_date": "2026-11-29T13:37:36.319Z",
+  "version": "0.5.93",
+  "notes": "Sketchpad: build up, not just across\nDraw a Box on the top of a shape and the new piece sits right there: a tabletop on its legs, a drawer box on a shelf.\nMove and Copy take a third number for up: type 0,0,30 and Enter to lift a shape 30\". Copy a shelf with 0,0,12, then type x4 for 4 copies stacked 12\" apart.\nThe shape's card has Up off the floor, to set the height exactly.",
+  "pub_date": "2026-11-29T13:52:38.791Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDZwdmx6YW9DVkZ2VUE2V0pBZDFJM0ZaMDVSK0VscUdiM1NCMDZrZnhoWWdSakZRZjQ3MVRTSTZGNVJkUWp4L012NzRHcVJqbnM4bkY3eWxBekhPN3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU5NDU0CWZpbGU6Q2FiaW5ldENBRF8wLjUuOTJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS45MgpKNnlTdytNMWFneG5qaFhSbFp6MGdlZ2RicmlVYmlRL2tBanhSempvOS94T0IvRU13THVyWEozeVRrUXdHYURMeFE5cVNESlI4S0JwMzZ2cnhFRGhEQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.92_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVjL0ZqenkraHZyb2NobnRKVXkwWmZDeDVRdjJrQ2ZEbUd6dUpNV3U4QTFPcHczdzVVL2hKQStmbXE2N0p2a0NZNnVxNXdLRUpKVHZpZEIrS2dNd1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTYwMzU3CWZpbGU6Q2FiaW5ldENBRF8wLjUuOTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS45MwprMGtLUmRVN2lPWlluM1ZVQmNYL2N0N2tReHMySzhkcmMzSWJxakdBUzJkM2RzcUt3WEJwMWQ3cWJSRDZvUmZYOGQ4MHNEV2lVT3FqQVFYWFZaeHNBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.93_x64-setup.exe"
     }
   }
 }
