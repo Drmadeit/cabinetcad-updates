@@ -1,11 +1,11 @@
 {
-  "version": "0.6.4",
-  "notes": "Hood builder fixed on a phone\nOn a phone, the Hood builder shows the hood big again (0.6.2 had shrunk it to a thumbnail, on the computer too), with the Pull it apart slider and caption under it, and nothing spilling over the size boxes.\nThe build notes fold to one line with their count (Build notes · 3): tap to open. On a computer they start open.",
-  "pub_date": "2026-11-29T18:33:13.066Z",
+  "version": "0.6.5",
+  "notes": "Much better on a phone; Sketchpad solid tools\nPinch to zoom on a phone: two fingers zoom and slide the cabinet drawing, the 3D views, Sketchpad and the hood; one finger turns it, and the page stays still.\nDrawings on a phone: Print or save as PDF first, then one page at a time the width of the screen (‹ 1 of 4 ›, or swipe), pinch to zoom into it, and a Page ⋯ menu for its name, order, scale and what it shows. Paper, notes and the page list are under Set up.\nThe CNC page on a phone: the steps come first as big numbered cards that say what to do (Materials, Shop choices, Problems, then Save programs), with the tools in one row under them. Each block of information folds under its heading and count; what needs doing next starts open.\nPut CabinetCAD on your iPhone's home screen (Share › Add to Home Screen) and it opens like an app, even with no signal.\nSketchpad: Combine, Subtract and Intersect shapes (right-click), Mirror (key I) and Scale (key S). Joints now follow their pieces when you move or resize them.",
+  "pub_date": "2026-11-29T19:00:00.324Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhWZkJkZmEweStpeFQ4RklPbW14dGt6UVJaeWRRRWtsTHd0dmk5MG5xZEQ4aUJtSHFacko4RCthSXhyUDNCNkR6UTBjWTh1U1lHeXRDNlVkaUhvNUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTc3MTkxCWZpbGU6Q2FiaW5ldENBRF8wLjYuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjQKcjVoSVpmRVdzRS9SOE5KSDRRcmx5NFZXWmRIeVNGYysyb0FhOEk4T01oL1crZURSeThoT0h5RUV4MGtOWERISzhSK3d0OW5veC9ndUJHSjFONlZVQVE9PQo=",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtveUt6NHBlTUwyb3IwaWF6OU9VQ2p3ZFJPcDRxRnFza2d1ZzYvMjUzOXNMUUE2QlBJcUJFVEZvdU00RmpPdUMrekFGV21STGp3T3VZTGYybEUxNmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTc4Nzk3CWZpbGU6Q2FiaW5ldENBRF8wLjYuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjUKbUw2QVFUTy9GK0VaV0tRMHpDVVlxOWpKMTMybE9oMnFkcHkrZFd1OVFNZlRvQVlaV3VDZ0FoNStzakNjMUkwcjdDMElwY2RuN3MrV2xESmFFeDJlQmc9PQo=",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.5_x64-setup.exe"
     }
   }
 }
