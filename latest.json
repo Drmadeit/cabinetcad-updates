@@ -1,11 +1,11 @@
 {
-  "version": "0.5.64",
-  "notes": "Door detail in every look\nThe cabinet drawing shows the doors' and drawer fronts' detail (the shaker pocket, a routed profile, glass) in every look: Wire as lines, Monochrome in gray, Colored and Textured as before. Colored and Monochrome were showing plain slabs.",
-  "pub_date": "2026-11-29T03:34:37.930Z",
+  "version": "0.5.65",
+  "notes": "A guide for your own AI\nAn AI connected to CabinetCAD (yours, or the built-in Assistant) gets a full guide: how CabinetCAD works, the cabinet codes (DB24-4, W3624-24...), part names, where settings live, every command, and what it must never do (send to the CNC, call a program safe).\nHelp › Copy the guide for your AI: paste it into any AI (ChatGPT, Claude...) at the start of a chat and it knows how CabinetCAD works.",
+  "pub_date": "2026-11-29T03:45:48.087Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlkdjNnTUhmMExrYjAzbU5meFIrdWwxVTVTYnNGbExlNGlCYlhXS2tUT3BDZ2ZYZ3oxSm04czNCY1NxR01WQk43Q0xyRXpGSHcwSGk0UG5uUzIzbWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTIzMjc2CWZpbGU6Q2FiaW5ldENBRF8wLjUuNjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS42NAphVFd3bmJrSkhUdnpxTHFkcUVMSkNZMWVXVWNWZldyTERraHl6eUpOQnVCLzNFbk1qMEREU1BNR3JpTE0xRzlKMkM5OUh3TENCM0hUZG1DMG9wWUZBdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.64_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDg4Y3BsNWhRcEJYdFJSOHMyYnVhdFVyWDY3dVk4WHhZM2l2WENCcktKbW1WM2dRbmRRK21LQjFteWw3WXZtM0Y1YkxjMitxMzc4WjUxdUxzdS9Eb1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTIzOTQ2CWZpbGU6Q2FiaW5ldENBRF8wLjUuNjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS42NQprU2ZnU1hZRXNzRGxadjdjbzBUZTNtOE9RQ2FwOHBpNlFJenk3cVdOMzlUR0Jsa1JNbENSM3o0M3VnOVVzVnB0YXFOeEVhQlZJZ0FoaFYzM3Axa2JBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.65_x64-setup.exe"
     }
   }
 }
