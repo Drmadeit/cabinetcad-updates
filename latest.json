@@ -1,11 +1,11 @@
 {
-  "version": "0.5.67",
-  "notes": "Draw a rectangle in Sketchpad\nRectangle on Sketchpad's tool bar: click one corner on a face of a shape, then the other. A blue rectangle follows the mouse, snapping to the face's edges (within 1/2\") and to 1/16\" steps from its corner.\nThen type the exact numbers (from its left edge, from its bottom edge, width, height) and Push out or Pull in by how far you type. Type a size after the first click instead of clicking the second corner if you like.\nDraw it on the floor and it becomes a new box: give it a height and Make it a box.",
-  "pub_date": "2026-11-29T09:38:16.121Z",
+  "version": "0.5.68",
+  "notes": "Draw with the keyboard in Sketchpad\nWhile you draw a rectangle, its size shows right beside the mouse, and it tells you when a corner is on an edge.\nNo need to click into a box: after the first corner just type the size, like 12,6, and press Enter (12 wide, 6 high). Then type how far and Enter: 1 pushes it out 1\", -1 pulls it in. On the floor, type the height and Enter and it's a box.\nA whole box from the keyboard: click the floor, 24,18 Enter, 30 Enter.",
+  "pub_date": "2026-11-29T09:52:12.929Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDgvY1loYVpxRVJyTUNzVURKbHlzLzVqMWQ5RWRvd3AyUWcwQUZoc1E3MkJqTXdNeDJOc2NkMk1RZzVOS3dVV01iNzlxVG5aQldTcjVqU05CN0s0alFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ1MDk0CWZpbGU6Q2FiaW5ldENBRF8wLjUuNjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS42NwpuWVpSUzZxNE9aVmxnbHJWUDF3Y0VmUjVUUThPbVVxTEtPQVFjVEVoVjBGSm9aU0lnZ0VBUUNveDhOODZNRktOL0FSWUFwdDNSMUVmS2ttaTlHMDlEUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.67_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlsUWhEN3R4UmxGNXUwaTNWT2R5UDRNNkFnTVg2ODdXN0tZcSt5c3grdk1hRkdlYnNxMXhLakRTOURMTG5TVVNpUTlPOWxlL09NN1FHTE1xSlZ4eWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ1OTMxCWZpbGU6Q2FiaW5ldENBRF8wLjUuNjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS42OAozUVlDQVNvQmVMVzdFYVpDblZUY2JqdTcwOXhxdG1CcUI3b2dTSmVVajJnakh1UzM5aFZOY1A5YUkzejBxSFRIdFpnM1dvSHJnSmZGRUlDQkR6MnVBQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.68_x64-setup.exe"
     }
   }
 }
