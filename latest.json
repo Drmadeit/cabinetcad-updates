@@ -1,11 +1,11 @@
 {
-  "version": "0.6.3",
-  "notes": "Learn Sketchpad in two minutes; a round of break-it fixes\nMake a side table: the first time you open Sketchpad, a small card beside the tool bar walks you through drawing a leg, copying it into four, putting the top on the legs, rounding its edge and joining it. It moves on by itself as you do each step, and Skip is always there. Start it again any time from Help.\nHelp has one-page guides for people coming from SketchUp or from Fusion: their keys and habits next to ours, including where we differ.\nHover over any Sketchpad tool for its key and what it does, with a small picture.\nA break-it run of thousands of random steps found and fixed: a piece put in from the library could bring a Cut this on the CNC tick nobody ticked (now never); a tiny hole or shelf spacing could freeze the program (now refused); a damaged library file could crash the cut list; copied joined pieces stayed joined to the originals.",
-  "pub_date": "2026-11-29T17:58:47.261Z",
+  "version": "0.6.4",
+  "notes": "Hood builder fixed on a phone\nOn a phone, the Hood builder shows the hood big again (0.6.2 had shrunk it to a thumbnail, on the computer too), with the Pull it apart slider and caption under it, and nothing spilling over the size boxes.\nThe build notes fold to one line with their count (Build notes · 3): tap to open. On a computer they start open.",
+  "pub_date": "2026-11-29T18:33:13.066Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRlWEFKOGRVKy9RSE96eFNlakxXZWozbFA4cXpYK0xKS1duekJsWE9xL0ptOWU4NWNRdW5xL3hIME15cno3cjNZRjdUc2F2SjM3Y1EvdkNXaXBvN1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTc1MTI1CWZpbGU6Q2FiaW5ldENBRF8wLjYuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjMKek0yTkNCb0xBTVZKV1kvbFc0bjdWWUZJbGlHcXhsSjJoT0NXY005VW83alNUdmdUOFd4TmdybFYwS0NIalI3U1dmalh2WVlTOUpvaWhpaXpXTFRTREE9PQo=",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhWZkJkZmEweStpeFQ4RklPbW14dGt6UVJaeWRRRWtsTHd0dmk5MG5xZEQ4aUJtSHFacko4RCthSXhyUDNCNkR6UTBjWTh1U1lHeXRDNlVkaUhvNUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTc3MTkxCWZpbGU6Q2FiaW5ldENBRF8wLjYuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjQKcjVoSVpmRVdzRS9SOE5KSDRRcmx5NFZXWmRIeVNGYysyb0FhOEk4T01oL1crZURSeThoT0h5RUV4MGtOWERISzhSK3d0OW5veC9ndUJHSjFONlZVQVE9PQo=",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.4_x64-setup.exe"
     }
   }
 }
