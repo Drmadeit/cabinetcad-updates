@@ -1,11 +1,11 @@
 {
-  "version": "0.5.51",
-  "notes": "Check for updates\nHelp › Check for updates (and the button beside Full change log on Home) asks for a newer version right now, no closing the app. It says what it found: a newer version to update to, that you have the newest, or that it couldn't reach the downloads page.",
-  "pub_date": "2026-11-29T01:31:21.712Z",
+  "version": "0.5.52",
+  "notes": "A tidier Home\nHome, top to bottom: Your jobs (with + New job and Practice job in its corner), one even row of four tools (Just a cabinet, CNC zone, Hood builder, Sketchpad), then What's new beside the community. Every button in the card corners is the same size. Opening a job file is in the File menu.",
+  "pub_date": "2026-11-29T01:46:03.787Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHp3ZG9NWkpSQlVBMkJYYjNURnBod041dXVscTdUYUUxeDdOalRNdVRRaFhBTTB1ZUV6U09neHNubGxoK2VOTVRZR2N2bUVIZjhxdzduaUJHSS81ancwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE1ODgwCWZpbGU6Q2FiaW5ldENBRF8wLjUuNTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS41MQp5SmcxRkoxeGZaVUVEUmpOMnFTOGhoem5mRjZrU3F2Uk9rLzNoRDVEdnRjblRCU2pkV29RbjZMT1FVVmNjQmxFOFBlUGg0bGlDWEFaTUhMT2hjaUlBQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.51_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhLSUhRRm9FMGFacC9qd0NmWWRSaGx1NndZOHNHVCtTdWZDVE5CVjlKVHVXZTFDOTBRRmUyRWEreWZMWWNKdElnT241d0M5V1EvRzJyNmRXSXVXL2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE2NzYyCWZpbGU6Q2FiaW5ldENBRF8wLjUuNTJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS41Mgo4emJ2UTk3MUZlOWJpdzVRRHRRT2I4bzRjZWNJdGU4bXdVMGVxK0ozQzFlYnlNbXlsTmtLbDRucTJuTXNsbWtDeFd4NkFDd2gySCt2NVFGRDFaZWxCZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.52_x64-setup.exe"
     }
   }
 }
