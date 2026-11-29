@@ -1,11 +1,11 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.5.50 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.5.50_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.5.51 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.5.51_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.5.50: Sketchpad always opens
+What's new in 0.5.51: Check for updates
 
-- The Sketchpad button did nothing without a room (from Home, or on Just a cabinet). Now it makes the room if there isn't one and opens 3D, ready for New block.
+- Help › Check for updates (and the button beside Full change log on Home) asks for a newer version right now, no closing the app. It says what it found: a newer version to update to, that you have the newest, or that it couldn't reach the downloads page.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.

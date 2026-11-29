@@ -1,11 +1,11 @@
 {
-  "version": "0.5.50",
-  "notes": "Sketchpad always opens\nThe Sketchpad button did nothing without a room (from Home, or on Just a cabinet). Now it makes the room if there isn't one and opens 3D, ready for New block.",
-  "pub_date": "2026-11-29T01:27:29.963Z",
+  "version": "0.5.51",
+  "notes": "Check for updates\nHelp › Check for updates (and the button beside Full change log on Home) asks for a newer version right now, no closing the app. It says what it found: a newer version to update to, that you have the newest, or that it couldn't reach the downloads page.",
+  "pub_date": "2026-11-29T01:31:21.712Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDQ1Z21qVURnS2UwQVo3VkIrKzJqZjNOcGJtdDZUZ2RTcytSOHFMSHl0V1l0R00ySlN1SUZLRG5SM0w4b25DVVJoNzN4bEdydWZZRVFHcFhkTkdKL3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE1NjQ4CWZpbGU6Q2FiaW5ldENBRF8wLjUuNTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS41MApyTlNHeHFLQWVrTEtkcDFuNk81aTd2ZGwvRGNVL21KaTI3Z21qbjdONnRoQzlIUEUrTWx5aU1iQTZEdGNmcisrVmszKzRHNUl1T21QOWsxRlFZYW9Edz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.50_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHp3ZG9NWkpSQlVBMkJYYjNURnBod041dXVscTdUYUUxeDdOalRNdVRRaFhBTTB1ZUV6U09neHNubGxoK2VOTVRZR2N2bUVIZjhxdzduaUJHSS81ancwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE1ODgwCWZpbGU6Q2FiaW5ldENBRF8wLjUuNTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS41MQp5SmcxRkoxeGZaVUVEUmpOMnFTOGhoem5mRjZrU3F2Uk9rLzNoRDVEdnRjblRCU2pkV29RbjZMT1FVVmNjQmxFOFBlUGg0bGlDWEFaTUhMT2hjaUlBQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.51_x64-setup.exe"
     }
   }
 }
