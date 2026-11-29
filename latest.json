@@ -1,11 +1,11 @@
 {
-  "version": "0.6.15",
-  "notes": "The tools in one card, on a phone\nOn a phone, Cabinet builder, CNC zone, Hood builder and Sketchpad sit in one card as four buttons, matching Your jobs above them.",
-  "pub_date": "2026-11-29T22:17:03.427Z",
+  "version": "0.6.16",
+  "notes": "Home fits one phone screen\nOn a phone, Your jobs starts folded: tap it, or start typing in Find a job, and it opens.\nFrom the community folds on a phone, like What's new. Home now fits on one phone screen.",
+  "pub_date": "2026-11-29T22:26:35.755Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9vZFVHQndEajJWbCtkSWpQTXNHbExrSjFqSjFoQytkOW5MNUpzaytMWjY2QWxCRXkwSnVENjRjY0x4ODlpNThjcW1jVDFkRkhTVnRRUDd6MmEyU0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTkwNjIxCWZpbGU6Q2FiaW5ldENBRF8wLjYuMTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4xNQpxemVZRUxTc0VJZ1lMR0cxdmpObmpnTXJyNFM3dXp2bURUUVFrTmtteGdjT0NmUnhDc0xTdW5aYyszQThjbWxTRi93aU41dGpwMDFzbHBHWEJFNXlCZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.15_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJXOUdsRURKQVlRMDhYUXJIN3NRWk9EYlBGeE8yNS9GZFF6bFpjU25UT2dLQ1VQaU14VUhjemxXWmNsTExhTzd0NmxMTjQyTldYTno0dG8veUNMREE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTkxMTkzCWZpbGU6Q2FiaW5ldENBRF8wLjYuMTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4xNgovOXR2NndCTThLdkNGblBBNkt4ZFduNUFWaDFLOS9qQlVrSnNkSWtvMEVNSmlyUFl1ajJFRHczdjZPVGU2NFY0WDBlT3JQVS9ZZnluZFRqajhmNWdBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.16_x64-setup.exe"
     }
   }
 }
