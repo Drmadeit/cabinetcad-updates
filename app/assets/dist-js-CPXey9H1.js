@@ -1,1 +1,0 @@
-import{o as e}from"./index-BKj_N5nf.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
