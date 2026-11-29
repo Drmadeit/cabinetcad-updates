@@ -1,1 +1,0 @@
-import{o as e}from"./index-vPGxGpFG.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
