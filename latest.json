@@ -1,11 +1,11 @@
 {
-  "version": "0.6.5",
-  "notes": "Much better on a phone; Sketchpad solid tools\nPinch to zoom on a phone: two fingers zoom and slide the cabinet drawing, the 3D views, Sketchpad and the hood; one finger turns it, and the page stays still.\nDrawings on a phone: Print or save as PDF first, then one page at a time the width of the screen (‹ 1 of 4 ›, or swipe), pinch to zoom into it, and a Page ⋯ menu for its name, order, scale and what it shows. Paper, notes and the page list are under Set up.\nThe CNC page on a phone: the steps come first as big numbered cards that say what to do (Materials, Shop choices, Problems, then Save programs), with the tools in one row under them. Each block of information folds under its heading and count; what needs doing next starts open.\nPut CabinetCAD on your iPhone's home screen (Share › Add to Home Screen) and it opens like an app, even with no signal.\nSketchpad: Combine, Subtract and Intersect shapes (right-click), Mirror (key I) and Scale (key S). Joints now follow their pieces when you move or resize them.",
-  "pub_date": "2026-11-29T19:00:00.324Z",
+  "version": "0.6.6",
+  "notes": "A new look, and dark mode\nA cleaner, more modern look across the whole app: one set of colors with one accent, the same buttons everywhere, clean line icons in place of the old symbols and emoji, and even text sizes. Nothing works differently, and the CNC page's warnings are just as easy to see.\nDark mode: it follows your computer or phone, or pick Light or Dark under View. Drawings and sheet maps stay white like paper.\nTwo tabs (or the app and the web version) open on the same job no longer write over each other's newer work, and taking out a job's last cabinet is saved.\nTyping a code over a hood, a corner cabinet or a panel makes that cabinet (it used to say it couldn't), and a hood made into a base comes down to the floor.",
+  "pub_date": "2026-11-29T19:35:13.685Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtveUt6NHBlTUwyb3IwaWF6OU9VQ2p3ZFJPcDRxRnFza2d1ZzYvMjUzOXNMUUE2QlBJcUJFVEZvdU00RmpPdUMrekFGV21STGp3T3VZTGYybEUxNmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTc4Nzk3CWZpbGU6Q2FiaW5ldENBRF8wLjYuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjUKbUw2QVFUTy9GK0VaV0tRMHpDVVlxOWpKMTMybE9oMnFkcHkrZFd1OVFNZlRvQVlaV3VDZ0FoNStzakNjMUkwcjdDMElwY2RuN3MrV2xESmFFeDJlQmc9PQo=",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtJNGE3L2c0Y1I0eldiZyt3dmhmT3N4VlBXMmc0Zm5ydWVjalgwU09kQnZ2WlRBRUhlWW1rRFlHOENWdXZzTGxTNWErQmRUak1IK2xoOHQzUGhhaUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTgwOTEwCWZpbGU6Q2FiaW5ldENBRF8wLjYuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjYKcWtNdE9vc041VG9GU08raGhlR3BFc2hUa1dENGtxZVlkZ3hHUVdlbExOYlJBSThVMXhQSUFZOVpNZ0dDbHJCcGowRGNHb25TZFk2VjJPN1BlcWZHRFE9PQo=",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.6_x64-setup.exe"
     }
   }
 }
