@@ -1,11 +1,11 @@
 {
-  "version": "0.5.83",
-  "notes": "Sketchpad's timeline\nPick a shape and its steps show along the bottom as a timeline (the way Fusion does it): Box 36\" × 24\", 30\" tall · 6\" × 4\" pocket ↓1\" · ⌀2\" hole through...\nClick a step and change its number right there, no box popping up: Enter keeps it. A named size works too (leg + 1), and the chip remembers it. ✕ on the last step takes it off.",
-  "pub_date": "2026-11-29T12:34:35.349Z",
+  "version": "0.5.84",
+  "notes": "Make It Buildable: a box shape into panels\nRight-click a box shape in Sketchpad › Make it buildable: pick the sheet it's made of and tap the faces left open (a bench's front, a hood's bottom). Its panels go on the cut list and purchase list, hollowed inward so the outside is exactly what you drew.\nButt joints by one rule for now: the ends run full height and depth, the front and back between the ends, the top and bottom inside all four. Mitered corners and V-groove folds come next.\nChange the shape's size later and the panels follow. A panel bigger than its sheet is flagged as needing a seam. Like other Sketchpad pieces, they're cut by hand until checked on the CNC.",
+  "pub_date": "2026-11-29T12:40:55.305Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlIWGVYSGpBMWVNSDR0RDFsR2RRa1NFVDE5LzNBUTZjUmpBdWoyVHVCL2wyOURkVmxrNHVmb2NZL21weVY5Yk5ITnV2emZ6QllPek13bjdrdGxqVXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU1NjczCWZpbGU6Q2FiaW5ldENBRF8wLjUuODNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS44MwpCRlRDN3RYTW9qZS9HZmRka0Z1bUsyY2tiT1pXNzU3b0VoTWJZN3REOFZzTEtzVUxoNFRUVHRLaUZDVHZKUkVwRlNaVElRb3VQc2cyWlJEL05QZ1BBQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.83_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHgvVGRpK1lsaHJ6RVYrVDhaOWRuaDFROFllMjNZQnN6dFd3eTFhMzkzTEJOMVN3WWU5NExHVWNjOEpETkYrZ2wrSTZNK1p0RTRqVWIyZmxIUWdvR1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU2MDUzCWZpbGU6Q2FiaW5ldENBRF8wLjUuODRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS44NApkZlBEN0JmWVJPZ05QSnRxNXhRZHhtV3c0YkM5Ym9ieHFsRkVBZTZydTBHZndjdkFsTU5DdVNpU2VYc2tBSnlOSXI4UjRxTFZjMW1QQnNsbk8wakdBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.84_x64-setup.exe"
     }
   }
 }
