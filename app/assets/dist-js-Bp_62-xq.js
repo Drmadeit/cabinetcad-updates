@@ -1,0 +1,1 @@
+import{o as e}from"./index-B_Wg3Bvb.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
