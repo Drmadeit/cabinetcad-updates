@@ -1,11 +1,11 @@
 {
-  "version": "0.6.0",
-  "notes": "Sketchpad joinery, section cuts and instant opening; a banding choice\nJoinery in Sketchpad: pick two touching pieces, right-click › Join these, and choose a dado, rabbet, mortise and tenon, dowels, pocket screws or screws. The joint is cut into both pieces, shown on the drawing and the cut list, and the dowels and screws go on the purchase list. Joint sizes are starting guesses, and jointed pieces are cut by hand for now.\nSection cut (key X): click a face to slice the model there and see inside (pocket depths, dados, a drawer in its box). Drag to move the cut; X again turns it off.\nHide a shape or group, or show only the picked ones, from its right-click menu.\nBig Sketchpad models show at once and fill in, instead of freezing on open.\nA new shop choice: cut banded parts smaller by the banding's thickness. It starts at no (the parameter file you sent bands nothing), so nothing you cut changes unless you turn it on. If you do, air-cut first.",
-  "pub_date": "2026-11-29T16:30:07.509Z",
+  "version": "0.6.1",
+  "notes": "Pull the hood apart\nHood builder: a Pull it apart slider under the model spreads every part out from the middle, so you (and the customer) can see how it's built: the frame, ribs, rails, base and the bending-ply skins. Put it together puts it back. Only the picture moves.\nA hood no longer offers the Make … a cabinet-code box on the Design page.",
+  "pub_date": "2026-11-29T16:53:46.310Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHllaDFla2ZRUlRRbkhvTHNmNS9BTElmK0JKd2NVTEcyVGRVd2RYVjhJRk8xRGRiaUg4ODg5NjdYMmMxK2lyNkRUMzRCUXhWSHhuT3UrWi9EMkM2YVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY5ODA1CWZpbGU6Q2FiaW5ldENBRF8wLjYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjAKa3JhbjdDUFBTMlZBc2RLVDlEZ3piVUh0a3Jnbkt2bjdPM1FFd0Z6Z3RCTWVXQmFac2VKY2txVnJZeEdURDExajg4VDBDaGFRQklGMnRlYTNnSkQ5QlE9PQo=",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHk2T2lmVE5WMFJjQ0RJb1JCSXVNa0dYVitmWXZvVmRUSG9FbndITXdKeDJ1WDZPUVBDSlhBbjA1UFFsUWYrbDFma3FSbkJLVE50ZkJENVY4UUl3YUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcxMjI0CWZpbGU6Q2FiaW5ldENBRF8wLjYuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjEKeTAyTGwzeXBLOGhXN21XL0d5UHNjY0loN3QvRlB3SjVZL08rY1dzVGdyZWZWaGxBeXl3emNsaU5UUUtrWE9sY0trLzVNNjh5cDEra2JvTGxZdUNDRGc9PQo=",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.1_x64-setup.exe"
     }
   }
 }
