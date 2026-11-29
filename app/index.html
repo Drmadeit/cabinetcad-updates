@@ -13,10 +13,42 @@
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="CabinetCAD" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black" />
-    <script type="module" crossorigin src="./assets/index-BLCRUA2N.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-sLDbr3td.css">
+    <script type="module" crossorigin src="./assets/index-B-DdK1Db.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CPswAqzT.css">
   </head>
   <body>
     <div id="root"></div>
+    <script>
+      (function () {
+        var started = false;
+        var shown = false;
+        window.__cabinetcadStarted = function () { started = true; };
+        function show(why) {
+          if (started || shown) return;
+          var root = document.getElementById("root");
+          if (root && root.childElementCount) return;
+          shown = true;
+          var box = document.createElement("div");
+          box.id = "boot-trouble";
+          box.setAttribute("role", "alert");
+          box.style.cssText = "max-width:440px;margin:15vh auto;padding:20px;font:16px/1.45 system-ui,sans-serif;color:#16191d;background:#fff;border-radius:12px;text-align:center";
+          box.innerHTML = "<h2 style='margin:0 0 8px'>CabinetCAD didn't finish loading</h2><p style='margin:0 0 14px'>Your jobs are safe. Load it fresh to get the newest version.</p><button id='boot-fresh' style='min-height:48px;padding:0 22px;font:inherit;font-weight:600;border:0;border-radius:10px;background:#1d5fd0;color:#fff'>Load it fresh</button><p id='boot-why' style='margin:16px 0 0;font-size:13px;color:#555;word-break:break-word'></p>";
+          document.body.appendChild(box);
+          document.getElementById("boot-why").textContent = why ? "What went wrong: " + why : "";
+          document.getElementById("boot-fresh").onclick = function () {
+            var done = function () { location.replace(location.pathname); };
+            var jobs = [];
+            if (navigator.serviceWorker && navigator.serviceWorker.getRegistrations)
+              jobs.push(navigator.serviceWorker.getRegistrations().then(function (rs) { return Promise.all(rs.map(function (r) { return r.unregister(); })); }));
+            if (window.caches)
+              jobs.push(caches.keys().then(function (ks) { return Promise.all(ks.filter(function (k) { return k.indexOf("cabinetcad-") === 0; }).map(function (k) { return caches.delete(k); })); }));
+            Promise.all(jobs).then(done, done);
+          };
+        }
+        setTimeout(function () { show(""); }, 10000);
+        window.addEventListener("error", function (e) { show(e && e.message ? e.message : "a file didn't load"); }, true);
+        window.addEventListener("unhandledrejection", function (e) { show(e && e.reason ? String(e.reason) : ""); });
+      })();
+    </script>
   </body>
 </html>

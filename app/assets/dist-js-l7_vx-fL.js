@@ -1,1 +1,0 @@
-import{o as e}from"./index-BLCRUA2N.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};

@@ -1,16 +1,16 @@
-// CabinetCAD 0.6.11: the files for working offline. Written by the build (app/src/offline.ts).
-const STORE = "cabinetcad-0.6.11-ef530353";
+// CabinetCAD 0.6.13: the files for working offline. Written by the build (app/src/offline.ts).
+const STORE = "cabinetcad-0.6.13-ec891e74";
 const PICTURES = "cabinetcad-pictures";
 const FILES = [
  "./",
- "./assets/__vite-browser-external-BejbAaAS.js",
- "./assets/dist-js-DBnxo3F9.js",
- "./assets/dist-js-l7_vx-fL.js",
- "./assets/index-BLCRUA2N.js",
- "./assets/index-sLDbr3td.css",
+ "./assets/__vite-browser-external-BvOi6o_N.js",
+ "./assets/dist-js-CWTGhtU2.js",
+ "./assets/dist-js-Dpl7hDMa.js",
+ "./assets/index-B-DdK1Db.js",
+ "./assets/index-CPswAqzT.css",
  "./assets/manifold-B_yLhOkb.wasm",
- "./assets/node.browser-8GNCHt0D.js",
- "./assets/node.browser-DbtMVb3y.js",
+ "./assets/node.browser-C8Sy_qj8.js",
+ "./assets/node.browser-CoFv5jTs.js",
  "./icons/icon-256.png",
  "./icons/icon-512.png",
  "./index.html",
@@ -40,8 +40,10 @@ function fillPictures() {
 }
 
 self.addEventListener("install", (event) => {
-  // Keep every file first. No skipWaiting here: a new version waits for "Update now".
-  event.waitUntil(caches.open(STORE).then((c) => c.addAll(FILES)));
+  // Keep every file first, then take charge (2026-11-29: an iPhone stuck on a broken kept copy could
+  // never reach the button that let a new version in). Taking charge never reloads a page: what's
+  // open keeps running, and the next time the app opens it's the new version.
+  event.waitUntil(caches.open(STORE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
   fillPictures();
 });
 
