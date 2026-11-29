@@ -1,11 +1,11 @@
 {
-  "version": "0.5.76",
-  "notes": "Fixes from the shop tests\nDrawer fronts are named by where they sit: on a drawer base the top front (the short one) is Top drawer front (DB18TopDF), the bottom one BotDF, and Drawer 1 is the top drawer. They were upside down, so labels could send fronts to the wrong place.\nDrawings fit the screen: the whole page shows at once on the laptop, iPad and phone (scale bar and page number too), and fits again when the window changes or the iPad turns. Printing is unchanged.\nA lazy susan seen from the next wall shows its door and its name on the elevation, instead of a blank box.\nA cabinet that isn't in the room but still counts in the cut list, sheets and hardware now gets a warning that stays until it's placed or taken out (Take it out).\nOn the web version, saved jobs show on Home's Your jobs, one click to open.",
-  "pub_date": "2026-11-29T11:56:37.693Z",
+  "version": "0.5.77",
+  "notes": "Phone and iPad cleanup\nEvery page fits a phone with no sideways scrolling; buttons are finger-sized, and tapping a box no longer zooms the page.\niPad: Cabinets, Cut list and Cabinet parameters open full width under the drawing (they opened as a thin sliver), each with its own Close.\nHood builder opens on a phone (it showed the 3D view). The change log reads left to right and its Close can be tapped on a phone.\nHome's CabinetCAD title is never pushed off the top by a warning.",
+  "pub_date": "2026-11-29T12:00:53.736Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9PZ3RUQitYU2ppeURRMWNTYW1tS1U0WmdiSTZVUHF5d0QzVXVCbW1NZnNHZ2U2b1oydzJ2NWFsZXpsUG81V1Z5ckQ2Z1RucituTUZqcTVBais3K2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTUzMzk2CWZpbGU6Q2FiaW5ldENBRF8wLjUuNzZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS43NgpvQUVFd0xvUDZQRmd2UXNSSStIQVJrNVFLVWlwWXhrSE9MS0Zma3J2K0YwVkdhWiswelZUWjkvM1h2K1JTQ1FJdHFOSncyMW4ydHUraWIwdXNtc3pCdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.76_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlzVUc1MXdxNkg0UzAxajVUQ29lUHVzZElzMWY5Mlc2OXpZMkNSS1hMRktDbCtENUgyU3NpclBxUDFVUDR5VnFKUjQvL05QY25La1pZQjd1ZXFoMVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTUzNjUxCWZpbGU6Q2FiaW5ldENBRF8wLjUuNzdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS43Nwovbi80L0FkUmk0RzRwTWdWY2wzMlh5QmdweVZLcDlIZlZJYzl2cEUzdzFDSUQ0eXIvbjZSbGRRODk4WTErVTNUb0F6d3JVdVpCREVHVi9JYURTbldBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.77_x64-setup.exe"
     }
   }
 }
