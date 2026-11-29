@@ -1,11 +1,11 @@
 {
-  "version": "0.6.7",
-  "notes": "The phone pass, the hood's parts, and Sketchpad by finger\nOn a phone, every page leads with what to do and folds the rest: the cabinet card, the cut list, the purchase list and cost sheet, and Job settings. Each fold shows its heading and count, so nothing is hidden without saying it's there. Press and hold a cabinet for its menu.\nHome on a phone or iPad puts your jobs first. Sketchpad on a phone has one strip of tools across the top (slide it sideways), with what to do next right under it, and the model gets the rest of the screen.\nJobs on and off your phone: File › Share this job sends it by AirDrop, Messages or email, and File › Open a job file… opens one from the Files app. The cut list shares the same way.\nHood builder: pulled apart, tap a part to see its name, size and material. The Drawings page can add an exploded hood page with numbered parts. A hood too big for a sheet (a 60\" front) says so and suggests a seam or 5x10 sheets; it never goes into a program oversize.\nSketchpad by finger on an iPad or phone: tap to place points, drag to push or pull, press and hold for the menu, and a number pad for every size.",
-  "pub_date": "2026-11-29T20:01:04.151Z",
+  "version": "0.6.8",
+  "notes": "Lighter on a phone, iPad layouts, nicer 3D\nMuch lighter on a phone: a bell or dome hood draws about 120 shapes instead of 2,700, and only one 3D view stays alive at a time. This should stop Safari reloading the page after the Hood builder.\niPad, upright and sideways: Design, CNC, Job settings, the cut list, the purchase list, Home and the Assistant use the room well, and long information folds the way it does on a phone.\nThe room plan and wall drawing work by finger: drag a cabinet along its wall, two fingers zoom and pan, and tap wall corners with lengths on the number pad.\nA softer, nicer 3D look (light, shadows, edges, floor), and dark mode checked for easy reading everywhere.\nPrinting after the new look: always white paper, black lines, no buttons on paper, even in dark mode.",
+  "pub_date": "2026-11-29T20:47:31.357Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDdMWDlTVG83MGoxT01OZk9jVGdLQWdQdnRFSHc4MFE0b0FOcXJ2WUhoV1FHbmJlZElLZm8rdlV6ck9CTzF2M0lKUkpXNlhPc1E0UHZkL2tpQVFiK1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTgyNDU4CWZpbGU6Q2FiaW5ldENBRF8wLjYuN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjcKb3RsVDNveXNVSE53ZnJla3lMaFJKRmU2REJRVEZEd3lZQmFrZGROblFSeWcxZVYrY2dkZ3hwSlgyMmcxVVB5cEM0QnVtQ1UwNStKZVlIcUp3S0p2Qnc9PQo=",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFVWWJNVm1GOWJ0Zm5HL0NXdGZDdTZoMDMrMFQ3aVA5UnFBU0NWZFREUHkwZmw3WDFLcDFWU0FhZlU1RU1GNXBjbVNNKzVzWnZTWWJiTk9udEZzZ0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTg1MjQ2CWZpbGU6Q2FiaW5ldENBRF8wLjYuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjgKWmM2THRwbWppUHEzb3RRRWlxR3I5ZnRDa05jSm9UVUVKTzB6d2QxN1pOSjZ3NTJMOGhOeHlzMWVObnh1NXpsQ3c3eTEyWXNpOXFWdFFSZjJyVWppQmc9PQo=",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.8_x64-setup.exe"
     }
   }
 }
