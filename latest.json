@@ -1,11 +1,11 @@
 {
-  "version": "0.5.88",
-  "notes": "Make It Buildable: mitered corners\nMake it buildable now asks Corners: butt or mitered. Mitered: every panel is its face's full outside size, and each edge that meets another panel is cut at 45°, so no end grain shows. The cut list names them (\"Bench top (mitered on 3 edges)\"). Cut by hand for now.",
-  "pub_date": "2026-11-29T13:10:32.129Z",
+  "version": "0.5.89",
+  "notes": "Shop-week fixes: hinges by height, washer and dryer, a run on one wall\nHinges go by door height: 2, then 3 over 42\", 4 over 60\", 5 over 80\" (a setting; corner cabinets follow it too). A job with a door over 42\" asks once to confirm the hinge heights before programs save. Air-cut the first tall glass door.\nNew job: \"A run on one wall\" is the first choice, for baths, laundry rooms and built-ins. A washer, a dryer and a floating shelf are ready-made (typing washer finds them).\nOn a phone, tap a wall and its length box opens with the number pad. Dragging a cabinet stops at the wall's end.\nPurchase list: the countertop in square feet (by others, by default) and cabinet screws by box count.",
+  "pub_date": "2026-11-29T13:16:19.043Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtWNlpqZVBQdkpoRGpNVDA1M3Jrb2l2amhWcEVXYmJzelVOZFhzU2VqdHhtdVJDTS9QTFNmcnRSVG92ZXBCOGUrM3EyTlBRSU9DUjdZcnN1Rno5R0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU3ODI5CWZpbGU6Q2FiaW5ldENBRF8wLjUuODhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS44OApBajMvZklNTXNqMXpVazZIS3E4YzBHWndQR2NXaXE2MWNrNFpmb2NjVXNsQ2NKc3NsZDF2b0xpdVc2RlVCZkVJS2k3WU1xQVQvV1pKKzNMUExVUkREUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.88_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC8vMWRidEw1cFE3NS9qRDVWQ2dscUpXdFNmOGViRE5JWkoySHF6dTRlakM0Tk9TMy9sNWt4bWVwbEovSk5nSEljcVc0dU9lTzl4WThqNFdwSmYvK2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU4MTc3CWZpbGU6Q2FiaW5ldENBRF8wLjUuODlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS44OQpjMkJkd09DcWpsZW1ZSHFOeWxoWC9EL1ZQNUF4OEVROUt6TmVya2tYK2ZicEtXZ3VaK3JMWms4eTVDTUZwQkdETHZYR0xxYVhpbW5VdTVlaG1tSTRCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.89_x64-setup.exe"
     }
   }
 }
