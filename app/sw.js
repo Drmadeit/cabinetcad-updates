@@ -1,16 +1,16 @@
-// CabinetCAD 0.6.7: the files for working offline. Written by the build (app/src/offline.ts).
-const STORE = "cabinetcad-0.6.7-cf3b864e";
+// CabinetCAD 0.6.8: the files for working offline. Written by the build (app/src/offline.ts).
+const STORE = "cabinetcad-0.6.8-99214278";
 const PICTURES = "cabinetcad-pictures";
 const FILES = [
  "./",
- "./assets/__vite-browser-external-CB8U4Nq0.js",
- "./assets/dist-js-DjDn-xwW.js",
- "./assets/dist-js-UsOLYiXJ.js",
- "./assets/index-1WDJKTJu.js",
- "./assets/index-DGPvp_iE.css",
+ "./assets/__vite-browser-external-DesBCx7T.js",
+ "./assets/dist-js-DH85EdID.js",
+ "./assets/dist-js-eEUoDiyo.js",
+ "./assets/index-BVXIwppm.css",
+ "./assets/index-BXEf4DGa.js",
  "./assets/manifold-B_yLhOkb.wasm",
- "./assets/node.browser-BE9D64Fk.js",
- "./assets/node.browser-D_dZxZW6.js",
+ "./assets/node.browser-B7PhiO-J.js",
+ "./assets/node.browser-LR7WCDIn.js",
  "./icons/icon-256.png",
  "./icons/icon-512.png",
  "./index.html",
@@ -47,8 +47,11 @@ self.addEventListener("install", (event) => {
 
 self.addEventListener("activate", (event) => {
   // Older versions' files go once this one is in charge (never the pictures, never anyone else's).
+  // Not while another tab or window is open: it's still running the old version, and the engine it
+  // loads when it first needs it would be gone from under it mid-work. They go next time.
   event.waitUntil(
-    caches.keys()
+    self.clients.matchAll({ type: "window", includeUncontrolled: true })
+      .then((open) => (open.length > 1 ? [] : caches.keys()))
       .then((keys) => Promise.all(keys.filter((k) => k.startsWith("cabinetcad-") && k !== STORE && k !== PICTURES).map((k) => caches.delete(k))))
       .then(() => caches.open(PICTURES))
       .then((c) => c.keys().then((reqs) => Promise.all(reqs.filter((r) => !PICTURE_FILES.some((f) => new URL(f, self.location).href === r.url)).map((r) => c.delete(r)))))
@@ -77,14 +80,17 @@ self.addEventListener("fetch", (event) => {
   const picture = PICTURE_FILES.some((f) => new URL(f, self.location).pathname === url.pathname);
   event.respondWith(
     caches.open(picture ? PICTURES : STORE).then((c) =>
-      c.match(req, { ignoreSearch: true }).then(
-        (hit) =>
-          hit ||
-          fetch(req).then((res) => {
-            if (res.ok && res.type === "basic") c.put(req, res.clone()).catch(() => {});
-            return res;
-          }),
-      ),
+      c.match(req, { ignoreSearch: true })
+        // A tab still on the older version asks for that version's files, kept in its store.
+        .then((hit) => hit || caches.match(req, { ignoreSearch: true }))
+        .then(
+          (hit) =>
+            hit ||
+            fetch(req).then((res) => {
+              if (res.ok && res.type === "basic") c.put(req, res.clone()).catch(() => {});
+              return res;
+            }),
+        ),
     ),
   );
 });
