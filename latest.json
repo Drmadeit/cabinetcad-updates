@@ -1,11 +1,11 @@
 {
-  "version": "0.5.84",
-  "notes": "Make It Buildable: a box shape into panels\nRight-click a box shape in Sketchpad › Make it buildable: pick the sheet it's made of and tap the faces left open (a bench's front, a hood's bottom). Its panels go on the cut list and purchase list, hollowed inward so the outside is exactly what you drew.\nButt joints by one rule for now: the ends run full height and depth, the front and back between the ends, the top and bottom inside all four. Mitered corners and V-groove folds come next.\nChange the shape's size later and the panels follow. A panel bigger than its sheet is flagged as needing a seam. Like other Sketchpad pieces, they're cut by hand until checked on the CNC.",
-  "pub_date": "2026-11-29T12:40:55.305Z",
+  "version": "0.5.85",
+  "notes": "A clearer CNC page, Job settings and labels\nCNC page: a line stuck to the top shows what's left (Materials, Shop choices, Problems, Save programs); tap one to jump there. One blue button (Save) instead of eleven. The checks before a program saves are exactly as strict as before.\nWatch it cut shows the sheet's parts before you press Play, and it and the bench view fit the window. Sheet cards are grouped by material.\nJob settings: ← Back to Design, the settings in cards (Box, Fronts, Drilling, Room, Shop) with a search box, and choice boxes wide enough to read.\nLabels: boxed, with the big number and part, the part's outline and a small footer. Print one test page first.",
+  "pub_date": "2026-11-29T12:45:04.992Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHgvVGRpK1lsaHJ6RVYrVDhaOWRuaDFROFllMjNZQnN6dFd3eTFhMzkzTEJOMVN3WWU5NExHVWNjOEpETkYrZ2wrSTZNK1p0RTRqVWIyZmxIUWdvR1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU2MDUzCWZpbGU6Q2FiaW5ldENBRF8wLjUuODRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS44NApkZlBEN0JmWVJPZ05QSnRxNXhRZHhtV3c0YkM5Ym9ieHFsRkVBZTZydTBHZndjdkFsTU5DdVNpU2VYc2tBSnlOSXI4UjRxTFZjMW1QQnNsbk8wakdBZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.84_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDF0a1VCVzFUdnJwK0p3dS9QOXFvU2FhUUt6UnJEYTVxa3ZlTkkrUXpib04wRkt1ZWV1QnRrN0czNEZTM3ZkdkpyaWxJdDhmWTJlN0tVUzdySU5EVndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU2MzAzCWZpbGU6Q2FiaW5ldENBRF8wLjUuODVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS44NQpJZlVIb2JFUUlncTNhaGtrS3lNUWF4RW02TWd3SUFYWlJNMnhpWU5sM1huS0RINzU0c0pnbUNQcUEwZFBvUTNGa2lhOU1sZ3l4SWlxbDlSdVJ2Q1ZBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.85_x64-setup.exe"
     }
   }
 }
