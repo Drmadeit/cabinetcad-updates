@@ -1,11 +1,11 @@
 {
-  "version": "0.5.46",
-  "notes": "Cabinet parameters\nA cabinet's own settings are called Cabinet parameters everywhere (the ⚙ button, the phone's bottom switch, the View menu), so they aren't mixed up with Job settings.",
-  "pub_date": "2026-11-29T01:06:18.795Z",
+  "version": "0.5.47",
+  "notes": "Updates you can't miss\nA new version shows as a bold blue band across the top with a big Update now button, never folded into \"1 note about the job\".",
+  "pub_date": "2026-11-29T01:10:59.599Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDlXT0xYSmpselRNdWNyalVrYkYrK3ZDanJ4bGtGQ3BaSmtlQnVmNTVWNUhWOUIxRWJEZGJnSzk3YkxuNS81aEcwZUFQZXZjN0hEWUJGNFdUV3AxOGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE0Mzc3CWZpbGU6Q2FiaW5ldENBRF8wLjUuNDZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS40NgpRTWVRM09YTE1rdHVlb21nUUEyMnB3Z1V1NGw2VmxOU2Q4Vk5WMjJOdTljcmxHbkJ3ZzI1WGZGVWUyN1BHZXQ4UUZYVU1HZitiNVVZKyt4OW94TERCQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.46_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHd6cEVkY0lJWG1LbTY4ZGoxTnZpeTU4V3ZBWXkxUDg3OW9XV082NENCQTVKYWoyclV5MDZDWURFdXhsWjRUMnB5K3NveGxpUkR0OEdSZXZ3dHd0T0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE0NjU3CWZpbGU6Q2FiaW5ldENBRF8wLjUuNDdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS40NwptYnJhRm9JUnpadVhFdWJvdTZuNG1wRzJUcDZWRXNES1Y0MVFUSVJGUnRNTVJ1MnhEVFhkZ1N0RlpYdUxWeTRRWUI4NzBEVVZwZE05RXFmWncxcExBQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.47_x64-setup.exe"
     }
   }
 }
