@@ -1,1 +1,0 @@
-import{o as e}from"./index-BNLR6n3e.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
