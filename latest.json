@@ -1,11 +1,11 @@
 {
-  "version": "0.5.69",
-  "notes": "Sketchpad: real solids and circles\nSketchpad is now built on a real geometry engine: every shape is a true solid, always. Pockets, posts and holes that go right through can't break it.\nCircle on the tool bar: click a face for the center (it snaps dead center, centered on an edge, or to the edges), click the edge or type the diameter, then how far. Push out for a post or a peg, pull in for a hole, or Hole right through.\nA circle on the floor is a cylinder: a column, a round table top. Click, 24 Enter, 30 Enter.",
-  "pub_date": "2026-11-29T10:07:25.553Z",
+  "version": "0.5.70",
+  "notes": "Sketchpad snaps to what's really there\nDrawing a rectangle or circle, the mouse snaps to what's really on the face: corners (green), the middle of an edge (cyan), the center of a round hole (a blue ring), anywhere along an edge (red), including a pocket's edges.\nDotted guide lines show when you're lined up with an existing corner, middle or center, so things line up without measuring. Lined up with two edge middles is dead center.\nYou see what you'll hit before you click, and the snap reaches the same few pixels on the screen whether you're zoomed in close or way out.",
+  "pub_date": "2026-11-29T10:25:51.873Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJIOGdUQ090QlhKVzJUVERYcWs5REczVUQwbmNTbmM4b3M2bW5tRTZtKzdoUXNFRUhFNVJrNWUzNlovV3hIMHNQZ3dpMFBjb2RrcXE2RHd6R1BjRFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ2ODQzCWZpbGU6Q2FiaW5ldENBRF8wLjUuNjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS42OQp2dzZnMWl0dkNNaVMyZS9lcFByMGprQjA2Q1JoZFBOelpzRTNUL3ZYaEtBcWE3SSthUG5BTW9VWCtaNjFXcUd5QWlUUkZMTlo5VTllK0xOZXM4aVREQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.69_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdwUVdFbTN5RldqeE5kT0U1em9DbFcrN2ovNVhNSlZqOExab1hwRm5HYkxlVWNBK0tDMUZUelk2cDJjeUgxaHlhSzgzVEYvdjY1azNLQ05qUm5Ta2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ3OTUwCWZpbGU6Q2FiaW5ldENBRF8wLjUuNzBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS43MApEQlBtS0VkUnl1c3FublFGYVdraVlyenNYaWtmTzFMbU9JRENNb2ZiSGt3aDI1b2lYeDgrV2Z3WE1ndDI2bkV6TXRoemIvNHo0ZS9RUnkzMVhSRTlBdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.70_x64-setup.exe"
     }
   }
 }
