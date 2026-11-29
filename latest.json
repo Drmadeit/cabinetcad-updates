@@ -1,11 +1,11 @@
 {
-  "version": "0.5.54",
-  "notes": "Sketchpad, a screen of its own\nSketchpad opens on its own: the 3D room the whole width, no cabinet list, no cabinet panel, no Cabinet / Room / 3D switch, just its name, what to do, and Done (back to the room).\nThe stray \"0 more\" in the note strip is gone.",
-  "pub_date": "2026-11-29T01:55:44.329Z",
+  "version": "0.5.55",
+  "notes": "A simpler top bar, one Settings page\nThe top bar is the steps of a job: Home, Design, Drawings, CNC. Settings, Assistant and Community are smaller at its end.\nSettings is one page with three levels: My shop (Machine setup), This job, and This cabinet. A cabinet's value wins over the job's, the job's over the shop's.\nCut list is a button in Design beside Cabinet parameters (and in the View menu). Hood builder and Sketchpad are on Home.",
+  "pub_date": "2026-11-29T02:02:17.271Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhMNmRwVW5QREYyejNDckNIcUtveUdNcVQvSDlPN25IeWhYS0xoMytMTktUYmdXN21iNTJQU2RvalAvbFUxNkpoSkIwbnlwY0pZdHhvMy8zeHNXaVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE3MzQyCWZpbGU6Q2FiaW5ldENBRF8wLjUuNTRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS41NApqN2FoYWJ6S3hXZzFUSG8vQ1NLM2Q1ak9VZ2hIQk1DNi9GbmlFcFBmb0F4bXowY25ZSlQzOCtCcWZ0VWhqSXZkQUVOWTQ0aW9vKy9abmM2OFpnNXBDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.54_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDlQNDU5TzBJd1Y2TitiOHVXQWY1UitqM1k5NDRQMTZNTlgvMWdmTnNzWGhDK1ZqK0RrREY5MHk2QWJjVTRzWVdqb3gyazc2cllncTlzcnJEUEtJQlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE3NzM1CWZpbGU6Q2FiaW5ldENBRF8wLjUuNTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS41NQpWU0JlVERCbXV3WlNTMnZSaVN6cGVQUmlXTU56VkhaWGRmbW1KSlZZcStLYmRneGxYajdkN2twT1ZqMk8rZzJ2ZnlGRkRJajIxd1hXQ3pvZjJINzlDdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.55_x64-setup.exe"
     }
   }
 }
