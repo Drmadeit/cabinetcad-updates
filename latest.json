@@ -1,11 +1,11 @@
 {
-  "version": "0.5.97",
-  "notes": "Sketchpad: Follow Me for moldings, materials, saved views\nFollow Me (key W), for moldings: draw a crown or ogee profile, press W, click the edges of a face (or its middle for all the way round) and Enter. It's mitered at the corners and follows the box when it changes. Drawn square to an edge, it cuts an edge profile instead.\nMoldings go on the cut list as solid wood, one piece per run at its long-point length, with the lineal feet.\nMaterials: right-click a shape › Material and finish. Make it maple ply, oak or a paint color. Wood shows its grain the way it runs (and you can turn it), a face can have its own finish or edgebanding, and the cut list and purchase list use the material.\nSaved views: keep a 3D view by name and get back to it in one click; put it on the Drawings page as a picture.",
-  "pub_date": "2026-11-29T15:13:40.693Z",
+  "version": "0.5.98",
+  "notes": "CNC page readable on a phone\nOn a phone, each shop choice on the CNC page now reads top to bottom: its name, the value box, what it does, then That's how I do it. The value box no longer covers the name.\nOn a phone, \"Make <cabinet> a\" puts its words above the code box, so a long name isn't cut off.",
+  "pub_date": "2026-11-29T15:35:05.532Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHg3WUJ0NC8zM1ZIMmNWRHdmcmR3cFZlamtIZDZ3d0IrdDVSelhCelRSZ0UzNVdDZk1DRGl5aVF3S3AyaUEyL3NSTWFFc1BWSW5LMmVTQXg0SzJNQ2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY1MjE4CWZpbGU6Q2FiaW5ldENBRF8wLjUuOTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS45Nwo2a3lXbjI2KzlVc0dNcS9RMGZGUHN3SGF2ZUF6M09DdXhpVk1JVXp1WEJ3M0JGM2R4elVqNW9TQ2tLUzFGZlZKTVIyOEdEZjRQV0hQQ1p2c1R3LzlEdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.97_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDk5MWpoWnBMNnN1V2g4eFJENmhHeFpSVkh0ME5BWUh5UytMOFhFbjJvZERYQ09tUDNMOWQ5bXJSS3dlaG9NT1JzZkxZSE9wZTB5bnpaM2tRS0pRWWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY2NTAwCWZpbGU6Q2FiaW5ldENBRF8wLjUuOThfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS45OApWTlJuWk1LTHRBUXFvdGlUaVJwRmJqTXN3RzJqL2pjSEk4bWNad3hoWXhKc0FFVHhpa3NSZGNjV2twVUlVaGVIMDBvMTNkWEFJeVc1UWVlMy9PNUtBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.98_x64-setup.exe"
     }
   }
 }
