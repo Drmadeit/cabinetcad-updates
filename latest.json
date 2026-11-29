@@ -1,11 +1,11 @@
 {
-  "version": "0.5.61",
-  "notes": "Pick up where you left off\nWhatever you're working on is kept as you go, on the computer and in the web version on your phone or iPad. Close it, come back, and it opens right where you were, with a note and a Start fresh instead button if you'd rather not. Save it to keep it for good.",
-  "pub_date": "2026-11-29T03:15:10.030Z",
+  "version": "0.5.62",
+  "notes": "Hood builder and Sketchpad back on the bar\nThe top bar: Home, Design, Drawings, CNC, Hood builder, Sketchpad, then Assistant and Community smaller. Settings (my shop, this job, this cabinet) is in the View menu.",
+  "pub_date": "2026-11-29T03:19:31.421Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDdkdW5yQnp6ZmFCdS9kc0ROODlBUG4wK0thYnJQQkZRSFZiZFk0S2dVNlZFaUhCaUUybzZDS3QzNmtzbGpGMjdiQWhYTmZSOGNZeGYxRXRybDliemcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTIyMTA4CWZpbGU6Q2FiaW5ldENBRF8wLjUuNjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS42MQpPK3JYanhaOFJ4V3JXMytZS05QQXlvWlFBVUlYNkt4VUc3UVFiNEVMaE5iS3k2MUp5OXd1VHQvejFMRXBkME13QVBzUVZ4aTlCSE5BUlJvRXo4YjlDZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.61_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDIyQzRoSXZyUVROMFlwcUpoSUxCSVFncUduMDBvVW5rT0RsTUEvZFBSczlFcEtjc2xkSm13RHU4WmxHLzViVS83WHBRQmtmUzU2V2NxZTFzNUhYM3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTIyMzY5CWZpbGU6Q2FiaW5ldENBRF8wLjUuNjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS42MgpQWjlzYjdDRzdTbitFeHpQK1FzVzgydWt2aWk5WlFTT2l0YWtQQm9hb200RzlBWUY1NmUrRlRiN3lOYUswRzlsejFCMmpwWFI3Z3RITXN3Z0tZZGhEdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.62_x64-setup.exe"
     }
   }
 }
