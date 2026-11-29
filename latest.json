@@ -1,11 +1,11 @@
 {
-  "version": "0.5.66",
-  "notes": "Sketchpad gets a tool bar\nSketchpad has a tool bar down the left: Select, Box, Push/Pull, Move, Copy, Name and Delete. The tool you're in is lit up.\nBox: type the width, depth and height, then Draw it. Start from nothing.\nMove nudges the picked shape left, right, back or out by a distance you type, or turns it 90°. Copy makes a row of copies (how many, which way, how far apart; they start side by side). Name gives it its own name.",
-  "pub_date": "2026-11-29T03:55:29.243Z",
+  "version": "0.5.67",
+  "notes": "Draw a rectangle in Sketchpad\nRectangle on Sketchpad's tool bar: click one corner on a face of a shape, then the other. A blue rectangle follows the mouse, snapping to the face's edges (within 1/2\") and to 1/16\" steps from its corner.\nThen type the exact numbers (from its left edge, from its bottom edge, width, height) and Push out or Pull in by how far you type. Type a size after the first click instead of clicking the second corner if you like.\nDraw it on the floor and it becomes a new box: give it a height and Make it a box.",
+  "pub_date": "2026-11-29T09:38:16.121Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9sS1lkNlhteHY4UXNlZytMdHIwVnY2WnZFeUlPRDJWMUpzU2NWeEZjWnZoVks2TzBtaWNvd1dDbU1xYmRXbFUrT0JZKzVMTEJRSlNIa0tLcGxhcWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTI0NTI3CWZpbGU6Q2FiaW5ldENBRF8wLjUuNjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS42NgoyUkJUenJWMzZZbjZFNUt4Y294di9oRVdrczk5eDJlOXREeHI2SE5jTnlhSE1WNEVZRm1vdXRzei9NNzUzenpTT3FmamNka3F1T2RMV3pvSHdtclZBdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.66_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDgvY1loYVpxRVJyTUNzVURKbHlzLzVqMWQ5RWRvd3AyUWcwQUZoc1E3MkJqTXdNeDJOc2NkMk1RZzVOS3dVV01iNzlxVG5aQldTcjVqU05CN0s0alFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ1MDk0CWZpbGU6Q2FiaW5ldENBRF8wLjUuNjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS42NwpuWVpSUzZxNE9aVmxnbHJWUDF3Y0VmUjVUUThPbVVxTEtPQVFjVEVoVjBGSm9aU0lnZ0VBUUNveDhOODZNRktOL0FSWUFwdDNSMUVmS2ttaTlHMDlEUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.67_x64-setup.exe"
     }
   }
 }
