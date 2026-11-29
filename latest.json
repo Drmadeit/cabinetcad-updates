@@ -1,11 +1,11 @@
 {
-  "version": "0.5.78",
-  "notes": "Sketchpad: SketchUp's tool letters\nSketchUp's tool letters work in Sketchpad: Space select, B box, L line, R rectangle, C circle, P push/pull, M move, Q rotate, E delete. Each tool shows its letter. Typing a size's name (leg = 28) still works: a second letter turns the first into typing.\nRectangle and Circle › Enter dimensions now have boxes to fill in (a box or cylinder of exact size, Make it).\n⌘ does what Ctrl does (Undo, Redo, Save) on a Mac or an iPad keyboard.",
-  "pub_date": "2026-11-29T12:06:21.750Z",
+  "version": "0.5.79",
+  "notes": "Sample hoods\nHood builder now offers four sample hoods (30\" straight, 36\" tapered, 42\" bell, 48\" dome) with yours, so \"a new hood, or one you built before?\" shows up even on a new computer. Pick one to start from it.",
+  "pub_date": "2026-11-29T12:12:28.191Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdJYStIVkNJTFE5bFl4M1JlZmNjbGZZaDFwSmozb25lcFlhaWRKQk1vL0F0QmJ6a2pqMmtOZmtqbEtJWVhqcmtlMFhrblMwRENzemUvVGZ1dW9uTmdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTUzOTgwCWZpbGU6Q2FiaW5ldENBRF8wLjUuNzhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS43OApkR1h1WlRVamdjc3RNSjdQME5SUVV5RUV1M1ZzYktoaUdmekRjdTFHV3VBemhKazJVR2F1MXIwb1MzM0F0a3lxRithTzRMN0Z1bU45N3dLbmpMSnhBdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.78_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDArWGNxUXV0RXJuMjlBZndvOXZ1ZDlnRUxkSTBoSEdyNVVsYUp6bHJPd0hWNGw4cWt4L0paVDFVb25NWWh2R0lvZGhuVWFjMnRtMHlSK0Y5dVp5VGdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU0MzQ2CWZpbGU6Q2FiaW5ldENBRF8wLjUuNzlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS43OQpmaVc0clNhc0VJOWdkejdETHhqS3I3VVI0dUp4WUJLQUtQWnN2RWtQUWx4QW1hc3JLZUJCd0ZiUlN1NkFPMWducUlGNDBpUGkvVGo5ZG10clNVRVhEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.79_x64-setup.exe"
     }
   }
 }
