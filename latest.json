@@ -1,11 +1,11 @@
 {
-  "version": "0.5.59",
-  "notes": "Hood builder fixed\nThe Hood builder opens again (0.5.43's tidier Cabinet view hid it).\nThe hood's cut list is a ☰ Cut list button in the Hood builder's header; it opens as a card over the picture instead of a list under it.",
-  "pub_date": "2026-11-29T02:31:52.691Z",
+  "version": "0.5.60",
+  "notes": "No more close-it loop; CNC zone has the machine\nGoing from one Home tool to another (Cabinet builder, CNC zone, Hood builder, Sketchpad, Practice, a sample) no longer asks \"close it without saving?\" when you haven't touched it. Once you change something, it still asks.\nCNC zone has its own buttons: ⚙ Machine & bits and ▶ Make the program.",
+  "pub_date": "2026-11-29T03:10:06.149Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhNNlNkOE9LOUlhdW52S3FBM3AwWjBxcm5GK1Qrd05uSnIzMlZPOXlwRFRzOVlXSWVoTFJOSHVJbnFVTEVCWVNZYWpSdW9kTXo1bnNwNlp2N1R5YlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE5NTExCWZpbGU6Q2FiaW5ldENBRF8wLjUuNTlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS41OQo0YkZyQUJMU3oxcnVtNlNMWlZZcGZwQkNmQWtvbjdpencwM3JleEUzUnYxUk5JdUM0a0lCS3ZndUsvMGFYN1BkQlVwaHNFUzMybUFPODRxY1NhOTZCQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.59_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlJNGlpd29ScVN5MzVsVUpRR2RnQTVTUm0ydlB2VVhCdW54UnNDVmp0WWJ6RGhBVitER0lUWVBXaFNtUTFtQnlyeCtOOW8xN3NqMEMzanByaUpiUUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTIxNTc3CWZpbGU6Q2FiaW5ldENBRF8wLjUuNjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS42MApIdW9OL09NSGw2T3hha09ubWJHV0hjSkl4bnN5TnhLT3F0V3ZoTWVhYzMwcHFUalBvU2c2VWFhV2MxaFF4eVVNQWlQcjAzeTV3L21VNHVVeEV6aUZBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.5.60_x64-setup.exe"
     }
   }
 }

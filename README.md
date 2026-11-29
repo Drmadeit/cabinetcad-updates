@@ -1,12 +1,12 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.5.59 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.5.59_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.5.60 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.5.60_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.5.59: Hood builder fixed
+What's new in 0.5.60: No more close-it loop; CNC zone has the machine
 
-- The Hood builder opens again (0.5.43's tidier Cabinet view hid it).
-- The hood's cut list is a ☰ Cut list button in the Hood builder's header; it opens as a card over the picture instead of a list under it.
+- Going from one Home tool to another (Cabinet builder, CNC zone, Hood builder, Sketchpad, Practice, a sample) no longer asks "close it without saving?" when you haven't touched it. Once you change something, it still asks.
+- CNC zone has its own buttons: ⚙ Machine & bits and ▶ Make the program.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
