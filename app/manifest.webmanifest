@@ -1,0 +1,15 @@
+{
+  "name": "CabinetCAD",
+  "short_name": "CabinetCAD",
+  "description": "Cabinet design, cut lists and CNC programs for the shop.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f3f0",
+  "theme_color": "#1c252b",
+  "icons": [
+    { "src": "icons/icon-256.png", "sizes": "256x256", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
