@@ -1,1 +1,0 @@
-import{Zn as e}from"./index-BAr5rz7A.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};

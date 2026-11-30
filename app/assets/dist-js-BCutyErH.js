@@ -1,0 +1,1 @@
+import{Zn as e}from"./index-CjDs8rDQ.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
