@@ -1,11 +1,11 @@
 {
-  "version": "0.6.48",
-  "notes": "Hood builder on a phone, tidied\nPhone: the Hood builder’s placeholder notice is one short line (tap it for the reason), what the hood is made of is three short lines, the four buttons sit two by two, and the picture is on the first screen.",
-  "pub_date": "2026-11-30T10:05:19.815Z",
+  "version": "0.6.49",
+  "notes": "Hood builder on a phone: four buttons in one row\nPhone: the Hood builder’s buttons sit in one row: Save, Cut list, Drawings, Done.",
+  "pub_date": "2026-11-30T10:12:02.158Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhWUXZxMVhrbEhyUjZpQTBYbWh2NzBIUnI4S3QzZmxxbXF3a05aVDNaUWlsMWVxRDFadGhzbU8yaFl4aW56anFibjlQOWVDY1RwV1RJU0swZDg0Q1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDMzMTE4CWZpbGU6Q2FiaW5ldENBRF8wLjYuNDhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi40OApmMk43NHNWWUVwRHBKcFV6SVhYZUhvTTRNdTF4YWxLUmZIT1JtaHFZbmdIaXF4bVYvaGR3RzdoWjYzMGg5d1NBQ0NyQXdQSnBneGx1MXlXQVlYOGpDdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.48_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHkxNlpLZThGZTdmUW90YlRaang1TmhScnJTT3hDMXhvUWN5SUQyTjRlWWhCeXZvRXVIWWRDcHdyaUdQdDhEdVZSTm9zeVJtSE5SQlJUTms5YWs5T1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDMzNTIwCWZpbGU6Q2FiaW5ldENBRF8wLjYuNDlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi40OQplMEEyTjFSSGdmQlBQQmhzV3paVUhwdXhVRnAzM0FRdkFHTllieGNRMlc2RVJsVUw2UWdWMXhBSlJuTWw0U0R2Tk5wcjYzREZmb0lmZnZ2cW4wMDhDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.49_x64-setup.exe"
     }
   }
 }
