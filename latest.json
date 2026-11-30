@@ -1,11 +1,11 @@
 {
-  "version": "0.6.65",
-  "notes": "The new-address line fits a phone\nAt the old web address on a phone, the line about the new address ran off the side and stretched the whole Home screen. It now reads “Now at cad.drmadeit.com” on one line, with Download a backup beside it.",
-  "pub_date": "2026-11-30T20:19:22.452Z",
+  "version": "0.6.66",
+  "notes": "Seven new accessories, and real slides to pick from\nRight-click a base cabinet › Add accessory has six more: Trash pull-out with swoop sides, Tray divider pull-out, Roll-out shelves, Utensil grid, Two-tier cutlery drawer and Peg board for dishes. Wall cabinets get Sheet dividers. Each one sizes itself to the opening or drawer it goes in, and says why when it won't fit.\nThey sit alongside the accessories that were already there; nothing was replaced. Every size is a setting you can change for the job or for one cabinet.\nEdit › Hardware now lists Würth Pro 600, Blum Tandem, Blum Movento and a soft-close side-mount slide. None is marked Checked: check the numbers against the real slide and tick it before anything is bored from it.\nThe app opens faster on a phone: Home no longer waits for the CNC code, the hood builder or the accessories, which come in right behind it.",
+  "pub_date": "2026-11-30T21:39:21.804Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRQSFg1cHZVZ0lWRi9lUDlzQzdzT0hCT2pwRWFaQmVBRjV2U29CNk5QR29HV1VpeTlicDlXQVViZW1jcHc4NTJmazh2dkZDTW1CYU5Fc0dNUm8xM2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDY5OTU5CWZpbGU6Q2FiaW5ldENBRF8wLjYuNjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi42NQpXa3Y1QnNtanRDeW5yVVcvK3ZMUGI0M1EvTlVJWWRsKzREa2grd1hkL2VFaDY1RWZ4c2x3V2ZkeDBXMWRtY3hWVEQwRWJnOUNTaEYzMEV3Zm1PSkpCZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.65_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtldUpZSVdIT3NwQnpEOVh0czUvYkIzM1lkUGRqZTV1L1F0NDMrUkxqZ0hnYWxucTVSR0xRQWg2WG1Rb2FGMDd5TXQ3ZkR5cm16WTlBYlN0c0dodlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDc0NzYwCWZpbGU6Q2FiaW5ldENBRF8wLjYuNjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi42NgpvcGpoY2VScUR1WUM2ZGVYWjVtc3hyNEhRMUF2ZG1IMTZQcVlmNTUxQkludkVxTXpWNGYwamxJNitXYy8rUUNOZDVveko3dXhnN1Rjd0lNRXAxNXNCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.66_x64-setup.exe"
     }
   }
 }
