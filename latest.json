@@ -1,11 +1,11 @@
 {
-  "version": "0.6.68",
-  "notes": "The bell hood's picture matches the bell\nHood builder: the Bell card showed one concave sweep, but the builder builds an S curve. The card is now drawn from the same curve the builder uses: a straight band, the S, then the chimney.",
-  "pub_date": "2026-11-30T23:11:33.286Z",
+  "version": "0.6.69",
+  "notes": "The dome gets the shop's own frame, and the three-sided concave hood has its own card\nHood builder: a dome hood is now built like the bell: curved ribs pocketed into a top and a bottom ring, a solid back with its wall cleat cut out of it, a liner frame, band skins and a chimney frame. It was still on the old stand-in framing with evenly spaced ribs.\nThe dome's curve and its band are a best guess, since the shop's drawings show no dome. They're listed on the dome's screen and hold its programs until you say they're right.\nA new card in the hood picker: Concave, three sides. It's the same frame with one concave sweep, and it used to be reachable only by picking Bell and changing the rib curve.\nThe cards for the bell, the concave and the dome now say what the CNC cuts: everything but the skin, which is bent on by hand.",
+  "pub_date": "2026-11-30T23:29:44.342Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhIY25OYWR0TVJPelZxQ2F3bGxYNHluSlJreGluOVhTNEhtRFNFNWJFRFNIYTM4amZYODRLcDRBSlBIUnJiRHMrYWFIalJRVVJRNm50bGF0WFhSWFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDgwMjkxCWZpbGU6Q2FiaW5ldENBRF8wLjYuNjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi42OApUUzhxWWpaVnRHL1lqMStXdDZSQldrRHVDMTZPK2JhenE2RURudVlBVXN4YUpEc3VFajE2b1A3YUgwVTF0NUE4eE5XQzV5VENaMDY0ZFcxcHY3MHVBQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.68_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNlUzA3T3NPMHE1U1BtRDZLdUYrZzNlMmVpSEJaaVFpS25JM25CNGNNUG1leXBRTFBvUGdXTFozU2hBSWtIWnlUc2lsc1N2UGhPQ2xpd0xKdWhQYmdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDgxMzgyCWZpbGU6Q2FiaW5ldENBRF8wLjYuNjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi42OQpwWGc1UVRjZmtqdjM5RGtRK0JJVTFUbGRXRE9UbGhlWkZKanFvV21sekx5aC8xQjMwanJBb0lEZDMrdG52aStBNlBDMXJ4bStqQm1aNW9PSStlc3NBdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.69_x64-setup.exe"
     }
   }
 }
