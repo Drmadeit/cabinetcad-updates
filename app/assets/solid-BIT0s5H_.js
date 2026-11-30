@@ -1,0 +1,1 @@
+var e=[[0,1,2,3],[4,5,6,7],[0,1,5,4],[1,2,6,5],[2,3,7,6],[3,0,4,7]];function t(t){let n=e=>e.map(e=>`${t[e].x.toFixed(3)},${t[e].y.toFixed(3)},${t[e].z.toFixed(3)}`).sort().join(`|`),r=[];for(let n=0;n+8<=t.length;n+=8)for(let t of e)r.push(t.map(e=>e+n));let i=new Map;for(let e of r)i.set(n(e),(i.get(n(e))??0)+1);return r.filter(e=>i.get(n(e))===1)}export{t};
