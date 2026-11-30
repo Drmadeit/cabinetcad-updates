@@ -1,11 +1,11 @@
 {
-  "version": "0.6.36",
-  "notes": "A run sheet for every sheet; a quote your customer can sign\nCNC page: a run sheet for every sheet. Sheet 3 of 9, the file to load, the material and its real size, which face is down, where zero is, the bits in the order they run, about how long, and the parts on it. Print one or all.\nA quote the customer can read and sign: lines by room, install, delivery and tax, what is included and what is not, how long the price holds, and a place to sign. No costs or margins on it. It says DRAFT until the shop has confirmed its prices.\nThe restart box and bad spots can be looked at on a sample job.",
-  "pub_date": "2026-11-30T05:18:42.447Z",
+  "version": "0.6.37",
+  "notes": "A faster Sketchpad; real boards; trim on a run; build sheets\nSketchpad is faster: pointing at a piece no longer redraws the whole model, a click no longer rebuilds every piece, and the view draws lighter while it is moving and sharpens when it stops. View › Drawing quality: Automatic, Sharp or Fast.\nSketchpad: a Board tool. Pick the stock (3/4 ply, a 1×6, a 2×4), click two points, and a board at its real size runs between them. After a copy, type /4 and Enter for even spacing.\nCrown, light rail and trim on a run of cabinets: the footage with miters and returns, on the wall drawing, the purchase list and the price.\nA build sheet for every cabinet, hood and drawn piece: the pulled-apart picture with a number on each part, the parts with their label numbers, the hardware, and how it goes together. On the cabinet card, and Drawings › Build sheets for the bench.",
+  "pub_date": "2026-11-30T06:15:53.532Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9oSm0yclV5MjdLZE51RGxzV0JiVDZYaE5CYTcza3AxOUo3TmVmcDBwanhCNURWcVVJRHMxdUV2NHErR3MySmt3SUZTZUkzNmtzR2NLUTF2YzBDd2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDE1OTIwCWZpbGU6Q2FiaW5ldENBRF8wLjYuMzZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4zNgpoSWFzQmVvc1RUN0IrSU84eDlNajlrSVIxN1A0cUtJcVZXSDkzTEtSa1Z6WXdKa2xmRGUzcHpaM1E0WTZQeWlCcU9IVUxoZ0tWQnpVVFlJR0tRdklDQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.36_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFhYi9LVTdvTjU2RG1LUHpnbUhEWXRjbzNEeldBaVREZ0NFS1JqK0hTYUZ1WS9iaEdMTWVvNnNqaCs5ZStKVVlYMzdmQjVkcmNHZDdJNTBJSVAzZHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDE5MzQ3CWZpbGU6Q2FiaW5ldENBRF8wLjYuMzdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4zNwpUV2o4cHFGamdUR3QyWjZxbWJ0YnZsWkJGc0ZSOUdvTTZwbVYwMFdUQ3NMeUdQU0lYNzRFOHBENTZ2UGhEV3MvTzdUS3FpdlhTMG85eEk4K2hsY3pEZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.37_x64-setup.exe"
     }
   }
 }
