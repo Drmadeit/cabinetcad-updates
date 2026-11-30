@@ -1,11 +1,11 @@
 {
-  "version": "0.6.22",
-  "notes": "Hoods framed in plywood; cut list by size; a board for what to build next\nHood builder: curved hoods are framed the way the shop photos show: two ribs in an L at each corner, level rails, a full back, plywood to start. The bell hood is straight at the top with solid box sides, an open top with a rail across, and a deck on the base.\nHood builder: one line always says what the skin, the frame and the base are made of, each a tap from changing.\nHood programs changed with the new frame. Air-cut a hood program before cutting real material.\nCut list: an Order choice, As built or By size (each width together, widest first, to rip them in one go). The exported file follows it and gains a Banded edges column.\nCommunity: a What should we build next board to vote on ideas (it shows once the community server is updated).",
-  "pub_date": "2026-11-30T00:45:44.431Z",
+  "version": "0.6.23",
+  "notes": "Restart a sheet that stopped; a tool bar you can move; the Sketch look\nCNC: It stopped part way… on a sheet. Tick the bits that finished and the app writes a program for only what is left. Tick a ruined part to leave it out: it goes to the job’s remakes. The sheet must not have moved. Air-cut a restart program first.\nSketchpad on a computer: drag the tool bar by its grip. It floats where you drop it, or docks to the left, the right or the top. The shortcut letter stays beside every tool. Right-click the grip to put it back.\nA Sketch look: every drawing hand-drawn in pencil, picked where you pick the look.\nThe web version on a Windows computer offers Get the Windows program, on Home and under Help.",
+  "pub_date": "2026-11-30T01:02:49.649Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDQ1VGlUOVpPYzBaVkpwREIvVEdSc0dxR1NzRG1aeEEwdUFyWFFJSjdLTU1BNy8vZk96d2dhWnlzd3cwT1dyaDhscXVPVGpyN2RSK3hpN3h6dGQ4WHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTk5NTM1CWZpbGU6Q2FiaW5ldENBRF8wLjYuMjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4yMgpmWHF3aENnbzhwYUNwS3I0YnJkK2RaeGNwaGV2OERsUzZqZzlONzJTYmJEazgrTmlGREtrc3hrb0QxcVBQRmx2WnNTMzZpei9NRnlhNkRjRkNENzRDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.22_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHpNVkltck5iVVloNklFbzExSHlwY0NMSmczdHYxa1pkNWpVUjh5TXdVak82RS9RNnBVZ3dNQXVFVk1MSXUyU2tYWm02SDJ2dnVOTjdESWdjNjYvS1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAwNTY3CWZpbGU6Q2FiaW5ldENBRF8wLjYuMjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4yMwpJcktOUFUxcXREVlRCbjR5Q2Z2S29FRmJYelBIOHREdDFseEg1ZGdYdCszMTVHTFZPOGRnS3VwN0tFV2pSSStBczZ1SFU4dDlONXVZcEVEVmw1aTJCQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.23_x64-setup.exe"
     }
   }
 }
