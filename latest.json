@@ -1,11 +1,11 @@
 {
-  "version": "0.6.39",
-  "notes": "Install packets; scan a label to track a part; angled cuts in Sketchpad\nDrawings › Install packet: a page per wall with the level lines, the order everything goes in, fillers, panels and trim with their sizes, then a load list for the truck with a tick box on each line.\nEvery printed label carries a code. Scan it with the phone and that part opens with four big buttons: cut, banded, built, loaded. A job shows what is missing. It works with no signal, on that device.\nSketchpad: the Angles tool. Mitre or bevel an end, taper a leg, lean a piece between two points. Each angle is written on the cut list as a note for the saw.\nThe app starts lighter on a phone: the purchase list, revisions and the carving box load when first opened.",
-  "pub_date": "2026-11-30T06:44:08.496Z",
+  "version": "0.6.40",
+  "notes": "Leftover sheets kept and used\nCNC page: a shelf for leftover sheets. After a sheet is cut, a usable drop can be saved with its material, thickness and size, and a label to stick on it.\nThe next nest tries the shelf first when a drop fits, says which drop it used, and takes it off the shelf when it is cut. A damaged part can be recut on a drop you pick.\nA drop is held until you type its measured size, and its run sheet warns about holding a small piece down. Air-cut first.\nJobs that use no drops make the same nests and programs as before.",
+  "pub_date": "2026-11-30T07:03:47.801Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJpc1lrU1lUS2IzSU40dExEb1VtZm1VR1l2NGNmM1RvWG9lMGRJMXI3L0ZEcUFIenFoS08vcmNJdVZialR3cHVrV3pCZEJYTm9YVlF4cW8yQTRzeUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDIxMDQzCWZpbGU6Q2FiaW5ldENBRF8wLjYuMzlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4zOQpXbVA5ZldNZDRTWGRaYmZMMzFuZENqbnV5RXJGSGh4K2hnYzBmNEcrbU1YZTZnZVpweHl5T3EwNllJM2RGS0pZTWYvdjhOSkxwYXBLdEtTRnNIdnFEUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.39_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHkzZy91TWhLNU1ubGROaktFbXZob09sVW80RXpMdmNBY0oxcGlISzZKdXpidlFzTlRZZGxWL1l0d2EvOGk3L2x3ZmNoUEtMVHRrdmtBeVlzT09Wc3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDIyMjI1CWZpbGU6Q2FiaW5ldENBRF8wLjYuNDBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi40MApLdVgrb2lnWWhJZ3NwVlBPQ3hmUm5TMm9SSkE5c3VnSTJUU3hmbGg5YkF0emh1VEQ5Vk1vK2N0RmQzYzMyZTE1RGtjenNHSkN1elBrQXlWYlpFamZCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.40_x64-setup.exe"
     }
   }
 }
