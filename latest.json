@@ -1,11 +1,11 @@
 {
-  "version": "0.6.63",
-  "notes": "CabinetCAD has its own web address\nThe web version now lives at cad.drmadeit.com. Same program, easier to hand to someone.\nThe old address still works. Jobs saved in a browser stay with the address they were saved at, so the old address now shows one line on Home with a backup to take along.",
-  "pub_date": "2026-11-30T19:56:59.673Z",
+  "version": "0.6.64",
+  "notes": "Drawer box builder\nA drawer box on its own, with no cabinet around it: for a replacement drawer, or when a customer changes one. Type the opening and pick the slide, or type the box's own size, and get the box, its picture, its cut list and its program. Several boxes in one list, each with a quantity.\nIt uses the same drawer rules, slides and settings as the drawers inside your cabinets, and the same checks before anything goes to the CNC.\nHome has a Builders button where the Hood builder was. It opens a card for the Hood builder and one for the Drawer box builder.",
+  "pub_date": "2026-11-30T20:08:19.222Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRDNld0MWtOSWxQb0ZRNDBDUnI5MVlPb2UybVhObVJYQ09MM0N0UytrZk1BVG1kbUxvdVpRT3VaM21OM2RmQXBKR0tSak9CRzErNTQzRDFuSlNDMUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDY4NjE3CWZpbGU6Q2FiaW5ldENBRF8wLjYuNjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi42MwoyaXZSZjFBZjdqY3lVbjRuam5lS3IvMUlGeS9tekZMamxtMUVlMVJ6YkhVdHB6cWxCZ0ZFMTV6aXdVMjRMdGlYWm1lYWdkcnhJWnhaZHloOFkyZE9DUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.63_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFwWlUwcVJ3R0o4SkMzZnVjYU1hRjl5VThiZjVKaTZ6bEsrUjVlZTBhYzJVSXNmVlFINHVEbnB0d1Z0dU0ya1IvdUFxU2p1YVR5Y1Q1QWpRYXEyamc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDY5Mjk3CWZpbGU6Q2FiaW5ldENBRF8wLjYuNjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi42NAo3eDg5dS9LNThMdjVON09ZN1k2b1UrR1NwRnhuUzd3NGxSRVpCK1FUYng0N0VIWVNOUmxsMmlJVkhQUThOVWFJdXJBb0VDUzlsM3ViUnVlMXVIa3NEZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.64_x64-setup.exe"
     }
   }
 }
