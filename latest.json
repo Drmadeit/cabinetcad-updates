@@ -1,11 +1,11 @@
 {
-  "version": "0.6.56",
-  "notes": "Sketchpad: type 24,24,24 for a whole box; Community has a home\nSketchpad: type three numbers and Enter for a whole box, while you draw its outline or after you let go: 24,24,24. One number after the outline is still just the height.\nSketchpad: the order is always the same and shown as you type. The first number is the side running left to right on your screen, the second is the depth, the third is the height.\nCommunity now opens the shared community over a secure connection instead of looking for a server on your own computer.",
-  "pub_date": "2026-11-30T12:22:33.454Z",
+  "version": "0.6.57",
+  "notes": "Account and sync is built in (not switched on yet)\nFile › Account and sync… is new. When it is switched on for the community, your saved jobs, Sketchpad models, hoods, price book and shop choices will follow you to your other phones, tablets and computers. Until then it says syncing isn't turned on yet, and nothing else changes.\nEverything is sealed on your device before it leaves, with a password, a PIN and a shop code only you hold. Nobody else can read it, including us.\nA job that comes from another device can't be cut until it has been saved on this computer, the same as a job file from another computer.",
+  "pub_date": "2026-11-30T13:28:04.929Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDlOZDhwdXl6T2J1MjdDUHR2UGtpNm1sYXB3UVBnamFuckVwalI5TjA0VURZMWJhOEdjc1F3YjhuNjJreW83aHYvYUhhd0tDaTI5eHNLRXlwQnNSZ1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQxMzUxCWZpbGU6Q2FiaW5ldENBRF8wLjYuNTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi41NgpDczYwQUxJRlJENG1pWkh2TXA5ME9sTUhOSjc3cEgzY2sxNzF5Tm5hL3NOSURsOEo1YlZQbm81TXFCa0ROckNTMFo5dFprZTJZZ3J4Q0VSRWFXZkVBQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.56_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtXZG5oVTRQZmFubXhjOWthRkJSVkJHZGVaOFBUa1FJTDZHemw2Q3AyR2duckpFdEFhaFlRZWNqWjVwOU9Ya2JNVldDaFhrU1ptamNCYTNvYklKUmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQ1MjgyCWZpbGU6Q2FiaW5ldENBRF8wLjYuNTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi41NwpmL3NOcU1CdW5BQjdWd1ZTSUJsaGVTYzViMS9wRm8wU2hjVFdRQU8wOWVDaC9HbFJMNUdkaW00OFlVMXBDbEIrMGJJOUtmNGw2NFZuQjdOQ1QxK0xEUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.57_x64-setup.exe"
     }
   }
 }
