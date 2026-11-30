@@ -1,11 +1,11 @@
 {
-  "version": "0.6.43",
-  "notes": "Outlets and appliances on the walls; a sign-off package; job photos; set up your CNC\nPlumbing, outlets, gas and vents go on a wall with a height and a size, show on the plan and the wall drawing, and a cabinet that covers one says so. Each appliance, sink and hood insert gets a maker and model and a confirmed mark; the open ones are listed before any program is saved.\nThe sign-off package: drawings, selections, the quote and the scope in one file, signed with a finger on the tablet or phone, dated and kept with the job.\nPhotos pinned to the job, a wall, a cabinet or a part, from the phone. A chipped part can be sent for recut with its photo.\nBought cabinets beside shop-built ones: placed, drawn and priced from your own price list, never cut, with their own order list.\nSet up my CNC: table, travel, tool slots, heights and program style, each saying where its value came from. A plain per-part outline export for shops that program elsewhere. The CNC page says whose machine the programs are for.\nSketchpad: board feet and sheet counts on the cut list for drawn pieces, and full-size paper patterns.",
-  "pub_date": "2026-11-30T08:11:31.754Z",
+  "version": "0.6.44",
+  "notes": "Sketchpad: every cut drawn true, and faster again\nEvery kind of cut in Sketchpad is now checked as it is drawn, not only as it is modeled: pockets, holes, dados, rabbets, joints, round-overs, Follow Me, mitres, bevels and tapers, in every look, after reopening and after Undo. Round-overs and Follow Me edge profiles were leaving a thin skin and are fixed.\nA 100-piece model draws about three times faster, a model opens to its first picture sooner, and closing models no longer leaves memory behind.\nA speed meter can be shown in Sketchpad that says where each frame’s time goes.",
+  "pub_date": "2026-11-30T08:42:37.789Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDlCbkZ0VXRrQ0FVby9xUFZ2RDhuV1hmSVQ4Nk5kNlZOejVESmhnbW9hSDJYQnZHVm1ob245bFBQK3RtMzFPSlZGclRtbFhZZ1pTclVrYWxTTXdUN0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI2Mjg5CWZpbGU6Q2FiaW5ldENBRF8wLjYuNDNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi40MwpKVEYwYjQ2MnA1cUZacHNLRjI3QUxGS1E2dlJlaHdScFl4anZpZExPNzJZT1F6ZHV1czFmL2JUYzZseDMwNDlzTFBpb2FmNWVDZXBGT1hoTkxBR2JDdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.43_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDcySmgvL01SOHM5ZFJrSStockxHQmtSV0V0MjJ5NU4xK2dJN1FhRmlkZkZVMzRNODBuNzlNQUhKTW9PbnpwdHZtTDBzSmt5bUJxa0E0ZE8yK3dYL2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI4MTU2CWZpbGU6Q2FiaW5ldENBRF8wLjYuNDRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi40NAphRytrelZ3Y21NTm9EcDBKVUFMaUk4bUpuVFlOaVVnRHlWRFpLZTNteGZXV29RaU9jZDg4Vko4UHVEY1dKYm1aRFhCaHkwZ1BwMVlLT2F6c1dmSDZCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.44_x64-setup.exe"
     }
   }
 }
