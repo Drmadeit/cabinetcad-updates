@@ -1,11 +1,11 @@
 {
-  "version": "0.6.34",
-  "notes": "Hood builder: clearer, steadier, and honest about shaped parts\nA new hood asks its shape first, with a picture of each.\nThe Hood builder shows only the fields the picked shape and skin use, named for what they do; nothing jumps when you change a value.\nParts cut to a shape say so everywhere: the cut list (with a small picture), the CSV, labels and shop drawings read cut to shape, blank W × L. That also marks notched cabinet ends and drawer backs.\nThe 3D view shades the curved skin, the mouse wheel zooms, and Pull it apart spreads the parts properly.\nShop drawings build about five times faster and show which sheet they are on.\nThe cut list groups matching parts into one row with a quantity.",
-  "pub_date": "2026-11-30T04:29:33.523Z",
+  "version": "0.6.35",
+  "notes": "The desktop program draws on the fast graphics chip\nOn a laptop with two graphics chips, the desktop program was drawing Sketchpad and the 3D views on the slower built-in one. It now asks for the fast one itself.\nIn a browser, Windows decides: Settings › System › Display › Graphics › your browser › Options › High performance, then close the browser all the way and open it again.",
+  "pub_date": "2026-11-30T05:04:31.896Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFzOENST1JuajhQZXR0ejdrZzVOdTVVWmU4M0R6V0pZc1d5UzhzWmYyTWRYc2tRYlg4K1lSR1QvOGNMVjRBRUx2eVVieWFjYWFvYnNwSGJORmo4SVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDEyOTcxCWZpbGU6Q2FiaW5ldENBRF8wLjYuMzRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4zNAozZGovNlJmZUw5a3pzVjcxT3N4cUhQcjhjdHdWZHpZRVhNZlVrcGhPK2xTcWZZZVF5QVczU21XdEFwWG1IOCtpUXZuS0FnT001Y09NbkNXM1grUFdCZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.34_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRxUy81S1FlYzY0bnFKcE9Cbm44dWY4Tjg4eU1leEJBZ3YxWlR4alI0TFRKTVhTSGRzVi9YdEhsT3d2VHFmZlU3c3Vuak1CRDFtZzRSV2xCdFAvNHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDE1MDY2CWZpbGU6Q2FiaW5ldENBRF8wLjYuMzVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4zNQpkNE9obndVanJ4V1pWU2JDVUxPNVRzWGd4V0VKbGJyZHZtWUNYVVZHVE8xb3RHTlRpc2FCbE50MEs0ODU4UHFtSzdtd2t4SGd4WVg2ZzlTOUlOdFFBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.35_x64-setup.exe"
     }
   }
 }
