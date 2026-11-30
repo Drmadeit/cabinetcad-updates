@@ -1,11 +1,11 @@
 {
-  "version": "0.6.37",
-  "notes": "A faster Sketchpad; real boards; trim on a run; build sheets\nSketchpad is faster: pointing at a piece no longer redraws the whole model, a click no longer rebuilds every piece, and the view draws lighter while it is moving and sharpens when it stops. View › Drawing quality: Automatic, Sharp or Fast.\nSketchpad: a Board tool. Pick the stock (3/4 ply, a 1×6, a 2×4), click two points, and a board at its real size runs between them. After a copy, type /4 and Enter for even spacing.\nCrown, light rail and trim on a run of cabinets: the footage with miters and returns, on the wall drawing, the purchase list and the price.\nA build sheet for every cabinet, hood and drawn piece: the pulled-apart picture with a number on each part, the parts with their label numbers, the hardware, and how it goes together. On the cabinet card, and Drawings › Build sheets for the bench.",
-  "pub_date": "2026-11-30T06:15:53.532Z",
+  "version": "0.6.38",
+  "notes": "Sketchpad speed, round two; an easier start for a new shop\nSketchpad: dragging a piece is one frame of work, snapping only checks the surfaces that matter, and saving waits for a quiet moment instead of interrupting a drag or a turn of the view. Copying ten of something in a big model is about eighty times faster.\nA new shop’s first minutes: the first cabinet opens with its cut list showing, empty pages say the one thing to do next, a wrong typed code suggests the nearest right one, and settings say where a number came from.\nCNC page: one plain line says what it is for and whose machine the programs are written for; Programs not ready yet says it means the programs, not your job, and what is left.\nCNC: It did not cut through: a short program that runs only the last cut-out pass again, a little deeper. It says to check the bit’s length first, and it is held until tried on scrap. Air-cut first.",
+  "pub_date": "2026-11-30T06:27:23.541Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFhYi9LVTdvTjU2RG1LUHpnbUhEWXRjbzNEeldBaVREZ0NFS1JqK0hTYUZ1WS9iaEdMTWVvNnNqaCs5ZStKVVlYMzdmQjVkcmNHZDdJNTBJSVAzZHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDE5MzQ3CWZpbGU6Q2FiaW5ldENBRF8wLjYuMzdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4zNwpUV2o4cHFGamdUR3QyWjZxbWJ0YnZsWkJGc0ZSOUdvTTZwbVYwMFdUQ3NMeUdQU0lYNzRFOHBENTZ2UGhEV3MvTzdUS3FpdlhTMG85eEk4K2hsY3pEZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.37_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhhbVFCYzhEQURyL2lrSC93c0N3eUYvaFZlQnAyUFFVRkVKQmRkU09ONFd2T2Y2OUx6Y3JSUE9YTEFGNTNkTmdNcWx0NXFVNjUySVVRQ3BGMzBXNUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDIwMDM5CWZpbGU6Q2FiaW5ldENBRF8wLjYuMzhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4zOApEUEs3blcyaVo5NGRYR25kTW1hekUxWWhoNjc3bjBLRlo0YjgzTUdsR3FjL2VmWC9IaTVqLzVDNkE4K3hUNE9HTkZHVWZvc09wWURjRnJNN3J4dGhBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.38_x64-setup.exe"
     }
   }
 }

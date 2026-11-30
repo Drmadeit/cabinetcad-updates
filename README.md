@@ -1,14 +1,14 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.6.37 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.6.37_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.6.38 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.6.38_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.6.37: A faster Sketchpad; real boards; trim on a run; build sheets
+What's new in 0.6.38: Sketchpad speed, round two; an easier start for a new shop
 
-- Sketchpad is faster: pointing at a piece no longer redraws the whole model, a click no longer rebuilds every piece, and the view draws lighter while it is moving and sharpens when it stops. View › Drawing quality: Automatic, Sharp or Fast.
-- Sketchpad: a Board tool. Pick the stock (3/4 ply, a 1×6, a 2×4), click two points, and a board at its real size runs between them. After a copy, type /4 and Enter for even spacing.
-- Crown, light rail and trim on a run of cabinets: the footage with miters and returns, on the wall drawing, the purchase list and the price.
-- A build sheet for every cabinet, hood and drawn piece: the pulled-apart picture with a number on each part, the parts with their label numbers, the hardware, and how it goes together. On the cabinet card, and Drawings › Build sheets for the bench.
+- Sketchpad: dragging a piece is one frame of work, snapping only checks the surfaces that matter, and saving waits for a quiet moment instead of interrupting a drag or a turn of the view. Copying ten of something in a big model is about eighty times faster.
+- A new shop’s first minutes: the first cabinet opens with its cut list showing, empty pages say the one thing to do next, a wrong typed code suggests the nearest right one, and settings say where a number came from.
+- CNC page: one plain line says what it is for and whose machine the programs are written for; Programs not ready yet says it means the programs, not your job, and what is left.
+- CNC: It did not cut through: a short program that runs only the last cut-out pass again, a little deeper. It says to check the bit’s length first, and it is held until tried on scrap. Air-cut first.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
