@@ -1,1 +1,0 @@
-import{gr as e}from"./index-BIiSAx4X.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};

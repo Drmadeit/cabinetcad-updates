@@ -1,1 +1,0 @@
-function e(){return typeof window<`u`&&!!window.matchMedia?.(`(pointer: coarse)`).matches}function t(t,n=e()){return n?t.replace(/, or right-click(?: it)?(?:,|$)/gi,``).replace(/right-click menu/gi,`press-and-hold menu`).replace(/Right-click/g,`Press and hold`).replace(/right-click/gi,`press and hold`):t}export{t};
