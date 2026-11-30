@@ -1,1 +1,0 @@
-import{Ti as e}from"./index-C5dmlXUo.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
