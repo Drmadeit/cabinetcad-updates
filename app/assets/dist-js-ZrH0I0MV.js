@@ -1,1 +1,0 @@
-import{jr as e}from"./index-DgR1UAT1.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
