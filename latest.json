@@ -1,11 +1,11 @@
 {
-  "version": "0.6.40",
-  "notes": "Leftover sheets kept and used\nCNC page: a shelf for leftover sheets. After a sheet is cut, a usable drop can be saved with its material, thickness and size, and a label to stick on it.\nThe next nest tries the shelf first when a drop fits, says which drop it used, and takes it off the shelf when it is cut. A damaged part can be recut on a drop you pick.\nA drop is held until you type its measured size, and its run sheet warns about holding a small piece down. Air-cut first.\nJobs that use no drops make the same nests and programs as before.",
-  "pub_date": "2026-11-30T07:03:47.801Z",
+  "version": "0.6.41",
+  "notes": "A hollowed box looks hollow; What do you make?; saw plans\nFixed: a box hollowed in Sketchpad (offset a face, push it down) drew as if it had a lid. The cut now goes clean through its face, and models saved before draw open too.\nSketchpad: a tool’s letter typed while a size is being entered no longer spoils the number; the mouse wheel zooms in clear steps; the Wire look shows in dark mode; the gallery sits at the top.\nWhat do you make? Tick Cabinets, Furniture and anything else, Range hoods, Cutting on a CNC. Untick one and its screens, menus and settings go away; nothing is deleted, and a job that needs it says so. Everything starts ticked.\nSaw plans for cutting without a CNC: sheet diagrams with straight cuts in order, and a to-do per part for dados, holes and notches. Cut list › Saw plans.\nSupplier orders from the purchase list: a page and a CSV per supplier, ready to copy or share.\nMore help for a new shop on its first job.",
+  "pub_date": "2026-11-30T07:25:45.360Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHkzZy91TWhLNU1ubGROaktFbXZob09sVW80RXpMdmNBY0oxcGlISzZKdXpidlFzTlRZZGxWL1l0d2EvOGk3L2x3ZmNoUEtMVHRrdmtBeVlzT09Wc3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDIyMjI1CWZpbGU6Q2FiaW5ldENBRF8wLjYuNDBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi40MApLdVgrb2lnWWhJZ3NwVlBPQ3hmUm5TMm9SSkE5c3VnSTJUU3hmbGg5YkF0emh1VEQ5Vk1vK2N0RmQzYzMyZTE1RGtjenNHSkN1elBrQXlWYlpFamZCUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.40_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDQ5N3Q4Q2NTRG1uQXRaek9MeFdpU29jdWlibXlETHZSVGJaZEdXU09FbDdTNmpteUlqZGlZU2RsYml0emNTMEgxREc4WFQ5bGVkUGUvYm5MMlRNa1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDIzNTQzCWZpbGU6Q2FiaW5ldENBRF8wLjYuNDFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi40MQpuZ3lNUGpEdHJhUjd5QzQ0b3UyU0xMY3d4NTVnQ0laUHgwZ0RnQ1ZYaGRNMzgzTWlwUXNjUVY5WHQ5d3gvSk5HbTh1Yk9kbWR5RXNLODNpTjZ5ZFlDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.41_x64-setup.exe"
     }
   }
 }

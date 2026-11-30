@@ -1,14 +1,16 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.6.40 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.6.40_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.6.41 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.6.41_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.6.40: Leftover sheets kept and used
+What's new in 0.6.41: A hollowed box looks hollow; What do you make?; saw plans
 
-- CNC page: a shelf for leftover sheets. After a sheet is cut, a usable drop can be saved with its material, thickness and size, and a label to stick on it.
-- The next nest tries the shelf first when a drop fits, says which drop it used, and takes it off the shelf when it is cut. A damaged part can be recut on a drop you pick.
-- A drop is held until you type its measured size, and its run sheet warns about holding a small piece down. Air-cut first.
-- Jobs that use no drops make the same nests and programs as before.
+- Fixed: a box hollowed in Sketchpad (offset a face, push it down) drew as if it had a lid. The cut now goes clean through its face, and models saved before draw open too.
+- Sketchpad: a tool’s letter typed while a size is being entered no longer spoils the number; the mouse wheel zooms in clear steps; the Wire look shows in dark mode; the gallery sits at the top.
+- What do you make? Tick Cabinets, Furniture and anything else, Range hoods, Cutting on a CNC. Untick one and its screens, menus and settings go away; nothing is deleted, and a job that needs it says so. Everything starts ticked.
+- Saw plans for cutting without a CNC: sheet diagrams with straight cuts in order, and a to-do per part for dados, holes and notches. Cut list › Saw plans.
+- Supplier orders from the purchase list: a page and a CSV per supplier, ready to copy or share.
+- More help for a new shop on its first job.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
