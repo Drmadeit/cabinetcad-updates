@@ -1,11 +1,11 @@
 {
-  "version": "0.6.52",
-  "notes": "Home: New job beside Ballpark price; the practice job moves inside New job\nHome’s start row is now two even buttons: New job and Ballpark price. The practice job is a choice at the top of the New job box, and Hide this stops offering it. Searching for practice still finds it.",
-  "pub_date": "2026-11-30T10:45:43.348Z",
+  "version": "0.6.53",
+  "notes": "Home’s start block is two rows of two, led by the job you had open last\nHome’s start block: the job you had open last, by name, beside New job; Ballpark price beside Practice job. One tap goes straight back into your current job.\nPhone and iPad: the button that checks for an update sits beside the What’s new toggle, and Community forum sits beside From the community, so neither needs the fold opened first.",
+  "pub_date": "2026-11-30T10:56:00.398Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDQ5dUJmck93NzA2eXFEYllueGR1aXBrN0dROGhaNXlNdW9xdDNKRmx5bDlPODMrR2Q5WWg5c1V5amJCVms4clNnV0FNd0M2bUhnaC9sZ0crMTdNTGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDM1NTQxCWZpbGU6Q2FiaW5ldENBRF8wLjYuNTJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi41MgpaMWNuM2RTbTJpZ21IdlhSaEkxOTQya3lrSjRGYTl1Z04wd1dvOWk3SEVBaHhNeWx1dTg4SmgrK2xlVCtKUmtnUy9aZXFFWkpzdDJsdW4wbXkyVTFBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.52_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDlNVms3UVlWbEJDU2ZlQVFqWVRhUlAwRzNjN2grbFhlWVN4QjRxOHRRQTMzODIySURveVFGa2RYdTZYdEl0bUx3dXFNQTZJQ0JhamlVSVFUaG0zMWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDM2MTU4CWZpbGU6Q2FiaW5ldENBRF8wLjYuNTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi41MwppcHNxR0ZHaVY0MVN1enBqYXYyc09YcUwvYVBucFBlUHlSQWUrWlVpMjQxT2MrVkVDNkZicEt5dTdTdkcxNXBOR2RDbXBTVDhQeE41d0ZTclZ3M3FDUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.53_x64-setup.exe"
     }
   }
 }
