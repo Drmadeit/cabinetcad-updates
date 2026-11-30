@@ -1,0 +1,1 @@
+.hardware-picker{width:min(44rem,96vw)}.hardware-files,.hardware-picker .choice-buttons{flex-wrap:wrap;align-items:center;gap:8px;display:flex}.hardware-numbers{grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:8px;margin:8px 0;display:grid}
