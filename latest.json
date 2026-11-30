@@ -1,11 +1,11 @@
 {
-  "version": "0.6.57",
-  "notes": "Account and sync is built in (not switched on yet)\nFile › Account and sync… is new. When it is switched on for the community, your saved jobs, Sketchpad models, hoods, price book and shop choices will follow you to your other phones, tablets and computers. Until then it says syncing isn't turned on yet, and nothing else changes.\nEverything is sealed on your device before it leaves, with a password, a PIN and a shop code only you hold. Nobody else can read it, including us.\nA job that comes from another device can't be cut until it has been saved on this computer, the same as a job file from another computer.",
-  "pub_date": "2026-11-30T13:28:04.929Z",
+  "version": "0.6.58",
+  "notes": "Automatic backups; Sketchpad in one row; moderators\nFile › Backups…: on the computer, CabinetCAD now backs up your jobs, Sketchpad models, hoods, price book and shop choices by itself, into dated folders you can open. Bring back one thing or everything; nothing is written over.\nSketchpad on the computer: the model’s name and its buttons share one row with Reset view and Full screen, and the tool bar docked at the top stays on one row, so the view starts higher.\nSketchpad: surfaces are prepared ahead of time so the first look at a new shape doesn’t stutter, and the speed meter says when a slow number was a one-off.\nCommunity: the admin can make a shop a moderator or an admin from the Shops page. A moderator can take down posts and block a shop.",
+  "pub_date": "2026-11-30T13:45:05.576Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtXZG5oVTRQZmFubXhjOWthRkJSVkJHZGVaOFBUa1FJTDZHemw2Q3AyR2duckpFdEFhaFlRZWNqWjVwOU9Ya2JNVldDaFhrU1ptamNCYTNvYklKUmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQ1MjgyCWZpbGU6Q2FiaW5ldENBRF8wLjYuNTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi41NwpmL3NOcU1CdW5BQjdWd1ZTSUJsaGVTYzViMS9wRm8wU2hjVFdRQU8wOWVDaC9HbFJMNUdkaW00OFlVMXBDbEIrMGJJOUtmNGw2NFZuQjdOQ1QxK0xEUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.57_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNVZUg4WG5mNXlMb2x3dVNvUHJpVXZ6dzZDV2RidVZsc1VLY28zWE1CMmlScWIyMEtCRkwrWDRNT3Q4SzhEMFlVU3JIZ3dZZ2cvYmdxRGVxNlN5MEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQ2MzAzCWZpbGU6Q2FiaW5ldENBRF8wLjYuNThfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi41OAp5U1FYYjdtL0dDS2NvdzVrRkFzZ0xHY3NaSFk3Y3MwMmhYZy82Z3BpbWhQSnk4R2UwYnB4VEkrOEVidUlKNzdJaXZLTU5SNTZRZ3dpVWxqMHRXeTBDQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.58_x64-setup.exe"
     }
   }
 }
