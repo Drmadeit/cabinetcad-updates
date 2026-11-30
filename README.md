@@ -1,15 +1,16 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.6.42 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.6.42_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.6.43 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.6.43_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.6.42: Change orders; a ballpark price; measure a room on the phone; built-ins
+What's new in 0.6.43: Outlets and appliances on the walls; a sign-off package; job photos; set up your CNC
 
-- A change order the customer signs: what changed in plain words, the price up or down, the new total. The job remembers which version was approved and warns before programs are saved for anything else.
-- A ballpark price before any drawing: linear feet or a cabinet count, good / better / best from the shop’s own numbers, shown as a range. Start a job from it.
-- Measure the room on site, on the phone: wall by wall, corners checked for square, windows and doors. Every number is marked from plan or field-verified, and the drawings show which.
-- Built-ins in a few clicks: a locker wall, a laundry surround, floating shelves that fit between two things. Each is checked against the space.
-- Sketchpad: pull any drawn piece apart to see its joints, a cut list for drawn pieces grouped by stock, and components (change one, the copies follow).
+- Plumbing, outlets, gas and vents go on a wall with a height and a size, show on the plan and the wall drawing, and a cabinet that covers one says so. Each appliance, sink and hood insert gets a maker and model and a confirmed mark; the open ones are listed before any program is saved.
+- The sign-off package: drawings, selections, the quote and the scope in one file, signed with a finger on the tablet or phone, dated and kept with the job.
+- Photos pinned to the job, a wall, a cabinet or a part, from the phone. A chipped part can be sent for recut with its photo.
+- Bought cabinets beside shop-built ones: placed, drawn and priced from your own price list, never cut, with their own order list.
+- Set up my CNC: table, travel, tool slots, heights and program style, each saying where its value came from. A plain per-part outline export for shops that program elsewhere. The CNC page says whose machine the programs are for.
+- Sketchpad: board feet and sheet counts on the cut list for drawn pieces, and full-size paper patterns.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
