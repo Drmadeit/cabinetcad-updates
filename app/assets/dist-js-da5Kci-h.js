@@ -1,1 +1,0 @@
-import{Ti as e}from"./index-RRhxweep.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
