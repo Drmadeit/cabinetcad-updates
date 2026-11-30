@@ -1,11 +1,11 @@
 {
-  "version": "0.6.35",
-  "notes": "The desktop program draws on the fast graphics chip\nOn a laptop with two graphics chips, the desktop program was drawing Sketchpad and the 3D views on the slower built-in one. It now asks for the fast one itself.\nIn a browser, Windows decides: Settings › System › Display › Graphics › your browser › Options › High performance, then close the browser all the way and open it again.",
-  "pub_date": "2026-11-30T05:04:31.896Z",
+  "version": "0.6.36",
+  "notes": "A run sheet for every sheet; a quote your customer can sign\nCNC page: a run sheet for every sheet. Sheet 3 of 9, the file to load, the material and its real size, which face is down, where zero is, the bits in the order they run, about how long, and the parts on it. Print one or all.\nA quote the customer can read and sign: lines by room, install, delivery and tax, what is included and what is not, how long the price holds, and a place to sign. No costs or margins on it. It says DRAFT until the shop has confirmed its prices.\nThe restart box and bad spots can be looked at on a sample job.",
+  "pub_date": "2026-11-30T05:18:42.447Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRxUy81S1FlYzY0bnFKcE9Cbm44dWY4Tjg4eU1leEJBZ3YxWlR4alI0TFRKTVhTSGRzVi9YdEhsT3d2VHFmZlU3c3Vuak1CRDFtZzRSV2xCdFAvNHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDE1MDY2CWZpbGU6Q2FiaW5ldENBRF8wLjYuMzVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4zNQpkNE9obndVanJ4V1pWU2JDVUxPNVRzWGd4V0VKbGJyZHZtWUNYVVZHVE8xb3RHTlRpc2FCbE50MEs0ODU4UHFtSzdtd2t4SGd4WVg2ZzlTOUlOdFFBZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.35_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9oSm0yclV5MjdLZE51RGxzV0JiVDZYaE5CYTcza3AxOUo3TmVmcDBwanhCNURWcVVJRHMxdUV2NHErR3MySmt3SUZTZUkzNmtzR2NLUTF2YzBDd2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDE1OTIwCWZpbGU6Q2FiaW5ldENBRF8wLjYuMzZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4zNgpoSWFzQmVvc1RUN0IrSU84eDlNajlrSVIxN1A0cUtJcVZXSDkzTEtSa1Z6WXdKa2xmRGUzcHpaM1E0WTZQeWlCcU9IVUxoZ0tWQnpVVFlJR0tRdklDQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.36_x64-setup.exe"
     }
   }
 }
