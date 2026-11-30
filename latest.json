@@ -1,11 +1,11 @@
 {
-  "version": "0.6.45",
-  "notes": "Paper, phone and plain words: a polish pass on everything new\nPrinting: choose Letter or A4 under Job settings › Paper for printed pages. Every printed page has one header (shop, what the page is, job, customer, date, page x of y), and no drawing is split across two pages.\nPhone and iPad: the new screens fit, pop-ups stay on screen with the keyboard up, and typing in a box no longer zooms the page.\nPlain shop words across the new screens: the same word for the same thing, buttons that say what they do, warnings that say what to do.\nWith Cabinets switched off, the first ten minutes work for a furniture maker: Home, a new job, drawing, the cut list, the saw plan or CNC, drawings and the price, with no cabinet talk and no dead ends.",
-  "pub_date": "2026-11-30T09:04:32.453Z",
+  "version": "0.6.46",
+  "notes": "One saw plan; hinges and slides picked by maker and model\nOne Saw plan in place of two: sheet diagrams with straight cuts numbered in order, kerf and rip-or-crosscut-first as settings, and a to-do per part for dados, holes and notches. It is what the CNC tab becomes when Cutting on a CNC is off, and it is on the cut list when it is on.\nWith no CNC, the purchase list counts the saw plan’s sheets. With a CNC, both pages say why their counts differ.\nHardware (hinges and slides): pick by maker and model from a list the shop loads or edits. Each one’s boring is worked out from its numbers and shown on the part and the build sheet.\nBoring from a hardware entry is held until the shop confirms that hardware’s numbers.",
+  "pub_date": "2026-11-30T09:16:49.225Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNwL0VVc0tXRk5qak9jQmNxMmNkM01HUVBNWFQ5QXdrL1FLdFF2VnRPWUlIVlpKeWJtNjFrVVAyREExNmczN1E3Z1dQUk5TZkVoZVNPU0k5cktSNmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI5NDcwCWZpbGU6Q2FiaW5ldENBRF8wLjYuNDVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi40NQo0cE5xdFI2THorbU1LTlgrLzBNaGhJM0UrclB6YTJYbUxDQkV2czk5dHNCTEVINVZmcDFXOFVMYVBnTktubnJ3Umg1aHVxa0Vxc2JOUWg3SmRWYW5DQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.45_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVvSGxrOEpqOTUvQnpkcmQ3cHBDb054ejZlaTBQbW5oNER5VTU5NnF1VDFGZjZVcFRWZVArYkhCZ09kQ3BKZjFTdThYS3ZKRDA2eC9CS0xwV0FuM2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDMwMjA3CWZpbGU6Q2FiaW5ldENBRF8wLjYuNDZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi40NgpoZm9yZEFhdGtvbit5QnZNK2JuNmJxMS9oL0FQalk5enJBT0FMek5hRnZXellSS3JhUitWTjloM21wN25TM0ZiRjdzaEVnT3BuNGRTRkk5dW1uQTRDdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.46_x64-setup.exe"
     }
   }
 }

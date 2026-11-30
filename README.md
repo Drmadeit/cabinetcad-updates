@@ -1,14 +1,14 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.6.45 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.6.45_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.6.46 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.6.46_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.6.45: Paper, phone and plain words: a polish pass on everything new
+What's new in 0.6.46: One saw plan; hinges and slides picked by maker and model
 
-- Printing: choose Letter or A4 under Job settings › Paper for printed pages. Every printed page has one header (shop, what the page is, job, customer, date, page x of y), and no drawing is split across two pages.
-- Phone and iPad: the new screens fit, pop-ups stay on screen with the keyboard up, and typing in a box no longer zooms the page.
-- Plain shop words across the new screens: the same word for the same thing, buttons that say what they do, warnings that say what to do.
-- With Cabinets switched off, the first ten minutes work for a furniture maker: Home, a new job, drawing, the cut list, the saw plan or CNC, drawings and the price, with no cabinet talk and no dead ends.
+- One Saw plan in place of two: sheet diagrams with straight cuts numbered in order, kerf and rip-or-crosscut-first as settings, and a to-do per part for dados, holes and notches. It is what the CNC tab becomes when Cutting on a CNC is off, and it is on the cut list when it is on.
+- With no CNC, the purchase list counts the saw plan’s sheets. With a CNC, both pages say why their counts differ.
+- Hardware (hinges and slides): pick by maker and model from a list the shop loads or edits. Each one’s boring is worked out from its numbers and shown on the part and the build sheet.
+- Boring from a hardware entry is held until the shop confirms that hardware’s numbers.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
