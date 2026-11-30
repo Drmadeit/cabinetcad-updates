@@ -1,11 +1,11 @@
 {
-  "version": "0.6.55",
-  "notes": "Sketchpad: Ctrl+A picks everything\nSketchpad: Ctrl+A picks every shape in the model, so Delete clears it in one step and one Undo brings it all back. It leaves typing alone: in a size or name box it selects the text as usual.\nSketchpad: the Rectangle, Circle, Line and Arc tips now say you can press, drag and let go to draw in one motion. Click, move, click still works.",
-  "pub_date": "2026-11-30T12:04:15.888Z",
+  "version": "0.6.56",
+  "notes": "Sketchpad: type 24,24,24 for a whole box; Community has a home\nSketchpad: type three numbers and Enter for a whole box, while you draw its outline or after you let go: 24,24,24. One number after the outline is still just the height.\nSketchpad: the order is always the same and shown as you type. The first number is the side running left to right on your screen, the second is the depth, the third is the height.\nCommunity now opens the shared community over a secure connection instead of looking for a server on your own computer.",
+  "pub_date": "2026-11-30T12:22:33.454Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDI4eGlCUzRMNFN4THE2QjF2cVQvbWNGZkdzWmVDY0tTK2xvcWpMK3Uvc1R6UlZyNVo4dzNTV3k5NWcrcHUvcFBlUmtTTDYyTDFuS0FXY1hTMzJpL0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQwMjU0CWZpbGU6Q2FiaW5ldENBRF8wLjYuNTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi41NQpWOE1EdDEzQ3p1dENZZjhkbzlBM2Z1TWltM1RHM2dLRkdhNWFzQXVPQ0V5eWNadG9xYVZGRGFkYzR5NnlBUjVKNTJVQlZwZmhBN1BnTXBYQms1Nm9Edz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.55_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDlOZDhwdXl6T2J1MjdDUHR2UGtpNm1sYXB3UVBnamFuckVwalI5TjA0VURZMWJhOEdjc1F3YjhuNjJreW83aHYvYUhhd0tDaTI5eHNLRXlwQnNSZ1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQxMzUxCWZpbGU6Q2FiaW5ldENBRF8wLjYuNTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi41NgpDczYwQUxJRlJENG1pWkh2TXA5ME9sTUhOSjc3cEgzY2sxNzF5Tm5hL3NOSURsOEo1YlZQbm81TXFCa0ROckNTMFo5dFprZTJZZ3J4Q0VSRWFXZkVBQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.56_x64-setup.exe"
     }
   }
 }
