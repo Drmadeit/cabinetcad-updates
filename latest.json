@@ -1,11 +1,11 @@
 {
-  "version": "0.6.59",
-  "notes": "The bell hood is built the shop’s own way, at any size\nHood builder: a bell hood now has a real frame: curved ribs pocketed into a top and a bottom ring, a solid back, band skins, and a chimney frame that screws on. Pick the rib curve from two cards: Bell (a smooth S, hidden seam at the band) or Concave (a crisp break at the band).\nThe wall cleat is cut out of the solid back at 45°: the piece that drops out hangs on the wall and the hood lifts onto it, flat to the wall.\nType a width, height and depth and the rest follows: the chimney’s size, how many ribs and stiles, and where they go. Any of it can still be typed over.",
-  "pub_date": "2026-11-30T16:05:18.595Z",
+  "version": "0.6.60",
+  "notes": "The bell hood gets its liner frame\nHood builder: a bell hood now has a liner frame: four rails screwed to the ribs, with the back rail let into the solid back. The rails follow the hood’s size, and the opening is the liner’s width and depth.",
+  "pub_date": "2026-11-30T16:30:28.915Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDltUEtHejZXenJEb0VsaGlrYmFzS1p0THgvRGVHV3NRM3l1d0JVTHJlc3ZGdFZtcTVSZlFBOXkrem1pSGQydm96QjFvSlZkN1hRelFKVlZic0M4Tnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU0NzE2CWZpbGU6Q2FiaW5ldENBRF8wLjYuNTlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi41OQpvZjNsN0dTK2s5YUk4bkhEK2QzYXNGNUh4U2IwMEk1MGswaTRjT25walNDU2F3TGl5aXBUcWZUN2FyK2EzTXhkcFMxcW56Z2tQUUdSMzIxQ0cvb2JCdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.59_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDlTSHViS1poUTdhcHVmQ3dIdmMrTktuSnBrWlZQT0Y1YzJrYjlqMHJ1RVoyZTZkSFR0U0xkbFVQdndpdm01Zlc5eFg2K3VZNk5ZeElGL3pDV2NFMndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU2MjI2CWZpbGU6Q2FiaW5ldENBRF8wLjYuNjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi42MApvT29oVGtDVkNaV0d0MU4vVW45Nm1BMDFZVUc4V1JvUDIveVNZb0ZFWlpwU3k4NDE4NWRGOTI2NERNNVFldEYxalBqZ1lhVFNFNVUrNjdQSE9KUk1CUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.60_x64-setup.exe"
     }
   }
 }
