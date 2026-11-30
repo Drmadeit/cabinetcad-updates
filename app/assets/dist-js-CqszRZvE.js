@@ -1,1 +1,0 @@
-import{Er as e}from"./index-uEmpaWyo.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
