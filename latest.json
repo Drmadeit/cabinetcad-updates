@@ -1,11 +1,11 @@
 {
-  "version": "0.6.62",
-  "notes": "Type the size of the box you just made\nSketchpad: after you finish a box, it keeps listening. Type 24,24,24 and Enter and the box you just made becomes exactly that size. Two numbers set its footprint, one number sets its height.\nIt grows from the corner you started at, and the first number is still the side running left to right on your screen. Works with the number pad on a phone or tablet and with a keyboard.",
-  "pub_date": "2026-11-30T19:25:07.709Z",
+  "version": "0.6.63",
+  "notes": "CabinetCAD has its own web address\nThe web version now lives at cad.drmadeit.com. Same program, easier to hand to someone.\nThe old address still works. Jobs saved in a browser stay with the address they were saved at, so the old address now shows one line on Home with a backup to take along.",
+  "pub_date": "2026-11-30T19:56:59.673Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNZN1VkOVowbEdNZ3NzK2xDenlERk55bUUvdjV4TW5HNzkxVEZpWmhPWlk0TkZjdHY4czhJNUpqUE5UNVNVM3FhVTlNNHVySDU5VXpiZnhTWm93ZmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDY2NzA1CWZpbGU6Q2FiaW5ldENBRF8wLjYuNjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi42Mgp4ZTEvMVpjb0VBbU1WcVNCN1ZSd0N5OGs5NitINmswQjJwL0MvcC9CYUhsV3NoMTdCTVZYZzB2R2tvbno4dExaK1ZWQUN0Ym1DUzk0WHgxK0lyZy9Ddz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.62_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRDNld0MWtOSWxQb0ZRNDBDUnI5MVlPb2UybVhObVJYQ09MM0N0UytrZk1BVG1kbUxvdVpRT3VaM21OM2RmQXBKR0tSak9CRzErNTQzRDFuSlNDMUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDY4NjE3CWZpbGU6Q2FiaW5ldENBRF8wLjYuNjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi42MwoyaXZSZjFBZjdqY3lVbjRuam5lS3IvMUlGeS9tekZMamxtMUVlMVJ6YkhVdHB6cWxCZ0ZFMTV6aXdVMjRMdGlYWm1lYWdkcnhJWnhaZHloOFkyZE9DUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.63_x64-setup.exe"
     }
   }
 }
