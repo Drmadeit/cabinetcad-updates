@@ -1,0 +1,1 @@
+import{oi as e}from"./index-B4ixh771.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
