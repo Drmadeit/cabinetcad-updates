@@ -1,11 +1,11 @@
 {
-  "version": "0.6.33",
-  "notes": "CNC programs rewritten to the shop’s own machine reference\nEvery program now follows the machine reference the shop wrote for its own machine: a title alone on its own line, no homing line, a 4 second spindle wait after every bit change, the spindle stopped and the machine parked over the probe at the end.\nCut order: holes first, then everything that does not cut through, then skins, then parts cut free largest first and smallest last, with small edge strips finished before the big part beside them.\nSheet sizes are the shop’s own: MDF 49\" × 97\", plywood 48-1/2\" × 96-1/2\". Cutting stays inside the area that has actually been run until the machine’s full travel is read off the controller.\nHeights and feeds follow what has run: Z50.8 between cuts, the 1/4\" compression bit at F4000 in plywood and F6604 in MDF. Curves are true arcs, with checks for near-flat arcs and tiny moves.\nCNC page: Check on the machine first. Anything nobody has run yet has a short scrap test or says where to look on the controller. The 5 mm drill and the 3/8\" bit are held until tried.\nNo program can contain a hold-down roller code. Every program changed: air-cut before cutting real material.",
-  "pub_date": "2026-11-30T04:21:18.358Z",
+  "version": "0.6.34",
+  "notes": "Hood builder: clearer, steadier, and honest about shaped parts\nA new hood asks its shape first, with a picture of each.\nThe Hood builder shows only the fields the picked shape and skin use, named for what they do; nothing jumps when you change a value.\nParts cut to a shape say so everywhere: the cut list (with a small picture), the CSV, labels and shop drawings read cut to shape, blank W × L. That also marks notched cabinet ends and drawer backs.\nThe 3D view shades the curved skin, the mouse wheel zooms, and Pull it apart spreads the parts properly.\nShop drawings build about five times faster and show which sheet they are on.\nThe cut list groups matching parts into one row with a quantity.",
+  "pub_date": "2026-11-30T04:29:33.523Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDBoeHBBQ1JsZEhkVVlkdHdQeWdZelh2R0RrUmNxdHh2TlpnODZ2a0hRb0pFV29OaFBQOExQQTdtOGdpV2p3ZnNKbDVCQjFkL29LQ0ZMZ2ZYVjJoRlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDEyNDc2CWZpbGU6Q2FiaW5ldENBRF8wLjYuMzNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4zMwp2N0hNRitBT2dHK0RwMFNUWWtBaGJsWUFSQlJOM2hqU0lOTXBkU09tamNZWSthaE9ERlhUams1WXJVejJjSmgvQmUzZmZ2T21oMGtYK04xb1RWREdBdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.33_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFzOENST1JuajhQZXR0ejdrZzVOdTVVWmU4M0R6V0pZc1d5UzhzWmYyTWRYc2tRYlg4K1lSR1QvOGNMVjRBRUx2eVVieWFjYWFvYnNwSGJORmo4SVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDEyOTcxCWZpbGU6Q2FiaW5ldENBRF8wLjYuMzRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4zNAozZGovNlJmZUw5a3pzVjcxT3N4cUhQcjhjdHdWZHpZRVhNZlVrcGhPK2xTcWZZZVF5QVczU21XdEFwWG1IOCtpUXZuS0FnT001Y09NbkNXM1grUFdCZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.34_x64-setup.exe"
     }
   }
 }
