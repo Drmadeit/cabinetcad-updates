@@ -1,11 +1,11 @@
 {
-  "version": "0.6.61",
-  "notes": "The hood’s cleat cut runs like the shop’s proven V miters\nHood builder: the 45° cleat cut now runs the way the shop’s mitered shelves ran clean: the V-bit plunges straight down, cuts each edge once, and never steps down more than its V is tall. The through passes come after the cut-out bit’s first passes, while everything is still held by its skin.\nThe cleat cut no longer waits on a scrap test. The rest of the hood’s list still waits on your OK before a program can be cut.",
-  "pub_date": "2026-11-30T17:12:59.297Z",
+  "version": "0.6.62",
+  "notes": "Type the size of the box you just made\nSketchpad: after you finish a box, it keeps listening. Type 24,24,24 and Enter and the box you just made becomes exactly that size. Two numbers set its footprint, one number sets its height.\nIt grows from the corner you started at, and the first number is still the side running left to right on your screen. Works with the number pad on a phone or tablet and with a keyboard.",
+  "pub_date": "2026-11-30T19:25:07.709Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhiQUNHSnV3SHJPMTUyY1dkSitwKy8zNVJuZVBOcDdSZ1F5SEEzMTYvdGlnLytMTEFEbzRTeXZiaDlDenYvNURBVW5OanY5R2UrNUcya1pqTWsvV3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU4Nzc3CWZpbGU6Q2FiaW5ldENBRF8wLjYuNjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi42MQozZSsyNmc1Um05cEoyOTRVY3lLN3FiWld6NFlrNlB1bmlMVnlzTWlBZXAxTVQ2eXdhQU14TVdpV2o4Um8wL1drdTF5WHBQeWR5bDFNTUFwK2ZrYkpDZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.61_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNZN1VkOVowbEdNZ3NzK2xDenlERk55bUUvdjV4TW5HNzkxVEZpWmhPWlk0TkZjdHY4czhJNUpqUE5UNVNVM3FhVTlNNHVySDU5VXpiZnhTWm93ZmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDY2NzA1CWZpbGU6Q2FiaW5ldENBRF8wLjYuNjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi42Mgp4ZTEvMVpjb0VBbU1WcVNCN1ZSd0N5OGs5NitINmswQjJwL0MvcC9CYUhsV3NoMTdCTVZYZzB2R2tvbno4dExaK1ZWQUN0Ym1DUzk0WHgxK0lyZy9Ddz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.62_x64-setup.exe"
     }
   }
 }
