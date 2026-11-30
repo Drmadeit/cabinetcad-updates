@@ -1,11 +1,11 @@
 {
-  "version": "0.6.38",
-  "notes": "Sketchpad speed, round two; an easier start for a new shop\nSketchpad: dragging a piece is one frame of work, snapping only checks the surfaces that matter, and saving waits for a quiet moment instead of interrupting a drag or a turn of the view. Copying ten of something in a big model is about eighty times faster.\nA new shop’s first minutes: the first cabinet opens with its cut list showing, empty pages say the one thing to do next, a wrong typed code suggests the nearest right one, and settings say where a number came from.\nCNC page: one plain line says what it is for and whose machine the programs are written for; Programs not ready yet says it means the programs, not your job, and what is left.\nCNC: It did not cut through: a short program that runs only the last cut-out pass again, a little deeper. It says to check the bit’s length first, and it is held until tried on scrap. Air-cut first.",
-  "pub_date": "2026-11-30T06:27:23.541Z",
+  "version": "0.6.39",
+  "notes": "Install packets; scan a label to track a part; angled cuts in Sketchpad\nDrawings › Install packet: a page per wall with the level lines, the order everything goes in, fillers, panels and trim with their sizes, then a load list for the truck with a tick box on each line.\nEvery printed label carries a code. Scan it with the phone and that part opens with four big buttons: cut, banded, built, loaded. A job shows what is missing. It works with no signal, on that device.\nSketchpad: the Angles tool. Mitre or bevel an end, taper a leg, lean a piece between two points. Each angle is written on the cut list as a note for the saw.\nThe app starts lighter on a phone: the purchase list, revisions and the carving box load when first opened.",
+  "pub_date": "2026-11-30T06:44:08.496Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhhbVFCYzhEQURyL2lrSC93c0N3eUYvaFZlQnAyUFFVRkVKQmRkU09ONFd2T2Y2OUx6Y3JSUE9YTEFGNTNkTmdNcWx0NXFVNjUySVVRQ3BGMzBXNUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDIwMDM5CWZpbGU6Q2FiaW5ldENBRF8wLjYuMzhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4zOApEUEs3blcyaVo5NGRYR25kTW1hekUxWWhoNjc3bjBLRlo0YjgzTUdsR3FjL2VmWC9IaTVqLzVDNkE4K3hUNE9HTkZHVWZvc09wWURjRnJNN3J4dGhBZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.38_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJpc1lrU1lUS2IzSU40dExEb1VtZm1VR1l2NGNmM1RvWG9lMGRJMXI3L0ZEcUFIenFoS08vcmNJdVZialR3cHVrV3pCZEJYTm9YVlF4cW8yQTRzeUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDIxMDQzCWZpbGU6Q2FiaW5ldENBRF8wLjYuMzlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4zOQpXbVA5ZldNZDRTWGRaYmZMMzFuZENqbnV5RXJGSGh4K2hnYzBmNEcrbU1YZTZnZVpweHl5T3EwNllJM2RGS0pZTWYvdjhOSkxwYXBLdEtTRnNIdnFEUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.39_x64-setup.exe"
     }
   }
 }

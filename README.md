@@ -1,14 +1,14 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.6.38 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.6.38_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.6.39 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.6.39_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.6.38: Sketchpad speed, round two; an easier start for a new shop
+What's new in 0.6.39: Install packets; scan a label to track a part; angled cuts in Sketchpad
 
-- Sketchpad: dragging a piece is one frame of work, snapping only checks the surfaces that matter, and saving waits for a quiet moment instead of interrupting a drag or a turn of the view. Copying ten of something in a big model is about eighty times faster.
-- A new shop’s first minutes: the first cabinet opens with its cut list showing, empty pages say the one thing to do next, a wrong typed code suggests the nearest right one, and settings say where a number came from.
-- CNC page: one plain line says what it is for and whose machine the programs are written for; Programs not ready yet says it means the programs, not your job, and what is left.
-- CNC: It did not cut through: a short program that runs only the last cut-out pass again, a little deeper. It says to check the bit’s length first, and it is held until tried on scrap. Air-cut first.
+- Drawings › Install packet: a page per wall with the level lines, the order everything goes in, fillers, panels and trim with their sizes, then a load list for the truck with a tick box on each line.
+- Every printed label carries a code. Scan it with the phone and that part opens with four big buttons: cut, banded, built, loaded. A job shows what is missing. It works with no signal, on that device.
+- Sketchpad: the Angles tool. Mitre or bevel an end, taper a leg, lean a piece between two points. Each angle is written on the cut list as a note for the saw.
+- The app starts lighter on a phone: the purchase list, revisions and the carving box load when first opened.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
