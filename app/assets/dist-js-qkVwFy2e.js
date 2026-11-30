@@ -1,1 +1,0 @@
-import{Di as e}from"./index-DN1usYnM.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};

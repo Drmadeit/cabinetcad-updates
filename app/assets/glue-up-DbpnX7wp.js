@@ -1,0 +1,1 @@
+function e(e,t){if(!(t>0)||e<=t+.01)return null;let n=Math.ceil(e/t-1e-9);return{boards:n,each:e/n}}var t=(e,t)=>`glue up from ${e.boards} boards about ${t(e.each)} wide`;export{t as n,e as t};
