@@ -1,0 +1,1 @@
+import{or as e}from"./index-DGR0Q3l2.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
