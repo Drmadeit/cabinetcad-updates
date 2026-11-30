@@ -1,12 +1,11 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.6.53 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.6.53_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.6.54 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.6.54_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.6.53: Home’s start block is two rows of two, led by the job you had open last
+What's new in 0.6.54: Phone Home: What’s new and From the community are buttons like Your jobs
 
-- Home’s start block: the job you had open last, by name, beside New job; Ballpark price beside Practice job. One tap goes straight back into your current job.
-- Phone and iPad: the button that checks for an update sits beside the What’s new toggle, and Community forum sits beside From the community, so neither needs the fold opened first.
+- Phone and iPad: the What’s new and From the community toggles are buttons like Your jobs, each half the row with its own button as the other half. Tap one to open it.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
