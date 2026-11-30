@@ -1,11 +1,11 @@
 {
-  "version": "0.6.21",
-  "notes": "Phone: one yellow line for unsaved jobs; Drawings get a cover and a cabinet list\nPhone: unsaved jobs from before are one yellow line on Home. Tap it for Continue or Throw it away.\nPhone: a new Sketchpad model opens with just Send to a job and Done above it; the squeezed sentence is gone.\nDrawings: a cover page with the customer and their choices (door style, materials, paint, pulls), and a cabinet list page that is the key to the numbers on the plan.\nDrawings: the plan says which page shows each wall.",
-  "pub_date": "2026-11-30T00:25:53.586Z",
+  "version": "0.6.22",
+  "notes": "Hoods framed in plywood; cut list by size; a board for what to build next\nHood builder: curved hoods are framed the way the shop photos show: two ribs in an L at each corner, level rails, a full back, plywood to start. The bell hood is straight at the top with solid box sides, an open top with a rail across, and a deck on the base.\nHood builder: one line always says what the skin, the frame and the base are made of, each a tap from changing.\nHood programs changed with the new frame. Air-cut a hood program before cutting real material.\nCut list: an Order choice, As built or By size (each width together, widest first, to rip them in one go). The exported file follows it and gains a Banded edges column.\nCommunity: a What should we build next board to vote on ideas (it shows once the community server is updated).",
+  "pub_date": "2026-11-30T00:45:44.431Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRTYkRISys1QWFqMVlWa2VmTElhbHZjWTFsZFhrWlgzaVFndFdaMy9mNWs4ZldIcndmNGJXRlV4MEg1eDcrZHRkMmVYbE9VTWdvY1B4TzZwVEN1c0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTk4MzQ5CWZpbGU6Q2FiaW5ldENBRF8wLjYuMjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4yMQpHLzRqdWc3L2grU083ZU8xanNWbVhYbU5XWTVvcHFJeDltQS96eFAxaXV3RDltT3c5UElEWDZFZkdkSWdjT1o4c0xTYUlKbHFLWi9ZK0QxUkpqZUpBQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.21_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDQ1VGlUOVpPYzBaVkpwREIvVEdSc0dxR1NzRG1aeEEwdUFyWFFJSjdLTU1BNy8vZk96d2dhWnlzd3cwT1dyaDhscXVPVGpyN2RSK3hpN3h6dGQ4WHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTk5NTM1CWZpbGU6Q2FiaW5ldENBRF8wLjYuMjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4yMgpmWHF3aENnbzhwYUNwS3I0YnJkK2RaeGNwaGV2OERsUzZqZzlONzJTYmJEazgrTmlGREtrc3hrb0QxcVBQRmx2WnNTMzZpei9NRnlhNkRjRkNENzRDUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.22_x64-setup.exe"
     }
   }
 }
