@@ -1,0 +1,1 @@
+import{ar as e}from"./index-Bp2q4MYQ.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
