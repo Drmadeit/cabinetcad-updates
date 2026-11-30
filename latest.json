@@ -1,11 +1,11 @@
 {
-  "version": "0.6.54",
-  "notes": "Phone Home: What’s new and From the community are buttons like Your jobs\nPhone and iPad: the What’s new and From the community toggles are buttons like Your jobs, each half the row with its own button as the other half. Tap one to open it.",
-  "pub_date": "2026-11-30T11:04:47.711Z",
+  "version": "0.6.55",
+  "notes": "Sketchpad: Ctrl+A picks everything\nSketchpad: Ctrl+A picks every shape in the model, so Delete clears it in one step and one Undo brings it all back. It leaves typing alone: in a size or name box it selects the text as usual.\nSketchpad: the Rectangle, Circle, Line and Arc tips now say you can press, drag and let go to draw in one motion. Click, move, click still works.",
+  "pub_date": "2026-11-30T12:04:15.888Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDZPcUUwYzNjbWRpaDRHQS9oOVF2S1hvLzk3WHFUSnRCZ085SElWTUpTaGZGMVB1ZXZqNnJLMzlzL0IyeUxEYm1HWVFhM2hoYnBWa1dyMHd5NXJveWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDM2Njg1CWZpbGU6Q2FiaW5ldENBRF8wLjYuNTRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi41NApGbUlOSk05dWJmRUxZWUJLSkJrVkF6QzRmSmpJRGRZUmU3MHpmbTYreFJkWVh2bmtvZGJxR2QyL2lKZ0E3UDM0NjluMFMyaldKRTJUU1luRG9XMXFCdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.54_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDI4eGlCUzRMNFN4THE2QjF2cVQvbWNGZkdzWmVDY0tTK2xvcWpMK3Uvc1R6UlZyNVo4dzNTV3k5NWcrcHUvcFBlUmtTTDYyTDFuS0FXY1hTMzJpL0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQwMjU0CWZpbGU6Q2FiaW5ldENBRF8wLjYuNTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi41NQpWOE1EdDEzQ3p1dENZZjhkbzlBM2Z1TWltM1RHM2dLRkdhNWFzQXVPQ0V5eWNadG9xYVZGRGFkYzR5NnlBUjVKNTJVQlZwZmhBN1BnTXBYQms1Nm9Edz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.55_x64-setup.exe"
     }
   }
 }
