@@ -1,11 +1,11 @@
 {
-  "version": "0.6.47",
-  "notes": "Thirty fixes from walking three whole jobs through the app\nA kitchen job, start to finish: the install packet lists the outlets and plumbing marked on the wall (it said there were none); the sign-off scope lists the crown and light rail the quote names; a ready-made kitchen’s room is called Kitchen on the quote; no more Fill the 0 inch gap between cabinets that touch; measured numbers keep a corner run together.\nAt the CNC: every way a program can reach a file is listed and held; scrap tests wait while an assistant’s changes are unchecked; a part sent for recut loses its done marks so its cabinet no longer reads as finished.\nFor a furniture maker: a table sent out as STL comes back as all its pieces, not just the top; manufacturer drawings and the cut list say a piece’s mitred ends, round-overs and joinery; the saw plan lists a drawn piece’s hand work.\nWith Cutting on a CNC off, the quote, sign-off, change order and week order count the saw plan’s sheets (drawn pieces had been priced with no sheets).\nPrices: That’s mine on every starting guess, so a quote can stop saying DRAFT.",
-  "pub_date": "2026-11-30T09:49:29.938Z",
+  "version": "0.6.48",
+  "notes": "Hood builder on a phone, tidied\nPhone: the Hood builder’s placeholder notice is one short line (tap it for the reason), what the hood is made of is three short lines, the four buttons sit two by two, and the picture is on the first screen.",
+  "pub_date": "2026-11-30T10:05:19.815Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHk3UU0rYk1MSG1sZHlocmhPK1pOeFB2SnBDM3EwZStlN25oQURIN1VMMkVjcXJkMGRjUW1kbElCNDF0Y2Z2RTBlNEw0L0xvMWZRcS96OElrTG5sUVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDMyMTY4CWZpbGU6Q2FiaW5ldENBRF8wLjYuNDdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi40NwozZTJRaGxyQ1NUMDBPWnlFL2dOZWx6a2V4YzQ2clIxS1YzNDVJRER5bVZiQ3dhemx6OE5RNGQ0SnI0V2RuTlRGUVl5Wit3WVUwME5TeE9sNEJwSTNDZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.47_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhWUXZxMVhrbEhyUjZpQTBYbWh2NzBIUnI4S3QzZmxxbXF3a05aVDNaUWlsMWVxRDFadGhzbU8yaFl4aW56anFibjlQOWVDY1RwV1RJU0swZDg0Q1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDMzMTE4CWZpbGU6Q2FiaW5ldENBRF8wLjYuNDhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi40OApmMk43NHNWWUVwRHBKcFV6SVhYZUhvTTRNdTF4YWxLUmZIT1JtaHFZbmdIaXF4bVYvaGR3RzdoWjYzMGg5d1NBQ0NyQXdQSnBneGx1MXlXQVlYOGpDdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.48_x64-setup.exe"
     }
   }
 }
