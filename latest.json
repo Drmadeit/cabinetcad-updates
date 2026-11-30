@@ -1,11 +1,11 @@
 {
-  "version": "0.6.27",
-  "notes": "Mark a bad spot on a sheet; a cleaner phone header\nCNC: mark a bad spot on a sheet (a knot, a delam, a clamp). Drag a rectangle on the sheet map or type where it is. The nest keeps every part and its cut off that spot, or a part sitting on it can go to remakes. Programs are marked out of date when a spot changes. Air-cut first.\nPhone: a job with no name yet shows no name row on any page, so the work gets the room. File › Save names it.\nPhone: the cabinet picture keeps its height when the keyboard is up, instead of being squeezed.\nThe Wire look’s edges show in dark mode.",
-  "pub_date": "2026-11-30T02:05:56.850Z",
+  "version": "0.6.28",
+  "notes": "A drawer bank no longer mixes shaker and slab fronts\nFixed: a four-drawer base (DB33-3/8-4) came out with two plain slab fronts between two shaker fronts. Where a front would be too short for the pocket, the top front keeps its 7\" and the fronts below it are evened out, so all of them take the pocket.\nIf a bank still has a front too short for the door style, the cabinet says which and why, and offers fewer drawers or plain slab fronts for that cabinet.\nThe evening-out is a shop choice to confirm (it makes the bottom drawer box shorter in that case). Three-drawer bases are unchanged.",
+  "pub_date": "2026-11-30T02:34:23.066Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhhSVBpSTFiMmFyb0RMU2lSN21FVXFWVHJNZmFRaThST3A4MEVkbitTREFjVWQ3U01NWkpYcm1YMElPcmJ5YkMyNUQrbDhlR0VyZTJJUGxJOHdYM3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDA0MzU0CWZpbGU6Q2FiaW5ldENBRF8wLjYuMjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4yNwpIWkJmQW1JenF1Tzc4eFZ1L2cwSStEQUlWSDZSNzAxUUVqUjMyK2QxaCtmZ2ZxaXlRTEZDQVhQTnhWZWJVR3VsRER0dy9MU2JEZUFVNzY3MjhZelhCQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.27_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9rSkUrZVZZZzUxaGJOSWNLcDZFZ0YxR25GdjBiTzBMRG1iU3ZWODlhcEl2WUVJWmFBY1pFaHltekVnUS9kSFlhV2RoOVBLQlZsWkRncGpiWW8zWXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDA2MDYxCWZpbGU6Q2FiaW5ldENBRF8wLjYuMjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4yOAplRnBiUFNKblZPaXVlYnBXcFJ3TFc4M2RKdzh3OGI0eGdkeWl1Wkg1UjhmOGNRclU1V2pNbjRRTk9oRzhlbmhSR29Ea1Q1VEdDSVRjay9zMTQraXRCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.28_x64-setup.exe"
     }
   }
 }
