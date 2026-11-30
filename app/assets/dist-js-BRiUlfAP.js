@@ -1,0 +1,1 @@
+import{ai as e}from"./index-BhNZprte.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
