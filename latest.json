@@ -1,11 +1,11 @@
 {
-  "version": "0.6.28",
-  "notes": "A drawer bank no longer mixes shaker and slab fronts\nFixed: a four-drawer base (DB33-3/8-4) came out with two plain slab fronts between two shaker fronts. Where a front would be too short for the pocket, the top front keeps its 7\" and the fronts below it are evened out, so all of them take the pocket.\nIf a bank still has a front too short for the door style, the cabinet says which and why, and offers fewer drawers or plain slab fronts for that cabinet.\nThe evening-out is a shop choice to confirm (it makes the bottom drawer box shorter in that case). Three-drawer bases are unchanged.",
-  "pub_date": "2026-11-30T02:34:23.066Z",
+  "version": "0.6.29",
+  "notes": "CAD files in and out: STEP, STL, OBJ, DXF\nBring a CAD file into Sketchpad: STEP, STL, OBJ or DXF. File › Bring in a CAD file, the Sketchpad bar, or the gallery. A big file reads in the background with a progress line.\nIt cleans up what comes in and says what it did (\"102,572 triangles became 46 faces, 40 round holes\"): flat plates and boxes become real Sketchpad shapes, rings of facets become true round holes, rounded corners become true arcs. Anything it is not sure of stays a mesh and says why.\nIf the file does not say its units, one tap switches inches and millimeters.\nSend a shape out as STEP (real solids: flat faces, true cylinders, real arcs), as well as STL, OBJ and DXF.\nPieces brought in are not measured for the CNC until you tick each one.",
+  "pub_date": "2026-11-30T02:51:51.201Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9rSkUrZVZZZzUxaGJOSWNLcDZFZ0YxR25GdjBiTzBMRG1iU3ZWODlhcEl2WUVJWmFBY1pFaHltekVnUS9kSFlhV2RoOVBLQlZsWkRncGpiWW8zWXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDA2MDYxCWZpbGU6Q2FiaW5ldENBRF8wLjYuMjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4yOAplRnBiUFNKblZPaXVlYnBXcFJ3TFc4M2RKdzh3OGI0eGdkeWl1Wkg1UjhmOGNRclU1V2pNbjRRTk9oRzhlbmhSR29Ea1Q1VEdDSVRjay9zMTQraXRCUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.28_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtJMDlsSVdlVFRiV1crU1dRMmkvNUVUZUpvcGplaEJ2WWZyNjVnQ25pT2dEU213UTFoaGF1L2Y0NW9UUnYybWl4b3V0d2oyeWp3eFhadXBGWU16S2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDA3MTA0CWZpbGU6Q2FiaW5ldENBRF8wLjYuMjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4yOQpaS0IzYTQ2WWpnVFhvangvRjN1LzZBcGNyNUFKS0Z2WWFMY1VHcENFRm1nMG9GWm1lV3dteWtmM0kzOGJPOVRvY0o0SnZFcUluNjc5dW1Xd3VWSjlBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.29_x64-setup.exe"
     }
   }
 }
