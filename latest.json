@@ -1,11 +1,11 @@
 {
-  "version": "0.6.60",
-  "notes": "The bell hood gets its liner frame\nHood builder: a bell hood now has a liner frame: four rails screwed to the ribs, with the back rail let into the solid back. The rails follow the hood’s size, and the opening is the liner’s width and depth.",
-  "pub_date": "2026-11-30T16:30:28.915Z",
+  "version": "0.6.61",
+  "notes": "The hood’s cleat cut runs like the shop’s proven V miters\nHood builder: the 45° cleat cut now runs the way the shop’s mitered shelves ran clean: the V-bit plunges straight down, cuts each edge once, and never steps down more than its V is tall. The through passes come after the cut-out bit’s first passes, while everything is still held by its skin.\nThe cleat cut no longer waits on a scrap test. The rest of the hood’s list still waits on your OK before a program can be cut.",
+  "pub_date": "2026-11-30T17:12:59.297Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDlTSHViS1poUTdhcHVmQ3dIdmMrTktuSnBrWlZQT0Y1YzJrYjlqMHJ1RVoyZTZkSFR0U0xkbFVQdndpdm01Zlc5eFg2K3VZNk5ZeElGL3pDV2NFMndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU2MjI2CWZpbGU6Q2FiaW5ldENBRF8wLjYuNjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi42MApvT29oVGtDVkNaV0d0MU4vVW45Nm1BMDFZVUc4V1JvUDIveVNZb0ZFWlpwU3k4NDE4NWRGOTI2NERNNVFldEYxalBqZ1lhVFNFNVUrNjdQSE9KUk1CUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.60_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhiQUNHSnV3SHJPMTUyY1dkSitwKy8zNVJuZVBOcDdSZ1F5SEEzMTYvdGlnLytMTEFEbzRTeXZiaDlDenYvNURBVW5OanY5R2UrNUcya1pqTWsvV3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU4Nzc3CWZpbGU6Q2FiaW5ldENBRF8wLjYuNjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi42MQozZSsyNmc1Um05cEoyOTRVY3lLN3FiWld6NFlrNlB1bmlMVnlzTWlBZXAxTVQ2eXdhQU14TVdpV2o4Um8wL1drdTF5WHBQeWR5bDFNTUFwK2ZrYkpDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.61_x64-setup.exe"
     }
   }
 }
