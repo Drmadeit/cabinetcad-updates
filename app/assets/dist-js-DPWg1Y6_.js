@@ -1,1 +1,0 @@
-import{si as e}from"./index-CnQjy6V5.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};

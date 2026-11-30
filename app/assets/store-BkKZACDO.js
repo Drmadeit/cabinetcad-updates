@@ -1,0 +1,1 @@
+var e=e=>e>=1048576?`${Math.round(e/1048576*10)/10} MB`:`${Math.max(1,Math.round(e/1024))} KB`;export{e as t};
