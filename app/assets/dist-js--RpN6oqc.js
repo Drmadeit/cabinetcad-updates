@@ -1,0 +1,1 @@
+import{si as e}from"./index-XGp_s7x8.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
