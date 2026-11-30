@@ -1,11 +1,11 @@
 {
-  "version": "0.6.31",
-  "notes": "Sizes in shop fractions: 1/32\" by default\nEvery size you read is in shop fractions to 1/32\": screens, cut lists, purchase list, labels, sheet maps, drawings and the CSV. No more 41/64.\nA new way to show sizes, the way shops say it: 1/16 strong or weak. 23-1/4\"+ is a strong quarter (a 32nd over), a − is a 32nd under. Printed lists carry the key.\nChoose it per job under Job settings: 1/32, 1/16 strong or weak, 1/16, or 1/64.\nWhat the machine gets is still exact: no program changed.",
-  "pub_date": "2026-11-30T03:28:35.950Z",
+  "version": "0.6.32",
+  "notes": "Bringing in a messy STL really cleans it up now\nFixed: the clean-up of messy STL and OBJ files was not running when a file was brought in (it only ran for STEP files), so a plate with a hole could come in as triangles with the wrong reason. It runs for every file now.\nA piece that cannot be made into a shape is left out with the true reason (its top and bottom do not reach its sides, it is open, it has sloped faces), never kept unchecked.\nA wedge comes in as a real shape laid flat.",
+  "pub_date": "2026-11-30T03:38:46.758Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDR2OGNlbGxwV2tweUdyNjVYZDlTTGk4aHpUaUpGV0tjUi9mVm9vMWptb0FEYWFsdk1ZaEN2bHJtUWxvQXM4bnVmbHpBSXFuUlRiT09tdVJKRldrcnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDA5MzEzCWZpbGU6Q2FiaW5ldENBRF8wLjYuMzFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4zMQo2dGFKQXNHTzZwemZjK2hoSFR2UWY4NU9ZV3E1QjM3V2hvZUJGR29pM2pPTFprU0ZxckRmMmdCMDkzQnJvUUVBR3lDdHp2eFVpTDdueHFyUTFxRHRDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.31_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDlkUDBPYVdnczNIVW9mb29ZZ01KTHdjcDl4aE85T2xLNVdoRklVb1UvZEJhSXphUnhSZUg4by9rbVJTT21uZUEwRmJqc2NFTS9JemFIb0QzN3lZOUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDA5OTI0CWZpbGU6Q2FiaW5ldENBRF8wLjYuMzJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4zMgpyZzlzMkxPS3doY2VvdzErYUlMQjU2Wk5aeTBPY1gxUWNMR0N3VVUrN3pxOHFRRjQ0T2tsaSt6VllKSWNiT0l4Ym9JN2kxaitwRFAxN3EvQ3pURjhBQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.32_x64-setup.exe"
     }
   }
 }
