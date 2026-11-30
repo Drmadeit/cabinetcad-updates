@@ -1,0 +1,1 @@
+import{ir as e}from"./index-BUu_PegW.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
