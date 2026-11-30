@@ -1,0 +1,1 @@
+function e(e=`Untitled job`){return{formatVersion:1,name:e,settings:{},cabinets:[]}}export{e as t};

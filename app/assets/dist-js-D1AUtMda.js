@@ -1,1 +1,0 @@
-import{gr as e}from"./index-ChPX_eQk.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
