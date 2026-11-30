@@ -1,1 +1,0 @@
-import{oi as e}from"./index-V3rdauQO.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};
