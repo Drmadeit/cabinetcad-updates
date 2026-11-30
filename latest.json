@@ -1,11 +1,11 @@
 {
-  "version": "0.6.20",
-  "notes": "Smoother Sketchpad, the dogbone fix, updates that never go quiet\nSketchpad is smoother: the 3D view only redraws when something changes, so the mouse keeps up on a big model.\nFixed: an outline with arcs (a dogbone) closed into the wrong shape, and came out as a plain block in 3D on the desktop app. Curves stay curves now.\nDesktop app: Check for updates always answers, the app looks every hour, and when it cannot update itself it offers Download the installer.\nSaving: seven fixes around saving, Sketchpad models, deleting and the crash copy.\nCNC page: after saving, it says honestly what is in the folder and what is left over from an older save.",
-  "pub_date": "2026-11-30T00:09:45.653Z",
+  "version": "0.6.21",
+  "notes": "Phone: one yellow line for unsaved jobs; Drawings get a cover and a cabinet list\nPhone: unsaved jobs from before are one yellow line on Home. Tap it for Continue or Throw it away.\nPhone: a new Sketchpad model opens with just Send to a job and Done above it; the squeezed sentence is gone.\nDrawings: a cover page with the customer and their choices (door style, materials, paint, pulls), and a cabinet list page that is the key to the numbers on the plan.\nDrawings: the plan says which page shows each wall.",
+  "pub_date": "2026-11-30T00:25:53.586Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC8zODRReUE1OGlmTHpjcGFmOFFydDEyem1aNmVhVGlseWlnbGRGVkRvS1lzK1RSMmpxbHhmcWJ6dEJBYklOTzBiejUwV0lKZ2YyVEhLeXNVd1dRb0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTk3MzgxCWZpbGU6Q2FiaW5ldENBRF8wLjYuMjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4yMApVczg5M2VCcklVUGw0NzZtTE5tUko4eDljZkowaEJlcHk4U3ppdW81SXdGU2l0c2tVODRmSzRxdS9iSjRDMVJQcXlZVkZGL1FRR3h0RnJGM3QzK0VBQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.20_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRTYkRISys1QWFqMVlWa2VmTElhbHZjWTFsZFhrWlgzaVFndFdaMy9mNWs4ZldIcndmNGJXRlV4MEg1eDcrZHRkMmVYbE9VTWdvY1B4TzZwVEN1c0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTk4MzQ5CWZpbGU6Q2FiaW5ldENBRF8wLjYuMjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4yMQpHLzRqdWc3L2grU083ZU8xanNWbVhYbU5XWTVvcHFJeDltQS96eFAxaXV3RDltT3c5UElEWDZFZkdkSWdjT1o4c0xTYUlKbHFLWi9ZK0QxUkpqZUpBQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.21_x64-setup.exe"
     }
   }
 }
