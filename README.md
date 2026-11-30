@@ -1,16 +1,14 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.6.30 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.6.30_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.6.31 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.6.31_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.6.30: Sketchpad you can trust more; grain matching; messy CAD files
+What's new in 0.6.31: Sizes in shop fractions: 1/32" by default
 
-- Sketchpad: a hollowed box looks hollow, and pulling its rim never closes it back up.
-- Sketchpad: draw an outline standing up (a rib, an arched apron) with no helper panel: one key turns the drawing plane flat, facing front or facing the side.
-- Sketchpad: what is under the mouse lights up and is named before you click; click again in the same spot to reach the piece behind it.
-- Sketchpad: placing says what snapped to what, shows what touches and what is a hair off, and has Align: make faces flush, centre, or space evenly.
-- Grain matching for slab fronts and centre panels: Continuous, Sequential or Bookmatched, for a job, a wall or one cabinet. Match groups show on the wall and in 3D, and labels carry the match (Match A, 2 of 4). With it off, nests and programs are the same as before.
-- CAD files: messy STL files (overlapping or flipped triangles, small cracks) are cleaned into real shapes; the units guess picks the one that gives round shop sizes; 3MF export is added.
+- Every size you read is in shop fractions to 1/32": screens, cut lists, purchase list, labels, sheet maps, drawings and the CSV. No more 41/64.
+- A new way to show sizes, the way shops say it: 1/16 strong or weak. 23-1/4"+ is a strong quarter (a 32nd over), a − is a 32nd under. Printed lists carry the key.
+- Choose it per job under Job settings: 1/32, 1/16 strong or weak, 1/16, or 1/64.
+- What the machine gets is still exact: no program changed.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.

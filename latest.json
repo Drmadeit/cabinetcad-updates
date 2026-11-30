@@ -1,11 +1,11 @@
 {
-  "version": "0.6.30",
-  "notes": "Sketchpad you can trust more; grain matching; messy CAD files\nSketchpad: a hollowed box looks hollow, and pulling its rim never closes it back up.\nSketchpad: draw an outline standing up (a rib, an arched apron) with no helper panel: one key turns the drawing plane flat, facing front or facing the side.\nSketchpad: what is under the mouse lights up and is named before you click; click again in the same spot to reach the piece behind it.\nSketchpad: placing says what snapped to what, shows what touches and what is a hair off, and has Align: make faces flush, centre, or space evenly.\nGrain matching for slab fronts and centre panels: Continuous, Sequential or Bookmatched, for a job, a wall or one cabinet. Match groups show on the wall and in 3D, and labels carry the match (Match A, 2 of 4). With it off, nests and programs are the same as before.\nCAD files: messy STL files (overlapping or flipped triangles, small cracks) are cleaned into real shapes; the units guess picks the one that gives round shop sizes; 3MF export is added.",
-  "pub_date": "2026-11-30T03:17:19.665Z",
+  "version": "0.6.31",
+  "notes": "Sizes in shop fractions: 1/32\" by default\nEvery size you read is in shop fractions to 1/32\": screens, cut lists, purchase list, labels, sheet maps, drawings and the CSV. No more 41/64.\nA new way to show sizes, the way shops say it: 1/16 strong or weak. 23-1/4\"+ is a strong quarter (a 32nd over), a − is a 32nd under. Printed lists carry the key.\nChoose it per job under Job settings: 1/32, 1/16 strong or weak, 1/16, or 1/64.\nWhat the machine gets is still exact: no program changed.",
+  "pub_date": "2026-11-30T03:28:35.950Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtKc3ZITWFUbC9QZlNJQXBoUjRKT01xdXBHLyttbEVCelJuZFNKUHZHVHp4aG5CcE1QL3V6UklsSGtlaVRwNWIzQlA5dDdzbFBwQ0xZbnRicDlBcUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDA4NjM3CWZpbGU6Q2FiaW5ldENBRF8wLjYuMzBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4zMAprT2hiS2hVTmRRTFhLQnEyQWMrZ2t2a0JqdVI0WExzVUF2bXVCR3ZaVlQzYjRmTVpESjk5OHE0ZVhKSW54ak94SGYwL1lyTFE0YkVUL0N4M0VxeVJEUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.30_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDR2OGNlbGxwV2tweUdyNjVYZDlTTGk4aHpUaUpGV0tjUi9mVm9vMWptb0FEYWFsdk1ZaEN2bHJtUWxvQXM4bnVmbHpBSXFuUlRiT09tdVJKRldrcnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDA5MzEzCWZpbGU6Q2FiaW5ldENBRF8wLjYuMzFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4zMQo2dGFKQXNHTzZwemZjK2hoSFR2UWY4NU9ZV3E1QjM3V2hvZUJGR29pM2pPTFprU0ZxckRmMmdCMDkzQnJvUUVBR3lDdHp2eFVpTDdueHFyUTFxRHRDUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.31_x64-setup.exe"
     }
   }
 }
