@@ -1,11 +1,11 @@
 {
-  "version": "0.6.41",
-  "notes": "A hollowed box looks hollow; What do you make?; saw plans\nFixed: a box hollowed in Sketchpad (offset a face, push it down) drew as if it had a lid. The cut now goes clean through its face, and models saved before draw open too.\nSketchpad: a tool’s letter typed while a size is being entered no longer spoils the number; the mouse wheel zooms in clear steps; the Wire look shows in dark mode; the gallery sits at the top.\nWhat do you make? Tick Cabinets, Furniture and anything else, Range hoods, Cutting on a CNC. Untick one and its screens, menus and settings go away; nothing is deleted, and a job that needs it says so. Everything starts ticked.\nSaw plans for cutting without a CNC: sheet diagrams with straight cuts in order, and a to-do per part for dados, holes and notches. Cut list › Saw plans.\nSupplier orders from the purchase list: a page and a CSV per supplier, ready to copy or share.\nMore help for a new shop on its first job.",
-  "pub_date": "2026-11-30T07:25:45.360Z",
+  "version": "0.6.42",
+  "notes": "Change orders; a ballpark price; measure a room on the phone; built-ins\nA change order the customer signs: what changed in plain words, the price up or down, the new total. The job remembers which version was approved and warns before programs are saved for anything else.\nA ballpark price before any drawing: linear feet or a cabinet count, good / better / best from the shop’s own numbers, shown as a range. Start a job from it.\nMeasure the room on site, on the phone: wall by wall, corners checked for square, windows and doors. Every number is marked from plan or field-verified, and the drawings show which.\nBuilt-ins in a few clicks: a locker wall, a laundry surround, floating shelves that fit between two things. Each is checked against the space.\nSketchpad: pull any drawn piece apart to see its joints, a cut list for drawn pieces grouped by stock, and components (change one, the copies follow).",
+  "pub_date": "2026-11-30T07:50:00.379Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDQ5N3Q4Q2NTRG1uQXRaek9MeFdpU29jdWlibXlETHZSVGJaZEdXU09FbDdTNmpteUlqZGlZU2RsYml0emNTMEgxREc4WFQ5bGVkUGUvYm5MMlRNa1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDIzNTQzCWZpbGU6Q2FiaW5ldENBRF8wLjYuNDFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi40MQpuZ3lNUGpEdHJhUjd5QzQ0b3UyU0xMY3d4NTVnQ0laUHgwZ0RnQ1ZYaGRNMzgzTWlwUXNjUVY5WHQ5d3gvSk5HbTh1Yk9kbWR5RXNLODNpTjZ5ZFlDZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.41_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDlEM3BBRDhTUjNtVlQwaVg2RlZIT05mSVh0NDRwamFzdm5YVlRjL2pqMzRFajF3YTRoRUh1NXIyc0J2SXZxQkEzM1gyTW40ZVlCVHEyMENaRnd0VVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI0OTk4CWZpbGU6Q2FiaW5ldENBRF8wLjYuNDJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi40Mgp4OS9YaWlQV2ZSbGhtMWo1RlFPTWRsKzdQSmFyMnFKSng2K2ZVQ0liVDVkS2JIZVh2STE4UTJ0YVV4WENGYzNUQXpxL0F4YkNHaExlU0o3WWw3aHJCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.42_x64-setup.exe"
     }
   }
 }
