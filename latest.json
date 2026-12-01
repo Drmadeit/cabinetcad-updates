@@ -1,11 +1,11 @@
 {
-  "version": "0.6.82",
-  "notes": "One bar to get around on a phone\nOn a phone, every screen now has the same bar across the top: Back, Search, Home, Undo, Redo and a menu. They're always in the same places; one that doesn't apply goes dim and never moves.\nBack goes up one level: from a Sketchpad model to your models, from there Home; from any page of a job, Home. Home goes straight Home from anywhere. The phone's own back swipe does the same as Back.\nThe menu (the three dots) is the menu for the screen you're on, with everything that was under File, Edit, View and Help in a second part that's the same everywhere.\nA job's pages are tabs under the bar. In Sketchpad the tools get the whole row, about twice as many showing, and the Done button is gone because Back does that.\nSketchpad's lobby has Arrange tools, to put the tools in the order you want on that phone, and the walkthrough: off unless you tick Show the walkthrough or tap Walkthrough: make a side table.",
-  "pub_date": "2026-12-01T15:47:08.616Z",
+  "version": "0.6.83",
+  "notes": "The right button turns the view again\nThe mouse is the same in every 3D view: hold the right button and drag to turn the view, hold the wheel button and drag to move it, the wheel zooms, and the left button works the tool in your hand.\nSketchpad's right-drag had stopped turning the view and slid it instead. That's fixed.\nThe assistant's Connect button now finds the Claude app when it was installed from the Microsoft Store. Before, it said it was added and nothing showed up.",
+  "pub_date": "2026-12-01T16:03:22.477Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJPczRLelNTN1pVYjNsbWtaVTN3ME1UU2pSTTE4d0lJQjRjcGNQdHdla3JSRXY4Y25waE1PVDhTNjBmNlZTODhiU3drYzJXaHVqS2gvODBQa3VENkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQwMDI2CWZpbGU6Q2FiaW5ldENBRF8wLjYuODJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi44MgpCdXVoclFGR2hFaHIrdFVkS0lSSlVKbzhqY3BKRndyazdYSUcrSWljU1Z0OUp1TUFETnFVQStsMnRidHVUWllwc1JXblN4SVNKSWd5Y2ZIcDZsbStDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.82_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNqK2tKUnVxcEo3eGhXVlRuY1hNWnF6R1lPcWJJamxOQ0UwMis4VTNpL3lQZzVsUDZqejdFRVRjTjMzTDluVWJ5QUlHNFNuRnJlNUozeXBlQXBLSHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQxMDAwCWZpbGU6Q2FiaW5ldENBRF8wLjYuODNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi44MwpvYkozTk1jUmVESG1TS1BIbzVNaURmN1Vic2RZNVUvRjlmRjRxeVB5V1BYdDRURzRTSEh6STVxemlLbUNUWWloNk5WWk5WNzVHRHRLNWRpR3FJNHhDQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.83_x64-setup.exe"
     }
   }
 }
