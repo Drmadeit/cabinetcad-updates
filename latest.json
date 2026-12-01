@@ -1,11 +1,11 @@
 {
-  "version": "0.6.87",
-  "notes": "Drawer boxes: the bottom's own material, and rabbeted ends\nDrawer bottom is a setting now: the same material as the box (as it was), or its own, 1/4\" to start. Its dado, the back's height and the room inside the drawer all follow its thickness.\nThe drawer front and back can sit in rabbets right at the ends of the sides, flush with them, instead of dados set in from the ends.\nBoth start the way drawer boxes were, so nothing changes until you pick them. They're under Job settings, Drawer boxes and roll-outs.",
-  "pub_date": "2026-12-01T16:55:26.381Z",
+  "version": "0.6.88",
+  "notes": "Accessories section: make a drawer accessory with no cabinet\nHome has an Accessories section (under Builders on a computer; its own button on a phone): every accessory on one page, with its picture and what it is.\nWhat goes in a drawer has Make one. It starts a drawer box sized for it, with no cabinet round it, and opens the Drawer box builder: type the opening, say how many, and the cut list and the programs are right there.\nThe Drawer box builder has a new row, What goes in it: nothing, a paper towel drawer (either kind), a utensil grid, a two-tier cutlery drawer or a peg board. Change it or take it out with a click.",
+  "pub_date": "2026-12-01T18:42:46.777Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9lbFhDMVlzb1NnM1c2d3FMZVhVSjB6d2pITDZ6YUM5TkdVNDBWcC8rVXQ1WUk3NkQrTEZlUElZL0p2WlEyc0lMNit0SVdKU0p6WDJEdmNIWjhIMFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ0MTI0CWZpbGU6Q2FiaW5ldENBRF8wLjYuODdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi44NwpBV1g1aWVEWGcvYnAzZ3JLZzJURzduNHl0SkRXK1lHUmEzWlhQUFNDaHh6STZubks4SUhWWWZtQzlGdXluZlFlanAxV05TaklOekxnSjE5Z0F5RnBCZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.87_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDBpVDIvWnZBQjAwMmdXcHRMZ0lybXNMQmhGOGN4Q3ZyRG1xczBjNGJiVGRQVkF6MmJaRzNIVzhJazNhOXUrZTdqYy9uRHdIK0dUQ1I3eW5wRjBab1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTUwNTY0CWZpbGU6Q2FiaW5ldENBRF8wLjYuODhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi44OApndHlnbUdNOGF1L0RZRGNQUDgzSTk0eVovTkhWaVc2WDVRRzg3U1JMY1R3YmlGMGxSTXZFVUY5SDd5TndpaTZWcnlTbm9Day9ERkcxY0JBM2VOTHVBQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.88_x64-setup.exe"
     }
   }
 }
