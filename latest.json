@@ -1,11 +1,11 @@
 {
-  "version": "0.6.71",
-  "notes": "A hood rib's straight band is cut straight\nHood builder: on some sizes a rib's 4\" straight band was cut very slightly bowed, because the band and the curve above it were being fitted as one arc. On a tall narrow Reverse bell (30\" wide, 48\" tall) the bow was 3/16\" and the rib hung off its blank. The band is now always a straight line, at every size and on every curve.",
-  "pub_date": "2026-12-01T00:22:58.757Z",
+  "version": "0.6.72",
+  "notes": "Two safety fixes from the review\nA job can no longer be opened before all of CabinetCAD has loaded. Since the faster start, scanning a part's label on a phone could open its job a moment too early: the job's undo history was lost, and for a job that came from another device, a size confirmed over there was not asked for again here. Every way of opening a job now waits, and the program refuses outright to read a job early.\nHood builder: a short chimney (about 8-1/2\" or less, as under a low ceiling) put its wall cleat into the cap ring. The cleat now drops to stay under the ring, is cut down only if it has to be, and is left out with the reason when the chimney is too short for one.",
+  "pub_date": "2026-12-01T00:36:50.098Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9Hcll4MmppOGtIYmJBb0FwMXkzRUo0NDRrRkVKYk5ya08zZGJIM2JDU2labTJEQ0hHZ3A5cFE0WDl4SHZVTGRrdmc3Sit3WHpRMk5mWWN0bmxrU0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDg0NTc2CWZpbGU6Q2FiaW5ldENBRF8wLjYuNzFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi43MQpHMEFtVWpSTG1XU3oxRVNzMklpT2NsVGlnUzEyNGFOd0FGaWpHb04yQWMvdWF2K0FIa05oT01XZmZmL3BOWHhkS1hHOGVIZXhoV2xrZnZOQnUvZmNCZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.71_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHl2Q2tzU2NrL2x0QldjNXJ3bUQzdHg4YW5QYU5PZUh2dmVjMlB4K3ZkelRicEFCbEdPK0QzNEx1dTNGSE1hN3Y0cWx2REhSelpZdnI1Z0JUTU1MMEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDg1NDA3CWZpbGU6Q2FiaW5ldENBRF8wLjYuNzJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi43Mgo1bXE0KytwNUdzalFhcFFwR2NHWUtYRzB6RVNHMG5WOG1MeGVyaTdFZlBaQ1NIZ1RuMndCSTFleUVwcXh3UnB2V0NjdFA0b0RqdmZQcllGT1BRN2VDdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.72_x64-setup.exe"
     }
   }
 }
