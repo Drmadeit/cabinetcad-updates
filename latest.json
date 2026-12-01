@@ -1,11 +1,11 @@
 {
-  "version": "0.6.79",
-  "notes": "The Textured look, with real materials\nThe Textured look in 3D now shows what things are made of. Plywood has real figure on its faces and shows its plies on every raw edge, the right number for its thickness; a banded edge shows banding. MDF, solid hardwood with end grain, paint with a satin sheen, brushed stainless, a plank floor and a counter each look like themselves.\nThe grain catches the light, and the view is lit like a soft room. Render goes further, with light from a window.\nSketchpad shapes wear their material the same way.\nA Finer textures switch in the Look menu, off to start on a phone so the view stays quick.",
-  "pub_date": "2026-12-01T14:57:25.692Z",
+  "version": "0.6.80",
+  "notes": "Zoom and slide that never stall\nIn the 3D view, zooming in used to take smaller and smaller steps until it stopped, and sliding the view moved less and less the closer you were. Both were measured from a point that got left behind. Now the wheel zooms toward what's under the cursor in steps that feel the same from across the room or an inch away, right up to 1/8\" off a surface.\nSliding the view (wheel held down) keeps the spot you grabbed under the cursor the whole way, at any distance.\nTurning the view turns about what's in the middle of it.",
+  "pub_date": "2026-12-01T15:18:28.885Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCswTFRPN1ZIMmpCRmE5NFRtZ2FXalcvcXFoWXhtYTBmdEltU3JHemsyUy9ESUhaSzRKSUQ3ZVorNVFTUWtZRDlPSWRzbnpnR3dLd1VSNzZiRld4SGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM3MDQzCWZpbGU6Q2FiaW5ldENBRF8wLjYuNzlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi43OQo1ZnpZRTZEalBLOW4rSXFUREpZbW9BS1lZVGZ4NE96a1R0TjVXWUMremhWWU9ibGNmbGg3NXBzOW5wYlk5WVV4cEpldERlSkQzdC92NkcvNEtNcGxDdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.79_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDAxbGRrWi9WdTJieDFhVmYxQThUQlRNdGkrcTBjYi9KeTJJeVZKY1dzdHJ3Um53alFUSXNETmNHOVR0Vjg2STE0NlNtTlJjU3JTZ3JCMTlGUVdlZHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM4MzA2CWZpbGU6Q2FiaW5ldENBRF8wLjYuODBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi44MApRVmkrQU9WOVNBRGo1WHpnbldSUHkya3UxMzhWTEJlWkJhTUJlL3Nzbk1hWTFGUE5IU0ZPM09nSnFlYVVybFg5T21iMHJrV3hyQTgzcno4Ri82dklCZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.80_x64-setup.exe"
     }
   }
 }
