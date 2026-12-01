@@ -1,11 +1,11 @@
 {
-  "version": "0.6.83",
-  "notes": "The right button turns the view again\nThe mouse is the same in every 3D view: hold the right button and drag to turn the view, hold the wheel button and drag to move it, the wheel zooms, and the left button works the tool in your hand.\nSketchpad's right-drag had stopped turning the view and slid it instead. That's fixed.\nThe assistant's Connect button now finds the Claude app when it was installed from the Microsoft Store. Before, it said it was added and nothing showed up.",
-  "pub_date": "2026-12-01T16:03:22.477Z",
+  "version": "0.6.84",
+  "notes": "Click a card to add an accessory; the paper towel drawer makes room in a drawer base\nAdd an accessory: click anywhere on a card, double-click it, or click Add. All three add it, once.\nA paper towel drawer in a drawer base now makes the top drawer tall enough for the roll, and the drawers under it share what's left. Before, it left the fronts alone and said the top drawer was too short.",
+  "pub_date": "2026-12-01T16:16:19.112Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNqK2tKUnVxcEo3eGhXVlRuY1hNWnF6R1lPcWJJamxOQ0UwMis4VTNpL3lQZzVsUDZqejdFRVRjTjMzTDluVWJ5QUlHNFNuRnJlNUozeXBlQXBLSHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQxMDAwCWZpbGU6Q2FiaW5ldENBRF8wLjYuODNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi44MwpvYkozTk1jUmVESG1TS1BIbzVNaURmN1Vic2RZNVUvRjlmRjRxeVB5V1BYdDRURzRTSEh6STVxemlLbUNUWWloNk5WWk5WNzVHRHRLNWRpR3FJNHhDQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.83_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHd3YmVYUkxjQklDdDlWOGY2TExTSnA2QkpubG9MYm43SnFScVo1Y3hLZ1cyUFdVK1o5V1J2VEdMNDBMeENyZ2NCRldOK1VpWkFtZk0xUUttQjZYMGdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQxNzc3CWZpbGU6Q2FiaW5ldENBRF8wLjYuODRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi44NApKNTlvN2lqNW0vSFdnZllMQTlUNlB5am9JL2MvQ1VpZm5QUzJmOUhpNll1VGc1ckMyWG5yTTczcGFYZzJoaVVodzEzNGhJNnc3OGdRbSs2TWtEd3FDdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.84_x64-setup.exe"
     }
   }
 }
