@@ -1,11 +1,11 @@
 {
-  "version": "0.6.84",
-  "notes": "Click a card to add an accessory; the paper towel drawer makes room in a drawer base\nAdd an accessory: click anywhere on a card, double-click it, or click Add. All three add it, once.\nA paper towel drawer in a drawer base now makes the top drawer tall enough for the roll, and the drawers under it share what's left. Before, it left the fronts alone and said the top drawer was too short.",
-  "pub_date": "2026-12-01T16:16:19.112Z",
+  "version": "0.6.85",
+  "notes": "Sketchpad shapes go to the CNC: angles, curves and round pieces\nA flat sheet piece drawn in Sketchpad with angles or curves is now cut to its shape on the CNC. Before, only square pieces went; anything else said \"cut by hand for now\".\nRound pieces and rings go too, and a shape pushed into a piece is cut as a pocket or, pushed all the way through, an opening.\nNone of this has been cut on a machine yet. Air-cut any program with a drawn or round piece before it touches material.",
+  "pub_date": "2026-12-01T16:25:49.074Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHd3YmVYUkxjQklDdDlWOGY2TExTSnA2QkpubG9MYm43SnFScVo1Y3hLZ1cyUFdVK1o5V1J2VEdMNDBMeENyZ2NCRldOK1VpWkFtZk0xUUttQjZYMGdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQxNzc3CWZpbGU6Q2FiaW5ldENBRF8wLjYuODRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi44NApKNTlvN2lqNW0vSFdnZllMQTlUNlB5am9JL2MvQ1VpZm5QUzJmOUhpNll1VGc1ckMyWG5yTTczcGFYZzJoaVVodzEzNGhJNnc3OGdRbSs2TWtEd3FDdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.84_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDgxUjlZYzJQWlREby8zOHl1NHQ1bFFnMzgzcUxwMExsY2ovR1JQTDl2Tk8zZjAzQVhsZi9HaFpNUFVScjVDOW90cXErRTBmWWFUOUUxdzBtRW92eXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQyMzQ3CWZpbGU6Q2FiaW5ldENBRF8wLjYuODVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi44NQpNeTY4UlJzMU9Nd2l0dTQvOG9QTjVkK2luZGJ2T1FSV0FIN1YwTGltd1V5Q2UxTE12Rno1RHZEU0hLZ2E5MUl5M2ZOejRXT0o2bEZJZDdNYmFkWDVCQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.85_x64-setup.exe"
     }
   }
 }
