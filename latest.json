@@ -1,11 +1,11 @@
 {
-  "version": "0.6.73",
-  "notes": "The hood's picture gets the room, and accessories are picked from pictures\nHood builder: the 3D picture is now the page. It fills the right side and most of the window, with Pull it apart right under it; the notes moved below. The hood's shape is one line at the top with Change shape…, in place of a second set of shape cards for a hood you'd just picked.\nHood builder: the numbers that are still a guess are listed together with a That's right button on each.\nAdd accessory is now a picker with a picture of each one, grouped by where it goes: in a drawer, behind the door, on the door, wall cabinets. One that can't go in this cabinet stays visible and says why.\nThe hood picker groups its nine shapes into families. Home's lines at the top are one calm strip, and the Windows download sits near the top with a Not now.\nA cabinet's parameters show only the folders for what that cabinet has. Settings that are still a guess say so. Edit › Hardware shows hinges and slides as cards.\nDrawer builder: slides are cards showing maker, model and whether each is checked; the two builders now share one layout.",
-  "pub_date": "2026-12-01T00:49:05.701Z",
+  "version": "0.6.74",
+  "notes": "Sketchpad: type the size of anything you just made\nSketchpad: right after you finish a shape, its sizes say \"type 24,24,24 to set it\". That now works for a cylinder (across and tall), a piece pulled out of a face, a pocket or hole just pushed in (its size and depth), and an outline just pulled up, as well as a box. One Undo each.\nA shape you've moved or turned since making it is an ordinary shape again, so typing a size can't jump it back to where it was drawn.\nDrawings: the new accessories and the hood's frame parts draw as their real shapes (the swoop sides, the grip scoop, notched dividers, the peg board's holes, ribs and rings) in the cabinet picture, the build sheet and the drawing set.\nA job that was opened a moment too early on versions 0.6.66 to 0.6.70 has its sizes asked again, to be safe.",
+  "pub_date": "2026-12-01T01:02:40.937Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDU3VjdiM3BKOURCWXo2Y2xvOHY3enlGbjR5R2xQcUVDNjVuS0gyRUtPczEwaWxnYWRIOG8zZmVHM0QyUURWLzRMV2V5Tkl4YVFBajFEbndZSkZiZVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDg2MTQ0CWZpbGU6Q2FiaW5ldENBRF8wLjYuNzNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi43MwoxbFhETHprdUlkWUJldkhUWGc0Q1NiNzdXd2FtR2FYK0RzYlF5NkExaXJWQTdwVC9heGNsRlhTaVFWaFp6cVJHYml5bDNTYUhNc2dmeTY5WFhhbzdCZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.73_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlpSjNGRURaU2ZROUZQTkNDNTUyeTd2eHBzaFdTRFRnOS85TXdGaEQ5bUhmRTFMNS9JaURmb3VhWVc3eHlRam5zOENERlU1dXZOMWZsYzNHekw3Q0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDg2OTU5CWZpbGU6Q2FiaW5ldENBRF8wLjYuNzRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi43NApBY08rSDlUOFlqZ1JjdDJDUlJKVU9UbVVPUmlvUTRWNXJLVlVaalFmc1JEbjNoNVB5M2RiZVd2bjRYZzY4ZmQ3U1h6ZkpYVkVQUXY2QXIwejdnanZCZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.74_x64-setup.exe"
     }
   }
 }
