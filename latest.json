@@ -1,11 +1,11 @@
 {
-  "version": "0.6.89",
-  "notes": "Accessories has its own Home button; Drawer builder is on the top bar\nAccessories isn't a builder, so it's out of the Builders page: it has its own button on Home, between Builders and Sketchpad.\nThe top bar has Drawer builder beside Hood builder. It opens on the job you're in.",
-  "pub_date": "2026-12-01T19:06:48.723Z",
+  "version": "0.6.90",
+  "notes": "The top bar stays put; the two paper towel drawers are named apart\nThe top bar is always there on a computer. Accessories, the Drawer box builder and the Hood builder open under it instead of over it, and its buttons take you where they say.\nThe two paper towel drawers have their own names: Paper towel drawer, slotted plates (listed first) and Paper towel drawer, hook slots.\nA paper towel drawer's picture shows the dowel in place, so it reads as one.",
+  "pub_date": "2026-12-01T19:29:19.865Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdyWUVuQjc4aW5TbDNrVllFZmV6cldxNEg5enpFc29XOTBoRSs2Rk0xRENWN0I2bnNQVmVNU3F6T3plaUY4NzYxSnp1RmpnOUp3a2lqSnd3dDdsdnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTUyMDA2CWZpbGU6Q2FiaW5ldENBRF8wLjYuODlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi44OQpyZlBFMXVBelo4ZER3OWNQMUZXVmJhVkxOWG9iYTEzT2U1V3Ivb3FaOWJuUTBrRHV2dDU2aThlRzFiV1ZVMmx1Z1pRa0F3MXlKZTJDOTBManRKdU1BUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.89_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDV1RVFUTWNNSWU5d3plTlcyZERUT0pXYTBUOXEzQmNwcTRPWnkzUmQ4NFEvTk96TEF3MGJ2MC82M0JHUlo1R014ZDAzYUpPNC9mcVZGMU1OazJQMmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTUzMzU3CWZpbGU6Q2FiaW5ldENBRF8wLjYuOTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi45MAo1VFJrc25BTTEvcGd0aXoza2NWOE8ybVk1Y21JTmtGQWRRdDRrZ1YxVHMzUmsreVo2NlJMOEZvYVAwK085MDk4eWVtcEdiRVVYQzdpM2xNR05nTW1Edz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.90_x64-setup.exe"
     }
   }
 }
