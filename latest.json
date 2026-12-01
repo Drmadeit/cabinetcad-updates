@@ -1,11 +1,11 @@
 {
-  "version": "0.6.74",
-  "notes": "Sketchpad: type the size of anything you just made\nSketchpad: right after you finish a shape, its sizes say \"type 24,24,24 to set it\". That now works for a cylinder (across and tall), a piece pulled out of a face, a pocket or hole just pushed in (its size and depth), and an outline just pulled up, as well as a box. One Undo each.\nA shape you've moved or turned since making it is an ordinary shape again, so typing a size can't jump it back to where it was drawn.\nDrawings: the new accessories and the hood's frame parts draw as their real shapes (the swoop sides, the grip scoop, notched dividers, the peg board's holes, ribs and rings) in the cabinet picture, the build sheet and the drawing set.\nA job that was opened a moment too early on versions 0.6.66 to 0.6.70 has its sizes asked again, to be safe.",
-  "pub_date": "2026-12-01T01:02:40.937Z",
+  "version": "0.6.75",
+  "notes": "The hood frame, rebuilt to the shop's spec v1.1\nHood builder: the frame now follows version 1.1 of the shop's hood spec and matches its cut files for the Bell, the Concave and the Reverse bell, at both sheet sizes and both plywood thicknesses, within 0.05\".\nRibs stand on the bottom ring and stop under the top ring, with a 1/4\" tongue into a pocket in each. The rings are plain strips with a pocket for every rib, including the two corner ribs on the 45°, which the CNC can now cut. The ribs no longer reach into the chimney, so the two pieces stay separate.\nThe band skins wrap outside the frame and are dadoed for the ribs and the bottom ring. The chimney's stiles have a tongue at both ends.\nThe chimney base ring's front piece is back in a program; it had been listed to cut by hand.",
+  "pub_date": "2026-12-01T01:17:51.562Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlpSjNGRURaU2ZROUZQTkNDNTUyeTd2eHBzaFdTRFRnOS85TXdGaEQ5bUhmRTFMNS9JaURmb3VhWVc3eHlRam5zOENERlU1dXZOMWZsYzNHekw3Q0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDg2OTU5CWZpbGU6Q2FiaW5ldENBRF8wLjYuNzRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi43NApBY08rSDlUOFlqZ1JjdDJDUlJKVU9UbVVPUmlvUTRWNXJLVlVaalFmc1JEbjNoNVB5M2RiZVd2bjRYZzY4ZmQ3U1h6ZkpYVkVQUXY2QXIwejdnanZCZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.74_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRNNzVEZXdNSFEvdlloRmw1bWh5a0l4MFBEcmhZQW1nRVBCNkdwbDVXTzdqUkxZNHJ0TllsdTRLVXdiRlo3SHFnazVtc3pQV291czFyemU4VU5RWGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDg3ODY5CWZpbGU6Q2FiaW5ldENBRF8wLjYuNzVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi43NQpIak9hS21zNC9wWU03Zmlsc3lISGVZSzlMQ1NENE1uUHVjaVdFVm5Ya3pWYjQ3b1g1aEVidmhKMXp5VVZkWjh0dUt2dXV3NUhLa0RHTVdYUTBrVTJDUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.75_x64-setup.exe"
     }
   }
 }
