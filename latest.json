@@ -1,11 +1,11 @@
 {
-  "version": "0.6.95",
-  "notes": "Drawer boxes built your way: rabbets at the ends, a 1/4\" bottom\nEvery drawer box now starts the way you build them: the front and back in rabbets at the very ends of the sides, and a 1/4\" bottom in a groove 1/2\" up. Pull-outs too. Each is still a setting under Job settings, Drawer boxes and roll-outs.\nThe CNC programs for drawer boxes change with it. Air-cut the first drawer box before cutting material.\nA fix in every program with bored holes: a bored hole's arcs are now written exactly on their center. Before, a few could be off by a hundredth of a millimeter, which the program checks caught on one sheet.",
-  "pub_date": "2026-12-01T21:23:24.063Z",
+  "version": "0.6.96",
+  "notes": "Drawer boxes from your final drawing: full-height back, corner notches\nEvery drawer box's back is now full height like the front, with the bottom in a groove in it.\nThe undermount slide notch is at each back corner: 1/2\" high, reaching 1\" in from the inside of the side.\nThe paper towel drawer's dowel seat is 3-11/16\" above the drawer bottom, and the divider's dado runs the full height of the side, as in your final drawing.",
+  "pub_date": "2026-12-01T23:35:25.084Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDltanN5ejhkQ3lLbG93aWs3aHl5V3RFVWdEL1ZQT0dHaGJ2UkZCZHlTTFU2bXk5VUxWK0tZL3FLdVJNY2QvNjF0amZXNTBac1Q4andLQ1VoZnM3alFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTYwMjAyCWZpbGU6Q2FiaW5ldENBRF8wLjYuOTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi45NQovZEsxNVJIdzk1cWdyZ3o0aFdadUZ3RTE5RGYwTU5TcFF3d3dSUnNMOFYyTGFmSXpwaU8xOGExOVJzZGYvTXBOZXlxd0JTd1NQTTNtc0ZoQ0dxTFVDZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.95_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHg2amFHOTdtaThxc1oxTDBWOU94ajYwTkY5ODRxaXAyT2pDNjlOR0JuRzVLbk5WNFBzZTgvQ3NNd3dwbHBRNFovWnh2cWk2N05EcE1KbUVyenlWY0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTY4MTIyCWZpbGU6Q2FiaW5ldENBRF8wLjYuOTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi45Ngo0MnJ1Y1E0bTRMa3NoaXN4QzVQazY2emxJN0Nnc3JnWjFBUHNCRzdOaUgwVUdNbzV6dE0yU3dQN2FuaFZtYWhpOVdObUpyR0JFcm5aRG1jM0hJV05CZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.96_x64-setup.exe"
     }
   }
 }

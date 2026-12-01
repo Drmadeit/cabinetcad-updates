@@ -1,13 +1,13 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.6.95 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.6.95_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.6.96 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.6.96_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.6.95: Drawer boxes built your way: rabbets at the ends, a 1/4" bottom
+What's new in 0.6.96: Drawer boxes from your final drawing: full-height back, corner notches
 
-- Every drawer box now starts the way you build them: the front and back in rabbets at the very ends of the sides, and a 1/4" bottom in a groove 1/2" up. Pull-outs too. Each is still a setting under Job settings, Drawer boxes and roll-outs.
-- The CNC programs for drawer boxes change with it. Air-cut the first drawer box before cutting material.
-- A fix in every program with bored holes: a bored hole's arcs are now written exactly on their center. Before, a few could be off by a hundredth of a millimeter, which the program checks caught on one sheet.
+- Every drawer box's back is now full height like the front, with the bottom in a groove in it.
+- The undermount slide notch is at each back corner: 1/2" high, reaching 1" in from the inside of the side.
+- The paper towel drawer's dowel seat is 3-11/16" above the drawer bottom, and the divider's dado runs the full height of the side, as in your final drawing.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
