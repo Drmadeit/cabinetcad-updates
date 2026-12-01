@@ -1,11 +1,11 @@
 {
-  "version": "0.6.69",
-  "notes": "The dome gets the shop's own frame, and the three-sided concave hood has its own card\nHood builder: a dome hood is now built like the bell: curved ribs pocketed into a top and a bottom ring, a solid back with its wall cleat cut out of it, a liner frame, band skins and a chimney frame. It was still on the old stand-in framing with evenly spaced ribs.\nThe dome's curve and its band are a best guess, since the shop's drawings show no dome. They're listed on the dome's screen and hold its programs until you say they're right.\nA new card in the hood picker: Concave, three sides. It's the same frame with one concave sweep, and it used to be reachable only by picking Bell and changing the rib curve.\nThe cards for the bell, the concave and the dome now say what the CNC cuts: everything but the skin, which is bent on by hand.",
-  "pub_date": "2026-11-30T23:29:44.342Z",
+  "version": "0.6.70",
+  "notes": "The hood frame follows the shop's spec, and the Reverse Bell is here\nHood builder: the bell, concave and dome frames now follow the shop's own spec and approved cut files. Three front ribs at every size (the center, and a third of the chimney's width either side), two side ribs a side at the spec's two points, three front and two side chimney stiles. The app's own rib spacing rules are gone.\nThe joints are the spec's: every dado and mortise is the plywood plus 0.030\" wide, dados a third of the plywood deep, tongues on the rib tops, the back and the stiles, and five through-mortises in the chimney's base ring.\nA new shape: Reverse bell. A concave flare off the band, a near-upright waist, and a convex shoulder into the chimney. It has its own card, and the three-sided hoods now read Bell, Reverse bell, Concave, Dome. A new bell starts at 42\" wide, 30\" tall, 22\" deep.\nPull it apart now reads as a frame coming apart: ribs move straight out, rings lift and drop whole, the chimney frame stays together.",
+  "pub_date": "2026-12-01T00:02:46.417Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNlUzA3T3NPMHE1U1BtRDZLdUYrZzNlMmVpSEJaaVFpS25JM25CNGNNUG1leXBRTFBvUGdXTFozU2hBSWtIWnlUc2lsc1N2UGhPQ2xpd0xKdWhQYmdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDgxMzgyCWZpbGU6Q2FiaW5ldENBRF8wLjYuNjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi42OQpwWGc1UVRjZmtqdjM5RGtRK0JJVTFUbGRXRE9UbGhlWkZKanFvV21sekx5aC8xQjMwanJBb0lEZDMrdG52aStBNlBDMXJ4bStqQm1aNW9PSStlc3NBdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.69_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDZmeU9RSllrRGMxSmlZSVN4WVpXL0RlZmNGSWQvMUZtQlpsMDhwR3dTOUFxaks2OUpPczNyTUdQZzhPYTFyb1d0Y0NxRVdyTUdGR2hSWGdUaGd2ZWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDgzMzY0CWZpbGU6Q2FiaW5ldENBRF8wLjYuNzBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi43MApiWDN1SUgvVzM4S2VTTUVWbnpuaktoVUJ4a1dmMUEvZ24zaGxBU2FudVlWR1NQTzZ3NjZDMGI4MXdNSlZEM2lPQUZEUG82WDB4d0xVcUh0SU9xM1RBdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.70_x64-setup.exe"
     }
   }
 }
