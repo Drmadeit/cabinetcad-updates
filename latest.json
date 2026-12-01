@@ -1,11 +1,11 @@
 {
-  "version": "0.6.76",
-  "notes": "Hood builder: notes you can scan, and the Depth box fits\nHood builder: the build notes are grouped, with what the CNC doesn't cut first as a short checklist (ease the liner rails, trim the cleat, bend the skin on), then air-cut, the frame, the joints and the cleat.\nThe Width, Height and Depth boxes fit their column at every window size; the Depth box was cut off at the edge. Same in the Drawer builder.\nThe hood's settings are regrouped for the new frame, so none lands under Other, and the ones that are still a guess are listed in the order that matters to a cut.",
-  "pub_date": "2026-12-01T01:53:14.562Z",
+  "version": "0.6.77",
+  "notes": "Part pictures show the joints the way you'd lay them out\nA part's picture now says which face is machined and which way up it goes on the sheet, draws its tongues as part of the piece, and gives the distances you'd want at the bench: how far each pocket or dado is from the end, how long a tongue is.\nHood parts draw as their true shapes: a rib with its curve and its tongues, a ring with a pocket for each rib (the two on the 45° at the corners included), the back with its cleat slot and tongues, a band skin with its dados.\nA trash pull-out's cans show as light outlines in an elevation.",
+  "pub_date": "2026-12-01T02:03:15.590Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHk1ZTdTVGJFT3hmZFR4cDhuQUZabHJaK3FBSnIxTm94MWtxZUd2UEQvMUZqdVcyS0MxN0U4L1hwVEVXMUlzcFg1U282M3RlSC9jakNNeTJwbG9UVWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDg5OTkyCWZpbGU6Q2FiaW5ldENBRF8wLjYuNzZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi43Ngp5Q0xJMHo4SzVYNnExbGRmR25mK2Y4dHVRd0VTQkZBempiUlI0dUh1NTNVa2RsWGord1hUWmk1K09zT042R0w3YXpzR0JnTWpCaURZK0NGc05rUU9DZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.76_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDdoN20zdzcwTWdmMkJyS0N4d2FHcm14S3lGQ29vQkVTTmxPRWptKzBnd0I4eHFCS3k5MzJ1KzhYSm9GYWdSWVM1TnVxVG5ucENmNDJlT1lRTWdlckE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDkwNTkzCWZpbGU6Q2FiaW5ldENBRF8wLjYuNzdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi43NwpsVEIrem9Ra3YzeEtzcWJDVDkxcCszKzErZGI4bGFoY0hPMUE5ZzlhbklRbEk5UFliMTZHOU5zZU9POUcyUnlQWEpwTHN6YjFvRlNad3loTDNGdDBCZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.77_x64-setup.exe"
     }
   }
 }
