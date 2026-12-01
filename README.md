@@ -1,14 +1,11 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.6.70 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.6.70_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.6.71 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.6.71_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.6.70: The hood frame follows the shop's spec, and the Reverse Bell is here
+What's new in 0.6.71: A hood rib's straight band is cut straight
 
-- Hood builder: the bell, concave and dome frames now follow the shop's own spec and approved cut files. Three front ribs at every size (the center, and a third of the chimney's width either side), two side ribs a side at the spec's two points, three front and two side chimney stiles. The app's own rib spacing rules are gone.
-- The joints are the spec's: every dado and mortise is the plywood plus 0.030" wide, dados a third of the plywood deep, tongues on the rib tops, the back and the stiles, and five through-mortises in the chimney's base ring.
-- A new shape: Reverse bell. A concave flare off the band, a near-upright waist, and a convex shoulder into the chimney. It has its own card, and the three-sided hoods now read Bell, Reverse bell, Concave, Dome. A new bell starts at 42" wide, 30" tall, 22" deep.
-- Pull it apart now reads as a frame coming apart: ribs move straight out, rings lift and drop whole, the chimney frame stays together.
+- Hood builder: on some sizes a rib's 4" straight band was cut very slightly bowed, because the band and the curve above it were being fitted as one arc. On a tall narrow Reverse bell (30" wide, 48" tall) the bow was 3/16" and the rib hung off its blank. The band is now always a straight line, at every size and on every curve.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
