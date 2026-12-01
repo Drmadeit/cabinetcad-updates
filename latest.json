@@ -1,11 +1,11 @@
 {
-  "version": "0.6.81",
-  "notes": "Sketchpad: a view cube, and holding a direction while you measure\nSketchpad on a computer has a view cube in the top right corner, marked Top, Bottom, Front, Back, Left and Right. It turns as the view turns. Drag it to turn the view; click a side and the view glides to look straight at it, with what's picked (or everything) centered and fitted. The dot beside it goes back to the starting view.\nWhile pulling the tape, a line or a move: an arrow key holds it to an axis (right arrow red, left arrow green, up arrow blue; the same key again lets go).\nHold Shift over a corner or point somewhere else and the pull stops where it's square to that point, with a dashed line and a square mark showing where they meet.\nHold Shift with nothing under the cursor and the pull snaps to angle steps: every 15°, and 22.5°. The steps are a setting.",
-  "pub_date": "2026-12-01T15:32:20.030Z",
+  "version": "0.6.82",
+  "notes": "One bar to get around on a phone\nOn a phone, every screen now has the same bar across the top: Back, Search, Home, Undo, Redo and a menu. They're always in the same places; one that doesn't apply goes dim and never moves.\nBack goes up one level: from a Sketchpad model to your models, from there Home; from any page of a job, Home. Home goes straight Home from anywhere. The phone's own back swipe does the same as Back.\nThe menu (the three dots) is the menu for the screen you're on, with everything that was under File, Edit, View and Help in a second part that's the same everywhere.\nA job's pages are tabs under the bar. In Sketchpad the tools get the whole row, about twice as many showing, and the Done button is gone because Back does that.\nSketchpad's lobby has Arrange tools, to put the tools in the order you want on that phone, and the walkthrough: off unless you tick Show the walkthrough or tap Walkthrough: make a side table.",
+  "pub_date": "2026-12-01T15:47:08.616Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCswZnJzME0zdWduNmhxOFNMb1BJK1JkcnRUN3NOdTFvT1doWUJtUW1oMXhlVlQybUErejZBRTZWM2lzMlN1a1g3eUt6SVJBclNSVXluK2xiTGFCZHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM5MTM3CWZpbGU6Q2FiaW5ldENBRF8wLjYuODFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi44MQpqTmJyWklkMXNmTEN2Q25BMENDSVVsQWxTek5hSjlKdmNYQUVkaFpvNGIyYkorUVJvNHFCNnRNSVVKSWtBakROL2NGYjYxWFowRHpTQ2sxMTVWZHNBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.81_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJPczRLelNTN1pVYjNsbWtaVTN3ME1UU2pSTTE4d0lJQjRjcGNQdHdla3JSRXY4Y25waE1PVDhTNjBmNlZTODhiU3drYzJXaHVqS2gvODBQa3VENkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQwMDI2CWZpbGU6Q2FiaW5ldENBRF8wLjYuODJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi44MgpCdXVoclFGR2hFaHIrdFVkS0lSSlVKbzhqY3BKRndyazdYSUcrSWljU1Z0OUp1TUFETnFVQStsMnRidHVUWllwc1JXblN4SVNKSWd5Y2ZIcDZsbStDUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.82_x64-setup.exe"
     }
   }
 }

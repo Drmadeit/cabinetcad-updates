@@ -1,14 +1,15 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.6.81 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.6.81_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.6.82 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.6.82_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.6.81: Sketchpad: a view cube, and holding a direction while you measure
+What's new in 0.6.82: One bar to get around on a phone
 
-- Sketchpad on a computer has a view cube in the top right corner, marked Top, Bottom, Front, Back, Left and Right. It turns as the view turns. Drag it to turn the view; click a side and the view glides to look straight at it, with what's picked (or everything) centered and fitted. The dot beside it goes back to the starting view.
-- While pulling the tape, a line or a move: an arrow key holds it to an axis (right arrow red, left arrow green, up arrow blue; the same key again lets go).
-- Hold Shift over a corner or point somewhere else and the pull stops where it's square to that point, with a dashed line and a square mark showing where they meet.
-- Hold Shift with nothing under the cursor and the pull snaps to angle steps: every 15°, and 22.5°. The steps are a setting.
+- On a phone, every screen now has the same bar across the top: Back, Search, Home, Undo, Redo and a menu. They're always in the same places; one that doesn't apply goes dim and never moves.
+- Back goes up one level: from a Sketchpad model to your models, from there Home; from any page of a job, Home. Home goes straight Home from anywhere. The phone's own back swipe does the same as Back.
+- The menu (the three dots) is the menu for the screen you're on, with everything that was under File, Edit, View and Help in a second part that's the same everywhere.
+- A job's pages are tabs under the bar. In Sketchpad the tools get the whole row, about twice as many showing, and the Done button is gone because Back does that.
+- Sketchpad's lobby has Arrange tools, to put the tools in the order you want on that phone, and the walkthrough: off unless you tick Show the walkthrough or tap Walkthrough: make a side table.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
