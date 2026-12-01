@@ -1,11 +1,11 @@
 {
-  "version": "0.6.72",
-  "notes": "Two safety fixes from the review\nA job can no longer be opened before all of CabinetCAD has loaded. Since the faster start, scanning a part's label on a phone could open its job a moment too early: the job's undo history was lost, and for a job that came from another device, a size confirmed over there was not asked for again here. Every way of opening a job now waits, and the program refuses outright to read a job early.\nHood builder: a short chimney (about 8-1/2\" or less, as under a low ceiling) put its wall cleat into the cap ring. The cleat now drops to stay under the ring, is cut down only if it has to be, and is left out with the reason when the chimney is too short for one.",
-  "pub_date": "2026-12-01T00:36:50.098Z",
+  "version": "0.6.73",
+  "notes": "The hood's picture gets the room, and accessories are picked from pictures\nHood builder: the 3D picture is now the page. It fills the right side and most of the window, with Pull it apart right under it; the notes moved below. The hood's shape is one line at the top with Change shape…, in place of a second set of shape cards for a hood you'd just picked.\nHood builder: the numbers that are still a guess are listed together with a That's right button on each.\nAdd accessory is now a picker with a picture of each one, grouped by where it goes: in a drawer, behind the door, on the door, wall cabinets. One that can't go in this cabinet stays visible and says why.\nThe hood picker groups its nine shapes into families. Home's lines at the top are one calm strip, and the Windows download sits near the top with a Not now.\nA cabinet's parameters show only the folders for what that cabinet has. Settings that are still a guess say so. Edit › Hardware shows hinges and slides as cards.\nDrawer builder: slides are cards showing maker, model and whether each is checked; the two builders now share one layout.",
+  "pub_date": "2026-12-01T00:49:05.701Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHl2Q2tzU2NrL2x0QldjNXJ3bUQzdHg4YW5QYU5PZUh2dmVjMlB4K3ZkelRicEFCbEdPK0QzNEx1dTNGSE1hN3Y0cWx2REhSelpZdnI1Z0JUTU1MMEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDg1NDA3CWZpbGU6Q2FiaW5ldENBRF8wLjYuNzJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi43Mgo1bXE0KytwNUdzalFhcFFwR2NHWUtYRzB6RVNHMG5WOG1MeGVyaTdFZlBaQ1NIZ1RuMndCSTFleUVwcXh3UnB2V0NjdFA0b0RqdmZQcllGT1BRN2VDdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.72_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDU3VjdiM3BKOURCWXo2Y2xvOHY3enlGbjR5R2xQcUVDNjVuS0gyRUtPczEwaWxnYWRIOG8zZmVHM0QyUURWLzRMV2V5Tkl4YVFBajFEbndZSkZiZVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDg2MTQ0CWZpbGU6Q2FiaW5ldENBRF8wLjYuNzNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi43MwoxbFhETHprdUlkWUJldkhUWGc0Q1NiNzdXd2FtR2FYK0RzYlF5NkExaXJWQTdwVC9heGNsRlhTaVFWaFp6cVJHYml5bDNTYUhNc2dmeTY5WFhhbzdCZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.73_x64-setup.exe"
     }
   }
 }
