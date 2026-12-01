@@ -1,11 +1,11 @@
 {
-  "version": "0.6.91",
-  "notes": "The drawer box picture looks down into the box\nIn the Drawer box builder, the picture now starts from above the front, looking down into the box, so you see what's in it. Before, the drawer front hid the paper towel drawer's holder plates and dowel.\nWhat's put in the box (holder plates, divider, dowel) is a warmer wood color than the box, so it stands out.",
-  "pub_date": "2026-12-01T19:46:49.375Z",
+  "version": "0.6.92",
+  "notes": "On a phone: touch the piece to spin it, anything else scrolls; bigger menu words\nIn the Drawer box builder on a phone: a finger that lands on the piece turns it. A finger on empty space scrolls the page. The lane down each side of the picture always scrolls, so there's always somewhere to scroll from.\nThe phone's menu (the three dots) has much bigger words in the same rows.\nThe paper towel drawer's dowel is drawn round, as it's built.",
+  "pub_date": "2026-12-01T20:09:43.240Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDlRRmNVM01NQk13UGFNOWpvZm9Ma25rYTdxcm5vbkFTQThJc2NGaktUZ3dYZTJrSkxXWllYb1QvZzJTK2VtMjZCMmc2WHpzMTlxcjlSMHBGUkFEcXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTU0NDA3CWZpbGU6Q2FiaW5ldENBRF8wLjYuOTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi45MQpmbm5kOEwxMURlclJMRUx0YjY5aXpSbW5jVUNFYmtUaVhsMXI5T3l5UlJKTWFOcVVJSEMwd3VIa0MwMi9SSk9Vb1I5MjZsZUtzNnhLQ3NtV09jTVNCUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.91_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtWUWd6U0hpd0VoVzFiYzdvVDZqV1M3aVNzWll3NVg3QVY2azQxQ01HcWxMVElDTGZySml1aUgrZFdHYjRib1JLellYbis3cU04a1U1OVFYeklqS3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTU1NzgxCWZpbGU6Q2FiaW5ldENBRF8wLjYuOTJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi45MgowV1haNi8vTTVUOTVKb2d3WGVHSG5OaE1TY0U4aURydURwQjlneUYzbTh2UWRCTC9qZGU5V2tWSStwVzNrY0Y4S3BIMTMrZVRVUWZuUmovNVh5ZlJCZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.92_x64-setup.exe"
     }
   }
 }
