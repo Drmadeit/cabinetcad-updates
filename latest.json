@@ -1,11 +1,11 @@
 {
-  "version": "0.6.93",
-  "notes": "The cuts are drawn on the parts in the 3D picture\nThe cabinet picture and the builders' pictures now show every dado, rabbet, groove, slot and hole on the face it's cut in. Before, the boards were drawn as plain boxes.\nSo a drawer side shows its dados for the front, back and bottom, and a paper towel drawer shows its hook slots or its divider's dado, with the dowel resting where the hook is.\nHover a cut to see its name.",
-  "pub_date": "2026-12-01T20:27:10.578Z",
+  "version": "0.6.94",
+  "notes": "Cards are the buttons; the phone's Drawer box builder gets its top back\nAccessories: every card is the button. Tap one and it makes it; the Make one button is gone, and about twice as many cards fit on a screen.\nA card for something that goes behind or on a door (a trash pull-out, a spice rack) now starts a cabinet with it in it. Before, those cards did nothing.\nOn a phone, the Drawer box builder's top row is the opening's width, the box's depth, Cut list and Nest, one row tall.",
+  "pub_date": "2026-12-01T20:42:51.694Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHo2OUxaaGJrWTVGR1kyR0dDVWVYSEhUZlJvd2w1ejRuQ3pUNkZyNE9WTFBJUjBiakNnMUhzZUpQZTJMZzZsMlRxck9iYm9vNE50dWFzL0NBTWhPa1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTU2ODI4CWZpbGU6Q2FiaW5ldENBRF8wLjYuOTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi45MwpES2FPMGxwdWVmYms1d0VCUkFoWDhYdjBOWlpVWWpWbXY0MUFEOEpoQlhyQnNmMks0TEFVV09xUy9WZzMrWnYxR05zWFNOK3FLVjNVNXhPMzkrOGpDZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.93_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDlYN1h0Z2wybzZuMldtWTQ3Rit2TDk3aDJKOGJHQi9xMUlrZUw4amZWRGR6aXpwOEltVStIalpqeVhEQlJKSk90Y25PbGxHOXJuTkZMZmtOUTRkV2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTU3NzY5CWZpbGU6Q2FiaW5ldENBRF8wLjYuOTRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi45NApONVFESFQ5ZGVmSURkTlZLc1luYTdpWmc4QWlQdG1yQzZyR0UrSWtHVFNjK2RzVlBnNDMxNEd4dE9aZG5xekdTL200eVBBTDhpTW42Ym92MVFDallDUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.94_x64-setup.exe"
     }
   }
 }
