@@ -1,11 +1,11 @@
 {
-  "version": "0.7.0",
-  "notes": "Real 3D in the Drawer box and Hood builders\nThe Drawer box builder shows the box in real 3D: solid wood, lit, with every rabbet, groove, notch and hole cut in, the way it will be built.\nAn Explode slider pulls it apart; Reset view puts the camera back. Right drag turns it, the wheel button moves it, the wheel zooms, click a part to see its name.\nOn a phone, a finger on the box turns it and anywhere else scrolls the page.\nThe Hood builder has it too, with a 3D / Drawing switch over the picture (the drawing keeps its looks and the sizes you click to change). On your standard hood you can see the ribs' pockets in the rings and the notches in the shelves.",
-  "pub_date": "2026-12-02T05:33:05.599Z",
+  "version": "0.7.1",
+  "notes": "Get your doors and drawers cut by Raleigh Cabinets\nNew: File › Get doors and drawers cut (CNC quote), also in search. It takes the job's one-piece MDF doors and drawer fronts and its plywood drawer boxes, counts the sheets they nest on, and writes up a quote request.\nAdd your name, phone and anything else (profile, finish, when you need it), then email it, copy it, or save it.\nThe price comes from Raleigh Cabinets when they get your request.",
+  "pub_date": "2026-12-02T13:33:45.304Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDlWSWZyZldyUjN3SFJZRm5abGdJVDRPZ09PYkh1cmJMN256Mk9iYVdjRnRtUjB4UmwyV0xYeTE3R3JvWVh5RXA5OEIxTExaUFlOT1U3ZStjY0hlWlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTg5NTgzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43LjAKakdDdDhGVGlkZ0kxUTdQeDVRVVR6NytnTjlBOGZSdFNraFFqMXlYZXhPL2p0YkFiY2RtSVZHNHAvS0NMSFVyZHZkYXlHTUFEcjJtOHhldy84WVBoQkE9PQo=",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDkrcTVubXAwSTJYcmVYd1ZZZzJkcjlYTGI4YmNxclMxdm5CVUhuY3RpQlF0amtmWXJIMmEraFVXeHRjbkpHV3QyM3V2UHpUSFN4K2MyM2V1ejlZL2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE4NDIyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43LjEKUGhraVdKb1E1ZjYzTlJHRWtHNWhPKzB1VEVwdzFqamlBd1AzOGo1V1lvQU5DZU5ERmdFYWxnZkRSS3pYc1pVMm5Xd2ZYaDh6MEJIMGNMbm9pb3ZTQVE9PQo=",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.1_x64-setup.exe"
     }
   }
 }
