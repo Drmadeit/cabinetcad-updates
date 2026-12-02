@@ -1,15 +1,14 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.6.99 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.6.99_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.7.0 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.0_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.6.99: Your standard hood; the paper towel drawer at 6-3/4"
+What's new in 0.7.0: Real 3D in the Drawer box and Hood builders
 
-- Every curved hood (bell, concave, reverse bell, dome) is now built your standard way: a 6" box with the bottom 3/4" up and the liner frame on it, a full back with the wall cleat cut out right above the box, U-shaped rings and shelves, ribs tongued into the rings and notched into the shelves, and two layers of 3/8" bending ply.
-- At 36" x 30" x 20-3/4" it comes out as you drew it. On other sizes ribs stay no more than 9" apart and shelves no more than 8": those two are marked to check before cutting.
-- The old ribs-and-rings frame is still there under Hood framing.
-- A paper towel drawer made from Accessories is 6-3/4" tall, as you drew it, not rounded down to 6". It's a setting.
-- Sketchpad's Bring in a file now opens .dae files (3D model files): each group comes in as its own piece.
+- The Drawer box builder shows the box in real 3D: solid wood, lit, with every rabbet, groove, notch and hole cut in, the way it will be built.
+- An Explode slider pulls it apart; Reset view puts the camera back. Right drag turns it, the wheel button moves it, the wheel zooms, click a part to see its name.
+- On a phone, a finger on the box turns it and anywhere else scrolls the page.
+- The Hood builder has it too, with a 3D / Drawing switch over the picture (the drawing keeps its looks and the sizes you click to change). On your standard hood you can see the ribs' pockets in the rings and the notches in the shelves.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
