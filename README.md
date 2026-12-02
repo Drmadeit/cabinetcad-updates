@@ -1,11 +1,12 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.7.3 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.3_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.7.4 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.4_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.7.3: Marked Beta
+What's new in 0.7.4: Sign in on Home; new ballpark rates
 
-- A small "Beta" sits by the job's name on every screen and on Home's version line: CabinetCAD is an early version, not ready for production work yet. Hold your pointer on it for what that means.
+- Sign in is on Home now, right under Your jobs, on any phone or computer that isn't signed in yet. (It was only at the bottom of the menu.)
+- The ballpark's starting rates went up: Good and Better by 15%, Best by 20%. They're still starting rates: set your own in the ballpark window.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.

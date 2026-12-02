@@ -1,11 +1,11 @@
 {
-  "version": "0.7.3",
-  "notes": "Marked Beta\nA small \"Beta\" sits by the job's name on every screen and on Home's version line: CabinetCAD is an early version, not ready for production work yet. Hold your pointer on it for what that means.",
-  "pub_date": "2026-12-02T16:19:50.275Z",
+  "version": "0.7.4",
+  "notes": "Sign in on Home; new ballpark rates\nSign in is on Home now, right under Your jobs, on any phone or computer that isn't signed in yet. (It was only at the bottom of the menu.)\nThe ballpark's starting rates went up: Good and Better by 15%, Best by 20%. They're still starting rates: set your own in the ballpark window.",
+  "pub_date": "2026-12-02T16:39:22.364Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHp3Rm8rV1UrN0lxbVdjWnNXT0FSNVhxc05NUGMwN3B0dkt4R3M1ejZaakF6K2V6dW1Dczd5Z0JzaEhKcEpIem95bHB3dGY3MVNpenVtVlJtQ09jV3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI4Mzg4CWZpbGU6Q2FiaW5ldENBRF8wLjcuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC43LjMKeXFLUFYxUlFYdU5HUVI2eWpYL2NLSkQ1WFlwdi9xSWp5dlRGdEJHZ2FhaE9PMEdEbnJpRE1tOWw2TVZDbUFDTnR5UjlQY2pWUGhzQ1NsNndtbE9PQmc9PQo=",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdTYzBPLzVqVWJ5Ylg5RWRBOXpHd3pxcGJqT2x0dE5vUloyRzEwaEVSMEpMQjFnNmg1SUV3dTd5cmRnSStHTXJXdWVuRk90Tkc5TVh0RmdBWU5hNmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI5NTYwCWZpbGU6Q2FiaW5ldENBRF8wLjcuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43LjQKQU1IRFR6NE9WZWJiMVJzS0ErZmZVMFpzTXhXVGhpa3A3K3lIbnM3M3AybUZRaTMyZDFpQ0lvQzh1a0k2YXBTSkd0MTNKRk13T2tLYXVlV21MK0hhQlE9PQo=",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.4_x64-setup.exe"
     }
   }
 }
