@@ -1,11 +1,11 @@
 {
-  "version": "0.7.8",
-  "notes": "A cabinet in real 3D\nDesign's Cabinet view has a Drawing / 3D switch over the picture. 3D shows the cabinet as solid wood with every dado, rabbet, groove and hole cut in it, with an Explode slider and Reset view. It starts on the drawing, as before.",
-  "pub_date": "2026-12-02T17:57:55.573Z",
+  "version": "0.7.9",
+  "notes": "Phone 3D scrolls right; the admin's numbers\nOn a phone, only a finger on the piece turns a 3D model; anywhere else scrolls the page, and the strip down each side always scrolls.\nFor the community's admin: a Stats page in the Community. Shops active and new today, this week and this month; copies of CabinetCAD opened by how they're used (desktop app, web on a computer, phone, tablet, installed on a phone); the versions in use; the last 30 days. Counts only, nobody's name and nothing anyone made.\nTo count, each copy says \"open today\" once a day with only how it's used and its version: no name, no account, no id.",
+  "pub_date": "2026-12-02T18:07:37.896Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhUYUlXWWNGUVRBWjVLUjlGMVY0bzRFMHQwSEpPcTlVYVJac0V6YlRVMGhkN2Z2YkY2ek1mOG5VVERoOG40M25pS3diZitPbVNCWko4U0RTb1UrV0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjM0MjcyCWZpbGU6Q2FiaW5ldENBRF8wLjcuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43LjgKeklOZmtVci9RRHJTSXlzYkRjSzN6YjQ1b1FOeFVDM1Q2NURXMFBKcEYxbngwbG1VV0ZGZ3dJQzdrbGltSU04S05ubUxiNlNEWDd6Uk11ckhuMHR5Qnc9PQo=",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.8_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHp2VmQ0UWxxTC9UUkFBam1vUzF3V29NMWd4MGpoemZKa1JrWW52c0NaTkRxZUdWcnI0U0FiRzVjUmw5ZmROTnY0bXpUbFZhZm1WK29jNHdJbHlMb1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjM0ODU1CWZpbGU6Q2FiaW5ldENBRF8wLjcuOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43LjkKclZlMWtrbXBYbzdtVW51VDlRbCsycmxpNEs4QnRzeTNwRjN2SjcwOFFvL3UwaFNqaUlsNDBXd1JDNGszNkhOUDFzUUxSOStrU0ZDLzZSWW9qTVAvQ1E9PQo=",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.9_x64-setup.exe"
     }
   }
 }
