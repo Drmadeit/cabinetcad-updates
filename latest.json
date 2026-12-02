@@ -1,11 +1,11 @@
 {
-  "version": "0.7.7",
-  "notes": "Fixes from a full walk-through\nCtrl+K and type right away: every letter lands in the search box (the first few could get lost).\nA ready-made room (the Practice job, the samples, a room picked to start a job) comes with each fridge's wiggle room fillers fitted and the toe ladders made to match, so it opens without warnings. One Undo takes the whole room back.\nIn the Hood builder's 3D view, pulling the hood all the way apart keeps every piece in the picture.\nHelp › Sketchpad: make a side table starts on a new, empty model instead of inside the open job.\nThe two-tier cutlery tray and the peg board for dishes, made from Accessories, come in a drawer box deep enough for them (8\"), so the insert is actually in it.\nOn a cabinet's card, \"+ Sink in this cabinet\" and \"Mark as bought\" no longer run together.",
-  "pub_date": "2026-12-02T17:37:43.053Z",
+  "version": "0.7.8",
+  "notes": "A cabinet in real 3D\nDesign's Cabinet view has a Drawing / 3D switch over the picture. 3D shows the cabinet as solid wood with every dado, rabbet, groove and hole cut in it, with an Explode slider and Reset view. It starts on the drawing, as before.",
+  "pub_date": "2026-12-02T17:57:55.573Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNhRURwbTRpT2lRUWhOSFF3cDBkUFBTZ3cycllBQ0IzbzBJbGlCNUtld1hGV0t5S056RFBGOTBKcGdZc05qSXZVK1RmTFprZUp5d3BnYVlnSU1BWncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjMzMDU5CWZpbGU6Q2FiaW5ldENBRF8wLjcuN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC43LjcKTnptZW1HcHlKdzBPd3FTQ21vZlpCeU1WT3hNQlo3Q1h0QXZ5SGJsemRLb004Q0tPYXlhbWt1UzlQUThNcUNWTkh1UHgyOWMyZFY2K01vWnc2bTZxRGc9PQo=",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhUYUlXWWNGUVRBWjVLUjlGMVY0bzRFMHQwSEpPcTlVYVJac0V6YlRVMGhkN2Z2YkY2ek1mOG5VVERoOG40M25pS3diZitPbVNCWko4U0RTb1UrV0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjM0MjcyCWZpbGU6Q2FiaW5ldENBRF8wLjcuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43LjgKeklOZmtVci9RRHJTSXlzYkRjSzN6YjQ1b1FOeFVDM1Q2NURXMFBKcEYxbngwbG1VV0ZGZ3dJQzdrbGltSU04S05ubUxiNlNEWDd6Uk11ckhuMHR5Qnc9PQo=",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.8_x64-setup.exe"
     }
   }
 }
