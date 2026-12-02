@@ -1,11 +1,11 @@
 {
-  "version": "0.6.98",
-  "notes": "One paper towel drawer, a 7/8\" slot, no drawn grain, no dot on CNC\nThere's one paper towel drawer now, yours with the slotted plates. The hook-slot one from the old prototype file is gone.\nIts dowel slot is 7/8\": 1/16\" of room each side of the 3/4\" dowel, as you cut it. The note only shows past 1/16\" a side.\nThe cabinet picture has no drawn grain lines any more: plain shaded wood.\nThe CNC button has no warning dot. What's holding a program is on the CNC page when you open it.",
-  "pub_date": "2026-12-02T00:40:00.776Z",
+  "version": "0.6.99",
+  "notes": "Your standard hood; the paper towel drawer at 6-3/4\"\nEvery curved hood (bell, concave, reverse bell, dome) is now built your standard way: a 6\" box with the bottom 3/4\" up and the liner frame on it, a full back with the wall cleat cut out right above the box, U-shaped rings and shelves, ribs tongued into the rings and notched into the shelves, and two layers of 3/8\" bending ply.\nAt 36\" x 30\" x 20-3/4\" it comes out as you drew it. On other sizes ribs stay no more than 9\" apart and shelves no more than 8\": those two are marked to check before cutting.\nThe old ribs-and-rings frame is still there under Hood framing.\nA paper towel drawer made from Accessories is 6-3/4\" tall, as you drew it, not rounded down to 6\". It's a setting.\nSketchpad's Bring in a file now opens .dae files (3D model files): each group comes in as its own piece.",
+  "pub_date": "2026-12-02T04:39:50.597Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHg5bUJjL2RyR1NFYlZWY2Q0THBobTUvV2hmdjdWSjBZZ0NpQi9TajFlazN4aVF4bFkvNW8vK0xRWEcwb3ZzVm1QcHl0TnFSVWY3Q2ZsQUZLYk1qTVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTcxOTk5CWZpbGU6Q2FiaW5ldENBRF8wLjYuOThfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi45OApkY1FYZWxNZGJrQmg1L3dIMm52Ykg1Ly8wYUhxVFJKVVQ2cXdhL0Y1UmJNVjQ0NC9lS0oyMEdBUnpTYWxzS3BVeHBxQXpyaitxbTVlYzdBZGJIdVBCZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.98_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHgyaWlWcW1DQlgrRU5iRUZWdE1yaXNTTVRBNDIwcE5rT0NtbmI3aXdLVXZ1d1czSkU3TWs5d0pSNFNmMGR3M3U4a3NYQmdaVDBKOTRXcVdSM05pZGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTg2Mzg4CWZpbGU6Q2FiaW5ldENBRF8wLjYuOTlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi45OQpYUlRrQ2gvYytLc1oza0hnR0NGdWR2RlVDRUw0eGlxYS9XRGREQjR1TDBvamx3VHhFbmZJd0VhOUE1WlFiVDRlRkV3MXRXblZXUVJISmtjUFlhUTZDUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.99_x64-setup.exe"
     }
   }
 }
