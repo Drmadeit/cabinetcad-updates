@@ -1,11 +1,11 @@
 {
-  "version": "0.6.97",
-  "notes": "Paper towel drawer: the slot's slop, said plainly\nIf the dowel slot is set more than 1/16\" wider than the 3/4\" dowel, the paper towel drawer says: More than 1/16\" isn't necessary. We've tested it.\nThe roll is checked where the dowel really rests, a little below the seat's middle when the slot has slop, so a roll that would touch the drawer bottom is still caught.",
-  "pub_date": "2026-12-02T00:00:22.062Z",
+  "version": "0.6.98",
+  "notes": "One paper towel drawer, a 7/8\" slot, no drawn grain, no dot on CNC\nThere's one paper towel drawer now, yours with the slotted plates. The hook-slot one from the old prototype file is gone.\nIts dowel slot is 7/8\": 1/16\" of room each side of the 3/4\" dowel, as you cut it. The note only shows past 1/16\" a side.\nThe cabinet picture has no drawn grain lines any more: plain shaded wood.\nThe CNC button has no warning dot. What's holding a program is on the CNC page when you open it.",
+  "pub_date": "2026-12-02T00:40:00.776Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHpSb2FiajJVek9EUlNzOTRENEF0L0p1eTFiQlBTaDRhbFM2Qjl3WTluTnoraHc3K2Q4L2wwUVBXVVdnZk1DTkhURFZZZEFzNG80M3VIZG9DRCtuRGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTY5NjIwCWZpbGU6Q2FiaW5ldENBRF8wLjYuOTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi45NwpJREREYzVST0l0Qldzd3hmc2ZsM28rYnpPQUptOXhHRCtoTDRMWit2T20yMllQejdKZEFqSlVWS3NtUzlpK2V3N0djZ0hueXNDdjFlR2VxQ2JzSVBCZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.97_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHg5bUJjL2RyR1NFYlZWY2Q0THBobTUvV2hmdjdWSjBZZ0NpQi9TajFlazN4aVF4bFkvNW8vK0xRWEcwb3ZzVm1QcHl0TnFSVWY3Q2ZsQUZLYk1qTVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTcxOTk5CWZpbGU6Q2FiaW5ldENBRF8wLjYuOThfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi45OApkY1FYZWxNZGJrQmg1L3dIMm52Ykg1Ly8wYUhxVFJKVVQ2cXdhL0Y1UmJNVjQ0NC9lS0oyMEdBUnpTYWxzS3BVeHBxQXpyaitxbTVlYzdBZGJIdVBCZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.98_x64-setup.exe"
     }
   }
 }
