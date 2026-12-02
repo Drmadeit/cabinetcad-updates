@@ -1,11 +1,11 @@
 {
-  "version": "0.7.2",
-  "notes": "DXF from the builders; CNC programs by unlock code\nThe Drawer box builder and the Hood builder each have a DXF button: every part as a full-size DXF drawing with a parts list, in one zip, for programming on your own software.\nThe CNC page is open to look around: the nest, the sheet maps, the checks and the part outlines all work. Saving programs is open to approved shops for now: type your unlock code on the CNC page, once on each computer or phone.\nWant it cut now? File › Get doors and drawers cut sends your doors and drawers to Raleigh Cabinets for a quote.",
-  "pub_date": "2026-12-02T13:54:09.951Z",
+  "version": "0.7.3",
+  "notes": "Marked Beta\nA small \"Beta\" sits by the job's name on every screen and on Home's version line: CabinetCAD is an early version, not ready for production work yet. Hold your pointer on it for what that means.",
+  "pub_date": "2026-12-02T16:19:50.275Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHpjWUY3bjZZT1BrQmNjVGFOU2k4Z1U4eWlEYnlaVHdQd3BGYUN1RDdjVUtkdldmS01MZEJKQlpQRDV6Zm5PTWpnWWc2Y2xyY0tTMktOaXkxVU9aL0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE5NjQ3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43LjIKYlNKTXFncXFSU0JqSkFYb3J1NjJzR09tZGtFYmhvV0FnQitxbGVlL0RuUnVYeXlIRnozT0puOVAwSG9FcXBFMENJZlFMZnRvY0dxYS9HNkRPNFhSRFE9PQo=",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHp3Rm8rV1UrN0lxbVdjWnNXT0FSNVhxc05NUGMwN3B0dkt4R3M1ejZaakF6K2V6dW1Dczd5Z0JzaEhKcEpIem95bHB3dGY3MVNpenVtVlJtQ09jV3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI4Mzg4CWZpbGU6Q2FiaW5ldENBRF8wLjcuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC43LjMKeXFLUFYxUlFYdU5HUVI2eWpYL2NLSkQ1WFlwdi9xSWp5dlRGdEJHZ2FhaE9PMEdEbnJpRE1tOWw2TVZDbUFDTnR5UjlQY2pWUGhzQ1NsNndtbE9PQmc9PQo=",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.3_x64-setup.exe"
     }
   }
 }
