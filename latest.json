@@ -1,11 +1,11 @@
 {
-  "version": "0.6.96",
-  "notes": "Drawer boxes from your final drawing: full-height back, corner notches\nEvery drawer box's back is now full height like the front, with the bottom in a groove in it.\nThe undermount slide notch is at each back corner: 1/2\" high, reaching 1\" in from the inside of the side.\nThe paper towel drawer's dowel seat is 3-11/16\" above the drawer bottom, and the divider's dado runs the full height of the side, as in your final drawing.",
-  "pub_date": "2026-12-01T23:35:25.084Z",
+  "version": "0.6.97",
+  "notes": "Paper towel drawer: the slot's slop, said plainly\nIf the dowel slot is set more than 1/16\" wider than the 3/4\" dowel, the paper towel drawer says: More than 1/16\" isn't necessary. We've tested it.\nThe roll is checked where the dowel really rests, a little below the seat's middle when the slot has slop, so a roll that would touch the drawer bottom is still caught.",
+  "pub_date": "2026-12-02T00:00:22.062Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHg2amFHOTdtaThxc1oxTDBWOU94ajYwTkY5ODRxaXAyT2pDNjlOR0JuRzVLbk5WNFBzZTgvQ3NNd3dwbHBRNFovWnh2cWk2N05EcE1KbUVyenlWY0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTY4MTIyCWZpbGU6Q2FiaW5ldENBRF8wLjYuOTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi45Ngo0MnJ1Y1E0bTRMa3NoaXN4QzVQazY2emxJN0Nnc3JnWjFBUHNCRzdOaUgwVUdNbzV6dE0yU3dQN2FuaFZtYWhpOVdObUpyR0JFcm5aRG1jM0hJV05CZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.96_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHpSb2FiajJVek9EUlNzOTRENEF0L0p1eTFiQlBTaDRhbFM2Qjl3WTluTnoraHc3K2Q4L2wwUVBXVVdnZk1DTkhURFZZZEFzNG80M3VIZG9DRCtuRGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTY5NjIwCWZpbGU6Q2FiaW5ldENBRF8wLjYuOTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi45NwpJREREYzVST0l0Qldzd3hmc2ZsM28rYnpPQUptOXhHRCtoTDRMWit2T20yMllQejdKZEFqSlVWS3NtUzlpK2V3N0djZ0hueXNDdjFlR2VxQ2JzSVBCZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.6.97_x64-setup.exe"
     }
   }
 }

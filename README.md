@@ -1,13 +1,12 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.6.96 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.6.96_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.6.97 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.6.97_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.6.96: Drawer boxes from your final drawing: full-height back, corner notches
+What's new in 0.6.97: Paper towel drawer: the slot's slop, said plainly
 
-- Every drawer box's back is now full height like the front, with the bottom in a groove in it.
-- The undermount slide notch is at each back corner: 1/2" high, reaching 1" in from the inside of the side.
-- The paper towel drawer's dowel seat is 3-11/16" above the drawer bottom, and the divider's dado runs the full height of the side, as in your final drawing.
+- If the dowel slot is set more than 1/16" wider than the 3/4" dowel, the paper towel drawer says: More than 1/16" isn't necessary. We've tested it.
+- The roll is checked where the dowel really rests, a little below the seat's middle when the slot has slop, so a roll that would touch the drawer bottom is still caught.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
