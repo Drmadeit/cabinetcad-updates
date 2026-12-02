@@ -1,11 +1,11 @@
 {
-  "version": "0.7.6",
-  "notes": "Door and drawer order spreadsheet\nNew: File › Door and drawer order (spreadsheet), also in search. One row per size of door, drawer front and drawer box, like sizes added up: quantity, width, height (and depth for boxes) in fractions and in millimeters, style, material, hinge side, whether the hinge cups are bored, and which cabinets they're for.\nIt opens in any spreadsheet, and door shops' order pages can take it in, or you can send it with your order.",
-  "pub_date": "2026-12-02T17:16:00.749Z",
+  "version": "0.7.7",
+  "notes": "Fixes from a full walk-through\nCtrl+K and type right away: every letter lands in the search box (the first few could get lost).\nA ready-made room (the Practice job, the samples, a room picked to start a job) comes with each fridge's wiggle room fillers fitted and the toe ladders made to match, so it opens without warnings. One Undo takes the whole room back.\nIn the Hood builder's 3D view, pulling the hood all the way apart keeps every piece in the picture.\nHelp › Sketchpad: make a side table starts on a new, empty model instead of inside the open job.\nThe two-tier cutlery tray and the peg board for dishes, made from Accessories, come in a drawer box deep enough for them (8\"), so the insert is actually in it.\nOn a cabinet's card, \"+ Sink in this cabinet\" and \"Mark as bought\" no longer run together.",
+  "pub_date": "2026-12-02T17:37:43.053Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRjZlNpZFR0ZVZoaGpOZDI5Z0txN0FnQlRWRWxxN0luQjhsOGVvdG9ueTBIdURKa0ZFdVA3U0ZEdm9lNVJLeXlKNXJyMWpUc2N5NjZ0U0dvL2d4bEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjMxNzU4CWZpbGU6Q2FiaW5ldENBRF8wLjcuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43LjYKbUNBRE14QUF1QldGZTJ6cE85TG9TcjROV2QyQVFBaDZFS1BtQWZnRG5JYkxsOEZGZW56M0FzN0xtM09ESGh3Q3lHWDZVQWRpd2d6WExvcU1xL1BDQUE9PQo=",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNhRURwbTRpT2lRUWhOSFF3cDBkUFBTZ3cycllBQ0IzbzBJbGlCNUtld1hGV0t5S056RFBGOTBKcGdZc05qSXZVK1RmTFprZUp5d3BnYVlnSU1BWncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjMzMDU5CWZpbGU6Q2FiaW5ldENBRF8wLjcuN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC43LjcKTnptZW1HcHlKdzBPd3FTQ21vZlpCeU1WT3hNQlo3Q1h0QXZ5SGJsemRLb004Q0tPYXlhbWt1UzlQUThNcUNWTkh1UHgyOWMyZFY2K01vWnc2bTZxRGc9PQo=",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.7_x64-setup.exe"
     }
   }
 }
