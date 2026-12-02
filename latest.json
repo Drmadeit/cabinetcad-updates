@@ -1,11 +1,11 @@
 {
-  "version": "0.7.5",
-  "notes": "Phone: Home and Back get you out of the menu\nOn a phone, with the ⋯ menu open, Home, Back, Search, Undo and Redo now close it and take you where you tapped. Before, the menu stayed open over the page.",
-  "pub_date": "2026-12-02T16:53:48.851Z",
+  "version": "0.7.6",
+  "notes": "Door and drawer order spreadsheet\nNew: File › Door and drawer order (spreadsheet), also in search. One row per size of door, drawer front and drawer box, like sizes added up: quantity, width, height (and depth for boxes) in fractions and in millimeters, style, material, hinge side, whether the hinge cups are bored, and which cabinets they're for.\nIt opens in any spreadsheet, and door shops' order pages can take it in, or you can send it with your order.",
+  "pub_date": "2026-12-02T17:16:00.749Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDI0S0V5M3FlQXFNQkFRWmwzd2oxRCtVY2twdWlTMWdsdldwVjVjeWxKWlYzSXdkZ0wxaVBmQ1lTZ3ErRkljamllcVNudUxOMVNpSkVVeDU2OWJNZUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjMwNDI2CWZpbGU6Q2FiaW5ldENBRF8wLjcuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43LjUKZjN5T2VqcVMzaHNPQmM2VlZSVDErWjMyeEJWUk43S2lEbVdJdVR3YkpnZmlIRGdzMUEvUGUxNmg0UmhlQ01xUVlKZlZndHNMRS8wVGp3enJHY2RKQ2c9PQo=",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRjZlNpZFR0ZVZoaGpOZDI5Z0txN0FnQlRWRWxxN0luQjhsOGVvdG9ueTBIdURKa0ZFdVA3U0ZEdm9lNVJLeXlKNXJyMWpUc2N5NjZ0U0dvL2d4bEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjMxNzU4CWZpbGU6Q2FiaW5ldENBRF8wLjcuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43LjYKbUNBRE14QUF1QldGZTJ6cE85TG9TcjROV2QyQVFBaDZFS1BtQWZnRG5JYkxsOEZGZW56M0FzN0xtM09ESGh3Q3lHWDZVQWRpd2d6WExvcU1xL1BDQUE9PQo=",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.6_x64-setup.exe"
     }
   }
 }
