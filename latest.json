@@ -1,11 +1,11 @@
 {
-  "version": "0.7.18",
-  "notes": "Hood ribs in 3D, and one builder at a time\nHood builder, 3D: the ribs are drawn exactly where they're cut and fitted. Some were drawn turned around or off their notches.\nWith the Hood builder open, clicking Drawer builder now brings the drawer boxes to the front (and the other way round). Before, it opened behind and looked like nothing happened.\nOn a phone, the \"put it on your home screen\" box shows on Home only, so it no longer pushes your drawing off the screen.",
-  "pub_date": "2026-12-03T04:59:47.878Z",
+  "version": "0.7.19",
+  "notes": "Hood: the wall cleat always spans two studs\nThe hood's wall cleat is never under 20\", on any size of hood, so it reaches across two studs. It's a setting (\"Wall cleat: shortest it can be\") if your shop wants another number.\nA 30\" hood now builds as it comes: the liner opening comes down to the biggest that leaves room for its frame (26\" wide on a 30\" hood), and a note on the hood says so. A liner you typed on the hood is never changed.",
+  "pub_date": "2026-12-03T05:23:01.215Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdTUko4b0srNUh5SXlXbGlqNHE5OEFRU2Q3QTNmQ1h3Y3gzTHFjV3VHcll0WGNqZHJLd24wSXNPZENFZmZzbUxlWUVFOURrUjJBQ3JuemthcnFMSHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjczOTg1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMThfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4xOAp5Z2dQemdFOHVYU2hUbVZkalowK2JCZkJtMG9mWFp3OUhHZk9NWlRzRHJRR1c0QmRlTWlsQktySG1kazA0c1NYVTc2UHNyVFM0UUR5cFFDWGtDUE9CUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.18_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtQdjhUV1YzWHV4aUdya3VBSkxSaXpzK1pmdFgwRndFcllha3BhcVNlVnJHM3VJUjBnaXlEVWpxT3VxTFdlWUw5M042YTdzb2Y3YzhwdGFQbVYwK3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjc1Mzc5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4xOQpQUWEvajRQdzNBSWFQdEVjTVcvM1lsS0lHTW5sVjRWVS9CMVlub2RlUFRCQWNkelZmS2tUZHBCenVRR056S2g4TC9GeGx3YUkweWJaUjNDempPUkFCZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.19_x64-setup.exe"
     }
   }
 }
