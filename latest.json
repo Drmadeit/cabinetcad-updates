@@ -1,11 +1,11 @@
 {
-  "version": "0.7.21",
-  "notes": "A cabinet in 3D shows its doors and face frame\nIn Design, the Cabinet view's 3D side now shows the doors, drawer fronts and face frame in their own colors. They were always there, but painted the same tan as the box, so the cabinet looked like a bare box.",
-  "pub_date": "2026-12-03T11:22:19.953Z",
+  "version": "0.7.22",
+  "notes": "Sketchpad: the help line no longer covers the tools\nSketchpad on a computer, with the tool bar down the left side: the help line along the bottom now starts past the tool bar, so it no longer covers the last tools (Name, Delete, Sizes).\nIn a short window the tool rows draw closer so every tool shows; if the window is shorter still, the tool bar scrolls instead of running off the bottom.",
+  "pub_date": "2026-12-03T11:34:46.300Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtFcVY2UFNtRkV2MWUrd2dnQnpldE9WRTZHQU55eEMxeVB1eUNFd1VmK1BZOEZRcUNiN0g3b0VzMW5nYU5YeHZvSDl4RFc1ai9DTTJlejZBVGVraUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk2OTM3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4yMQovbHI2cE50T0hkaVR5ZzhmQWZOdGx3emoxOURPYzdzOUN5alNZdmpWZVFuVWJxdlc3bTlFb0kzK2g1RWYyR2IzZTdDNjh0UTdDMVBwdW1VNTB4YzdCUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.21_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNNM25VZkIvMWdNZ21Ba0x1MTFuZmcrV0JLQWhaakNrRTNjU1AxMmh6cEhmL0h5c3pvU08xK0ZoVFpKaHNVNXNIRWFjSWYxZmFycGREV2IrUUZqbnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk3Njg0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4yMgo2eGxVN0V6dEY5RTJhSTU2YU1Kc3ZDMEhKNEZmVUlWOU4ya0RsNmVERVZFTnZVcE5lTkRwNzlOSDRkNXM0V2VIWk1URUtvRlROWlFyMWROWFBYNnhDdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.22_x64-setup.exe"
     }
   }
 }
