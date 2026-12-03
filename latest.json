@@ -1,11 +1,11 @@
 {
-  "version": "0.7.24",
-  "notes": "Ready-made walls\nStart a room from only its walls: the same five layouts as the ready-made kitchens (single wall, galley, L, U, L with an island), with no cabinets and no window. Good for a bar, a laundry or anything that isn't a kitchen.",
-  "pub_date": "2026-12-03T13:48:33.956Z",
+  "version": "0.7.25",
+  "notes": "Simpler sign-in\nOne account, a username and a password. Creating an account asks for those two things and nothing else, and so does signing in on another phone or computer.\nThe Account page is one row per thing you can do: sync now, add a device, change the password, see your devices, sign out.",
+  "pub_date": "2026-12-03T23:35:29.626Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtSdmNpY1MxbndmaW9nM09KdkhOUGRjTE4wcXErS2wxdXMzb0hEV0kycEhHRFU0WTlpUXRlMllLdEV2cjZBZlFJVkNUekkrRWhhWWFDWTlBSXZDYWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA1NzEzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4yNApRb2FtMW51TCtrRGVzMVJoL3lmUm10YmFMLzNYRDZMeS8wZkRtQ0xFQ3VLMUM5blRGb1h3K3lkUUduMUtJTEJJbCt3aUlMY2Y0cGVyemNmc1VFL0FEUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.24_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVjb09xZTZudXJPRmRJSkp3WUl3NnBKS3VsOTFiZDlNNWJMMWVmcTdMTlNVdlUrWXFENy9jd2Z1bmgvZUYxS2FvUmlFRmtxRVhWeWJrSzlUd2JZVGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzQwOTI4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4yNQpmSms2OFVLMWdKOVZNYWc1VEVKQXRTY3dZdGhhZDBuSEZNSkpqK1hSR1doajFmYS9iVk9CbS9LSHVGQnNiMWZHMXNZSGJJV2pXeWl1aGZ6UDNidzBBdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.25_x64-setup.exe"
     }
   }
 }
