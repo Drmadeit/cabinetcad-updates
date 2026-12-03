@@ -1,11 +1,11 @@
 {
-  "version": "0.7.12",
-  "notes": "Share it\nHelp › About this test version no longer asks you not to pass CabinetCAD on. Share it with anyone.",
-  "pub_date": "2026-12-03T01:11:45.108Z",
+  "version": "0.7.13",
+  "notes": "Curved-front hoods on your standard frame\nThe concave front and convex front hoods (a curved front, straight sides) are built on your standard frame now, like the bell and the dome: the box, the bottom and liner frame, the back with its wall cleat, rings, shelves and ribs. They go to the CNC (they were drawn only before).\nThe convex front's curve is a guess (you haven't drawn one): its programs wait until you OK it. The flat sides' skin can be a 3/4\" panel instead of bending ply.",
+  "pub_date": "2026-12-03T01:27:29.508Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHl2MVVTRElCazVTNWI2ZnFNQXp4SUk5bjczWHFUWFpPcElvVXk1ZVZXUGF4QnV5NlFjejFPbklXelo1SnBTUVNVNi9Tb0dVN0JuQ0NObEtVTlFoNmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjYwMzAyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4xMgpvWHZGS2YzQUNFQ3pob0JwZkd1QmhCZUx5N0NKUERsa0hNNEo1bEpjd05pNlBveUVGK3JQY0hqeVFOTzk4OWlvdjJtUXlyOUdqc1pQRG1BNXZ0RGFEQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.12_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDIrZFd4NU5XNVh2NFQvL0dWVTlTdFpSaFFxMTZYOUk2ckt0NFZIdXBSejYvMitrNU51TUJkL2RqRVptNllwaVczUWdoV0RHdmpmVm5vazh3Mkk1aFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjYxMjQ2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4xMwpkd2pEc2dKWkIwVk51RkpMRU5sZHV3d1F1Z09oSkpsRWJLVHBPSENxbDNrK1JSZ2ZENUNOMlB2aGY4US8zTVlaOHZYYks0QnJmdG9lT3RxMVhCYTRBdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.13_x64-setup.exe"
     }
   }
 }
