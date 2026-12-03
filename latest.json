@@ -1,11 +1,11 @@
 {
-  "version": "0.7.10",
-  "notes": "Start with a practice kitchen\nThe first time CabinetCAD opens on a device, \"What do you make?\" offers \"Start with a practice kitchen\": a whole room of cabinets to turn, open and change, right away. No pop-up.",
-  "pub_date": "2026-12-02T20:43:12.735Z",
+  "version": "0.7.11",
+  "notes": "One first screen, not two\nThe first time CabinetCAD opens on a device there's one screen: \"What do you make?\", with the beta notice in short at its top and the practice kitchen button. The full notice is still in Help › About this test version.",
+  "pub_date": "2026-12-03T00:20:44.375Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhOZXFaS21LSjRzTml2YmhITWNBQUVBTk13dFZDRUFzeThzTFd6Wi9uK0hhTlZVb2NEMUhxTFFXc2dNUFBRZG1kL1BHbkVXeDlaaERoRHprT3l3Y3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQ0MTkwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4xMAovVDFPY3kxemRoVThDQ281bHNGVFVuK1RiUkZ5dGJ5UXJEWHdJeHF4dXZ1a3ZUSng3TkdlR2l5N0NjZGVXODFZUktSOGE1WGZObFBiVTN2SjhHdURCQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.10_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHl3bDhMYmsva0tXVHNXL1lGMVNqVSszOURJUFQ2MGVXL0lvdDZuWHREVU90RE1ZV0FvUGo4NUNxQXp6S1dqcFRsY3RSWjdLVXpKWkszRDR5RS9NWEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjU3MjQyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4xMQp4dllhRGlYK1VxSVNjMnk3MFNhWC9HeVpUNE9DelVSMVhmTUZLT0ZTREJLKzRnRVhtMG1zYjVZa0N4bWd2V3BINnR0SjBkOXlVaitOOWYvZnhIZkhEUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.11_x64-setup.exe"
     }
   }
 }
