@@ -1,11 +1,11 @@
 {
-  "version": "0.7.11",
-  "notes": "One first screen, not two\nThe first time CabinetCAD opens on a device there's one screen: \"What do you make?\", with the beta notice in short at its top and the practice kitchen button. The full notice is still in Help › About this test version.",
-  "pub_date": "2026-12-03T00:20:44.375Z",
+  "version": "0.7.12",
+  "notes": "Share it\nHelp › About this test version no longer asks you not to pass CabinetCAD on. Share it with anyone.",
+  "pub_date": "2026-12-03T01:11:45.108Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHl3bDhMYmsva0tXVHNXL1lGMVNqVSszOURJUFQ2MGVXL0lvdDZuWHREVU90RE1ZV0FvUGo4NUNxQXp6S1dqcFRsY3RSWjdLVXpKWkszRDR5RS9NWEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjU3MjQyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4xMQp4dllhRGlYK1VxSVNjMnk3MFNhWC9HeVpUNE9DelVSMVhmTUZLT0ZTREJLKzRnRVhtMG1zYjVZa0N4bWd2V3BINnR0SjBkOXlVaitOOWYvZnhIZkhEUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.11_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHl2MVVTRElCazVTNWI2ZnFNQXp4SUk5bjczWHFUWFpPcElvVXk1ZVZXUGF4QnV5NlFjejFPbklXelo1SnBTUVNVNi9Tb0dVN0JuQ0NObEtVTlFoNmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjYwMzAyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4xMgpvWHZGS2YzQUNFQ3pob0JwZkd1QmhCZUx5N0NKUERsa0hNNEo1bEpjd05pNlBveUVGK3JQY0hqeVFOTzk4OWlvdjJtUXlyOUdqc1pQRG1BNXZ0RGFEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.12_x64-setup.exe"
     }
   }
 }
