@@ -1,11 +1,11 @@
 {
-  "version": "0.7.20",
-  "notes": "Bigger text on a computer; hood skin corners\nOn a computer, all the text is a size bigger: the menus, tabs, notes and table headings were coming out an eighth smaller than they were meant to. Phones and tablets are unchanged.\nHood skins at the front corners: on the first layer glued to the frame, the front laps over the sides. The outside layer meets at a miter on the corner. The 3D picture shows it, and a note on the hood says it.",
-  "pub_date": "2026-12-03T05:37:59.662Z",
+  "version": "0.7.21",
+  "notes": "A cabinet in 3D shows its doors and face frame\nIn Design, the Cabinet view's 3D side now shows the doors, drawer fronts and face frame in their own colors. They were always there, but painted the same tan as the box, so the cabinet looked like a bare box.",
+  "pub_date": "2026-12-03T11:22:19.953Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDBTeXZvV3RLNHpNUkFQZVB6SHZFbE51Ymc2bURSSmNYNldPSGtrUW9WeXJvN2RCM05VTEJDNDR4WklYem83NzRQb0dIbkpiaHErTDgyQW1QZDlDUkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjc2Mjc3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4yMApiT0FwZ2VvcVpkOVFoVmtDUU1ucTVVSmprL21nMllWMEVEZzN0VVN0WFcydFdERlV2QUx5dDhYQkE5UDBDcDh0aVRyQWNrZG9oeFpNa1krMHpzL0JDQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.20_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtFcVY2UFNtRkV2MWUrd2dnQnpldE9WRTZHQU55eEMxeVB1eUNFd1VmK1BZOEZRcUNiN0g3b0VzMW5nYU5YeHZvSDl4RFc1ai9DTTJlejZBVGVraUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk2OTM3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4yMQovbHI2cE50T0hkaVR5ZzhmQWZOdGx3emoxOURPYzdzOUN5alNZdmpWZVFuVWJxdlc3bTlFb0kzK2g1RWYyR2IzZTdDNjh0UTdDMVBwdW1VNTB4YzdCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.21_x64-setup.exe"
     }
   }
 }
