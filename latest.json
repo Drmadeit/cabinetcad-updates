@@ -1,11 +1,11 @@
 {
-  "version": "0.7.15",
-  "notes": "Sketchpad: press the key again for corner or center\nWith Rectangle on, press R again to flip between drawing from a corner and from the center (B for Box). A line says which.\nA dot on the pointer and on the tool's button shows which: in the corner, or in the middle.\nRight-click on the tool's button and View still switch it too. Right drag still orbits.",
-  "pub_date": "2026-12-03T03:06:25.529Z",
+  "version": "0.7.16",
+  "notes": "Community: sign in with your key, in plain view\nOn the Community's first screen, \"Already joined? Sign in with your key\" is right there under Join, not under a fold. It says where to find your key (Community › My sign-in key on a device that's signed in), and that joining again with your shop's name would start a new shop.",
+  "pub_date": "2026-12-03T03:26:36.133Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJENEE0bjJRajJ4VkJ4YTM0T3RPNEdsRmJRN1RYVkdnNEMyaitDeGRnM3dDOTM2ek1qSzBFbHNoN2VQUk1CSGdtMzZCcWNNOE9iSjRKaFBaVktObndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjY3MTgzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4xNQpHdVNoYzlPRWQzNGtCU1lNTDJOT3UzVllIUU5GRE0zSnByMEdYei9taGtVL0dlUk52MkhWNDNUaFlYbEYreEJkOGt6U2plSEFMMmw1b0RmMGxvUkpCZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.15_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHl3bzErdk9Ba0hmdVJYRXYzU01JbEFSc2FIWDFQcG94MWdUM1lsbkdBZnYxVS85ZWc1ZFlsQXJYdWw5S05EQzVPR3lnV0k4Q1RnTTBGN3BmeGoyY2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjY4MzkyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4xNgpDa0V5TEZCa2pQekNCbGd2NGZ6RFJEUjFlUDlBNVRDVHBZTzJFdjZKNnBTMXpmeGZpdXFmdDRlQUpHZ29KQlVHYlRFbHI0cWtadFd5dXA3MGxrbjNCZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.16_x64-setup.exe"
     }
   }
 }
