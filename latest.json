@@ -1,11 +1,11 @@
 {
-  "version": "0.7.19",
-  "notes": "Hood: the wall cleat always spans two studs\nThe hood's wall cleat is never under 20\", on any size of hood, so it reaches across two studs. It's a setting (\"Wall cleat: shortest it can be\") if your shop wants another number.\nA 30\" hood now builds as it comes: the liner opening comes down to the biggest that leaves room for its frame (26\" wide on a 30\" hood), and a note on the hood says so. A liner you typed on the hood is never changed.",
-  "pub_date": "2026-12-03T05:23:01.215Z",
+  "version": "0.7.20",
+  "notes": "Bigger text on a computer; hood skin corners\nOn a computer, all the text is a size bigger: the menus, tabs, notes and table headings were coming out an eighth smaller than they were meant to. Phones and tablets are unchanged.\nHood skins at the front corners: on the first layer glued to the frame, the front laps over the sides. The outside layer meets at a miter on the corner. The 3D picture shows it, and a note on the hood says it.",
+  "pub_date": "2026-12-03T05:37:59.662Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtQdjhUV1YzWHV4aUdya3VBSkxSaXpzK1pmdFgwRndFcllha3BhcVNlVnJHM3VJUjBnaXlEVWpxT3VxTFdlWUw5M042YTdzb2Y3YzhwdGFQbVYwK3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjc1Mzc5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4xOQpQUWEvajRQdzNBSWFQdEVjTVcvM1lsS0lHTW5sVjRWVS9CMVlub2RlUFRCQWNkelZmS2tUZHBCenVRR056S2g4TC9GeGx3YUkweWJaUjNDempPUkFCZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.19_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDBTeXZvV3RLNHpNUkFQZVB6SHZFbE51Ymc2bURSSmNYNldPSGtrUW9WeXJvN2RCM05VTEJDNDR4WklYem83NzRQb0dIbkpiaHErTDgyQW1QZDlDUkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjc2Mjc3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4yMApiT0FwZ2VvcVpkOVFoVmtDUU1ucTVVSmprL21nMllWMEVEZzN0VVN0WFcydFdERlV2QUx5dDhYQkE5UDBDcDh0aVRyQWNrZG9oeFpNa1krMHpzL0JDQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.20_x64-setup.exe"
     }
   }
 }
