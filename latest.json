@@ -1,11 +1,11 @@
 {
-  "version": "0.7.25",
-  "notes": "Simpler sign-in\nOne account, a username and a password. Creating an account asks for those two things and nothing else, and so does signing in on another phone or computer.\nThe Account page is one row per thing you can do: sync now, add a device, change the password, see your devices, sign out.",
-  "pub_date": "2026-12-03T23:35:29.626Z",
+  "version": "0.7.26",
+  "notes": "One way in to the Community\nCommunity's Join screen is now one card: \"Sign in or create an account\". It's the same username and password as everything else, so there's no second sign-in to keep track of.\nA new account's shop is asked for its Community name once, right in the Community. Until then it shows as a plain \"Shop\" and a number, never your username.",
+  "pub_date": "2026-12-04T23:22:37.440Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVjb09xZTZudXJPRmRJSkp3WUl3NnBKS3VsOTFiZDlNNWJMMWVmcTdMTlNVdlUrWXFENy9jd2Z1bmgvZUYxS2FvUmlFRmtxRVhWeWJrSzlUd2JZVGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzQwOTI4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4yNQpmSms2OFVLMWdKOVZNYWc1VEVKQXRTY3dZdGhhZDBuSEZNSkpqK1hSR1doajFmYS9iVk9CbS9LSHVGQnNiMWZHMXNZSGJJV2pXeWl1aGZ6UDNidzBBdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.25_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHpqK2wvVDd6NkR6cFJlcnZiNXhXbVJNMDYzS0NLVWFSa0FvUEJyVmxTaFF2TXNiZ3BGcjIvQmM3TDJhTkFBVGdRZWFNT0wvc2ZyczFBY0dUN05oVWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDI2NTU1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4yNgo5elRMb3MwZ1F2MjNBaEdFOXBGaFFiVndBSEtKTWdrbVlFU1VpSldmcDlWcFF5Y2dVZFUzZ1c0dGh5VUUxZS8rd0lKLzhFcU50elFTRXVlQmt5NzJDQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.26_x64-setup.exe"
     }
   }
 }
