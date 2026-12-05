@@ -1,12 +1,12 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.7.26 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.26_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.7.27 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.27_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.7.26: One way in to the Community
+What's new in 0.7.27: Free, and it stays free
 
-- Community's Join screen is now one card: "Sign in or create an account". It's the same username and password as everything else, so there's no second sign-in to keep track of.
-- A new account's shop is asked for its Community name once, right in the Community. Until then it shows as a plain "Shop" and a number, never your username.
+- CabinetCAD is free, and always will be, for one person or a small business. You don't need an account to use it. The Account page and the first-run notes now say so, and say what going without an account means.
+- After you create an account, Done puts you back where you were instead of on a page of account settings.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
