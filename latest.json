@@ -1,11 +1,11 @@
 {
-  "version": "0.7.28",
-  "notes": "Every page checked at four screen sizes\nSigned in? Home now shows your username under Your jobs, with the sync state. Click it to open your Account.\nEvery main page was checked on a phone, a tablet, a laptop and a big monitor, and what didn't fit was fixed: Home and the top bar on a tablet, the CNC page and Shop floor on a wide screen, and the Design page's side panels on a tablet.\nCut list: a size never splits across two lines. On a tablet a length could read \"22-\" on one line and 3/16\" on the next.",
-  "pub_date": "2026-12-06T02:54:12.199Z",
+  "version": "0.7.29",
+  "notes": "Sketchpad on a phone: a small 123 button opens the number pad, and tools say their names\nSketchpad on a phone: the number pad no longer jumps out by itself. A small 123 button floats in the bottom corner; tap it and the pad opens over the bottom of the model. The model stays the size it was. Hide makes it small again.\nSketchpad on a phone: the tool you picked shows its name next to its icon, so a tap on any tool tells you what it is.",
+  "pub_date": "2026-12-06T03:12:41.774Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFzWk5LU0t5TTB5RHA5cnk5dmRZdkI0SnRPbElBZ0lVRDl0MFpjOUE4Y1FOWnZmK3FySWJMMGRxVk43aHg0UXZsdllScFM4aDBpZUVGMzFSOXZwR0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI1NjUwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4yOApjRzcyTjBXeXZXQXBZMzZFU01OWjVsWDZUQVN6V0NpU1ByRjc5VXo3czkrUG5Mdk13QitMZUxMMTlUcnBFMDl0RlBBd1JGWGNBaHhPMjlQK3huR1RDQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.28_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDcxa3Y5U3FmOEh2YyszMFBpR1NBeFlHTWpQandxeU9TNzFnVStpVjJiTDR4c29jZnRhUHF2eGdsaFJsNmFlb0s2WEdwSGp3ZTliUUhsblFMUmFXVkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI2NzYwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4yOQpVZlRoV2VjYUZ0UFU5cE0vSU1leWZjSUtmYWlHT29heHhkeEVJQ1VjRFBFSk9pK1pYa1lwUWVrR2Fnc1JLZE1SeFNPaytwa2U4WnBKcTZ5bnFkZGJBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.29_x64-setup.exe"
     }
   }
 }
