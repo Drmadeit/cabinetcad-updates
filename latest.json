@@ -1,11 +1,11 @@
 {
-  "version": "0.7.45",
-  "notes": "On a phone the 123 button no longer sits on a piece's steps\nOnce a model has steps along the bottom of the screen, the 123 and Look buttons move up above them, level with + Save view. They were sitting on top of the steps.\nWith Angles picked, tapping \"all four\" or \"b bevel\" on the pad before tapping the piece now says what to tap first. \"All four\" used to jump to the Arc tool.",
-  "pub_date": "2026-12-06T16:38:04.310Z",
+  "version": "0.7.46",
+  "notes": "Angles tells a finger what to tap when a tap misses the piece\nWith Angles picked on a phone or tablet, a tap that misses the piece now says what to tap: the end of a piece, a side of a piece, or a piece at its foot. It used to do nothing and say nothing.\nOn a touch screen the words beside a board or an angled cut say tap, key in and the pad's own keys (\"other side on the pad\", \"all four on the pad\"). They named Ctrl and A.",
+  "pub_date": "2026-12-06T17:35:44.756Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlxZGdsbGN6Y1pvc1dsdXdNQlRXYXJkaWhBTFk4VGVHTzgzaFFKTk52aXNONmlpcWJ1aGQwWndmMEtZbW15ZEdVaXlNWTY2alY4U0dzT011MFYzNVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc1MDgyCWZpbGU6Q2FiaW5ldENBRF8wLjcuNDVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy40NQpHKy90am9KRXc3T01rU0Y1T0NsUENFdDYvVkkyNzNqenR0OWpnYkF1cWhuK1FUM1dobkgwcjBxa2RBTVhGYStKTjBqUjd0SGpobndaS0dlMUZVemREQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.45_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDIvcDlZcEh0elFRYTFsbDRwN2tDVzhwMEtOUEVKZVJoWGJqYVVIbisyM2x0aTBHYi9sZUNpSm5ERWJIZTl2aWRwQU9xUFFzS2t4YkxaMFAxUGV1YVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc4NTQzCWZpbGU6Q2FiaW5ldENBRF8wLjcuNDZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy40Ngp4RW1mS05LcFBVSzVsTG5Gdk9yQjF4bmVwVGlIc0Y1MzNEVjV3VVprKzYxazJadEp3QzVlM0ZBeUNJSTBzeHdZTVoxVkIrV205dVlKdVM1UUhmeGFDdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.46_x64-setup.exe"
     }
   }
 }
