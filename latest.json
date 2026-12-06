@@ -1,11 +1,11 @@
 {
-  "version": "0.7.51",
-  "notes": "Angles shows a taper on the leg before you press Enter\nWith Angles on Taper, pick the sides and key in where it starts and the foot size (6,3/4): the side you picked last is drawn the way the taper will leave it, square down to the start, then in to the foot.\nChange either number and the outline follows. A size the cut would refuse (a foot no smaller than the leg) shows the plain side instead.",
-  "pub_date": "2026-12-06T20:50:45.657Z",
+  "version": "0.7.52",
+  "notes": "Right-click a face and make it a door\nIn Sketchpad, right-click the face of a piece (press and hold on a phone) and pick Make door: Shaker, Shaker with narrow rails, Recessed panel with an eased or bevelled edge, or a Slab with an eased or bevelled edge.\nThe frame and the panel depth are your shop's own door settings, so a door made here matches the doors on your cabinets. Each style shows its sizes under its name.\nOne Undo takes the whole door off again.",
+  "pub_date": "2026-12-06T21:17:06.705Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVET0c0L3IzV1Z4c2t4ci9HS3M5ejlrdUtJTWJsYUFocjBYN2JtWmg3cGdsSEE1Vk9EbWF4WnBJOW11RnZ4ODdHcnQveFdqUlc3VzBFMllFdjdXOXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTkwMjQ0CWZpbGU6Q2FiaW5ldENBRF8wLjcuNTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy41MQpkRFpld2NKenRKNjB0NWlQYU1jS09Sb3p3Wk9HU05YQ2R2OVNJY2hMTU9oQkxoMVk5bVhZRitFOTdwYjBLN283eXR1Yk1kM0tlT0ZqRnBMOGtWNkhCdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.51_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDBoQVR4VVkraE9XR1d2WXlyZ2Y5VEl2MkphV2gvRnVNUGtiYnpSRkhJNkladGtxNTk3TTY0Ny91bk1EaVhUNG5UUENXblFCcWE1dGIxaElqRk1KVGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTkxODI1CWZpbGU6Q2FiaW5ldENBRF8wLjcuNTJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy41Mgp2TlowVERybGF5MFpucDNtOGJrcHQxdHpxSVdCbjlqblRzWmQ0elhPSWVIUkxlYVdYYWxiM2NKeXpjZG1WUXVpUmJQVENKQmlON0ptZ0NXR2tHQ0ZBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.52_x64-setup.exe"
     }
   }
 }
