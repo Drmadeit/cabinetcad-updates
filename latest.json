@@ -1,11 +1,11 @@
 {
-  "version": "0.7.34",
-  "notes": "The Drawer builder's tab lights up while you're in it\nInside the Drawer builder, the Drawer builder tab on the top bar is the lit one. Home stayed lit before, as if you hadn't left it.",
-  "pub_date": "2026-12-06T07:36:01.807Z",
+  "version": "0.7.35",
+  "notes": "The side table walkthrough works by touch all the way to four legs\nOn a phone or tablet the walkthrough no longer tells you to drag a box around both legs or to Shift-tap: a finger can't do either. It says to tap one leg, tap Pick more, then tap the other.\nAfter the first copy the walkthrough points you on: Select pulses, and once both legs are picked, Copy pulses again.",
+  "pub_date": "2026-12-06T08:37:15.907Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDd1TlZSd3g1cUYxR0dCb2hmbUY0WFlDRHhxZ2xlQWJkNVNNWWhYTUtUckFSbFZJSmhxNXBUa0JlWXhEOXNqK2FEdzlSWTJLbklDMjhVbHF3YndLMkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQyNTYwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4zNApEREV2QnhSRnNiQWVqMEhFa3htMG1naWNVdmtYRFJSV1VTOVJHUWM2dlJocEROaUtEVzRIRzJjWE5DckdONWo0NTJ3QVFjUFFDYmVJeUJDTFhwVi9BQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.34_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDZoN0lDVUxZeGlzdGR6Q3MvN1lZdnJVeFRUUjBLaUtIbmc2RGJvMVMxV0NzQXZzWHJQRXZza2psT201eFcwNXdQWG9HM1A0V0xSTTNKZVQwejhnR3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ2MjM0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4zNQpsaXYzWGczZ211L2w3T0J2ZUdmNUt0VEx1K0ZPYXN0RkV5ZFlKcFprdUkxQXZ5Q2RZNDVWMkxKczNILytha0g4VUZuWjhtOWpYcWJ1ZkRQaWR2WHFBdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.35_x64-setup.exe"
     }
   }
 }
