@@ -1,11 +1,11 @@
 {
-  "version": "0.7.49",
-  "notes": "The Board tool draws the board as you key in its length\nKey in a board's length and its outline shows on the model before you press Enter: that long, that wide, the way it is aimed, on the side of the line it will sit. What shows is what Enter makes.\nChange the length, add a width (30,4), tap red, green or \"other side\", and the outline follows.",
-  "pub_date": "2026-12-06T20:10:57.390Z",
+  "version": "0.7.50",
+  "notes": "Angles shows a miter or bevel on the piece before you press Enter\nWith Angles, pick the end of a piece and key in the angle: the cut is drawn on the piece before Enter, from the long point back. Change the angle, or put b in front for a bevel, and it follows.\nOn a phone the measurement box no longer sits on the edge of a piece's steps: it is above them and above the 123 button.",
+  "pub_date": "2026-12-06T20:38:35.572Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhGQ0w5dGFMMmdSNE82QnpzbHViZTUvbjZ5UllpWDhtdWE1MW9wTHlZTkw5di9xKy9TcXNNUE5FWW1xM1ZpNytQcC9ESTUwb0Z1d2JUcDlQdjkycGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg3ODU1CWZpbGU6Q2FiaW5ldENBRF8wLjcuNDlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy40OQp2M2JjT1VzRDR5eHgzOSttd3FGWGdXMC96aStMY1VSU3Q1Y3ZBUFRDWGM2c1NsZkFwTEhUT0llNkg2VDJBVm1yTWxLZ3NUbDBUajdWaGJ5Z1llM1FBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.49_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhvd3lmbDhuK09NaG1HdWZBaUxCWFhvdU5iNkJJL2w0dEpzaWFsYWwyNG5zWnJmc0FreHR4Q2tWNlA5WFJ6eElBRDlFRnBPV2gweUxvZkxZVTZVbndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg5NTE0CWZpbGU6Q2FiaW5ldENBRF8wLjcuNTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy41MAppL2pCQ1BGVDJqOEFNU2NWQTl5MlRKbVN4N0FTNmN4TlRNUGtVN2pFMDNjOHhuZ29RbTY2R05aVmdWckNaTXdVL2NvYTE2ZW56WEpPUDZ1RlVNeFJBdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.50_x64-setup.exe"
     }
   }
 }
