@@ -1,11 +1,11 @@
 {
-  "version": "0.7.27",
-  "notes": "Free, and it stays free\nCabinetCAD is free, and always will be, for one person or a small business. You don't need an account to use it. The Account page and the first-run notes now say so, and say what going without an account means.\nAfter you create an account, Done puts you back where you were instead of on a page of account settings.",
-  "pub_date": "2026-12-05T13:47:37.626Z",
+  "version": "0.7.28",
+  "notes": "Every page checked at four screen sizes\nSigned in? Home now shows your username under Your jobs, with the sync state. Click it to open your Account.\nEvery main page was checked on a phone, a tablet, a laptop and a big monitor, and what didn't fit was fixed: Home and the top bar on a tablet, the CNC page and Shop floor on a wide screen, and the Design page's side panels on a tablet.\nCut list: a size never splits across two lines. On a tablet a length could read \"22-\" on one line and 3/16\" on the next.",
+  "pub_date": "2026-12-06T02:54:12.199Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHk3WjNGTnV0LzE4cmwvMStIaG93ZUFqZFFnQkxDR2l6ZE9pMDJtR2lCcmY0dXN6T1ljWGE4L1JCZS81bGFLWVBwU0JVaXNvZUQ0T2tVZU1NZlllSWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDc4NDU2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4yNwo5ZkdodFdCQ0h3bXNGNXVhOXBpd0pvQ05lZVdSeWxrSkR5YS9vdkJ1Zyt2cEVxdHRIS2RFZVYxWEhkTXN2MEZiWkl0ZnJDTDFGcVA3SVJ0bzU5SHpCZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.27_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFzWk5LU0t5TTB5RHA5cnk5dmRZdkI0SnRPbElBZ0lVRDl0MFpjOUE4Y1FOWnZmK3FySWJMMGRxVk43aHg0UXZsdllScFM4aDBpZUVGMzFSOXZwR0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI1NjUwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4yOApjRzcyTjBXeXZXQXBZMzZFU01OWjVsWDZUQVN6V0NpU1ByRjc5VXo3czkrUG5Mdk13QitMZUxMMTlUcnBFMDl0RlBBd1JGWGNBaHhPMjlQK3huR1RDQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.28_x64-setup.exe"
     }
   }
 }
