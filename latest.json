@@ -1,11 +1,11 @@
 {
-  "version": "0.7.40",
-  "notes": "A finger's tap on a slim piece lands on its corner\nIn Sketchpad by touch, a tap on a small face (the top of a 1-1/2\" leg) now starts from the nearest corner. Before, it could start from the middle of an edge, and the side table's top came out 18-3/4\" instead of 19-1/2\".\nOn a phone or tablet the line under a size being drawn says finger, tap and key in. It said \"push or pull with the mouse, click\".",
-  "pub_date": "2026-12-06T13:38:21.716Z",
+  "version": "0.7.41",
+  "notes": "On a phone the measurement sits in a thin bar on the number pad, and tapping it opens the pad\nSketchpad on a phone: while you draw, the measurement shows in a thin bar across the top of the number pad, with what you've keyed in and which number is which (width, depth, height).\nTapping the measurement box opens the number pad.\nThe measurement now shows from the first tap. Before, with one corner tapped, nothing showed until a number was keyed in.",
+  "pub_date": "2026-12-06T14:15:25.593Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhLZUNxU29xRW0ydVIxeUZPVmtidFpvZTI4dkNFTWpjTGdUNks4ME5EZFJoam0zZ1RQNnkxbzh2cEQ2M00rb2oxbTZsZ1hMb2hQZ3hjRTNORDJ1SFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY0Mjk4CWZpbGU6Q2FiaW5ldENBRF8wLjcuNDBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy40MAo1TitxUEtOb1dJanM3ajhpNXNtTW5NaGV6V1lTMStOZDJBVUMxWVZYY2Z3QzB1RFcrK3ZSdHk2dnVEbmsvSy8wZkZtdlNNeE51QUphLy93bE5FcXVDQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.40_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHpWK0ZiNHpjcXpwZ1BPWjY0TGRVNW1PdFpTTWtSMVAvNkhGbzZtTlo4b2VMQkNkVGxsRzdwaVlQWTNKNVcvWDk0UWYyS0pkTk8rZm5sNGRSSHZEVFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY2NTI0CWZpbGU6Q2FiaW5ldENBRF8wLjcuNDFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy40MQpSRWJrZ3ZyQjdrT05vY0pmS0RydXVuWmV1d1B6cmdsNHI0MlU5TTJXcWtJa1Zic0UybHQrN1FMQTVXdmlMZnpWRmxaVTJDTThSSml1bEZDZnZGVjlEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.41_x64-setup.exe"
     }
   }
 }
