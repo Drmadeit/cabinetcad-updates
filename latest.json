@@ -1,11 +1,11 @@
 {
-  "version": "0.7.50",
-  "notes": "Angles shows a miter or bevel on the piece before you press Enter\nWith Angles, pick the end of a piece and key in the angle: the cut is drawn on the piece before Enter, from the long point back. Change the angle, or put b in front for a bevel, and it follows.\nOn a phone the measurement box no longer sits on the edge of a piece's steps: it is above them and above the 123 button.",
-  "pub_date": "2026-12-06T20:38:35.572Z",
+  "version": "0.7.51",
+  "notes": "Angles shows a taper on the leg before you press Enter\nWith Angles on Taper, pick the sides and key in where it starts and the foot size (6,3/4): the side you picked last is drawn the way the taper will leave it, square down to the start, then in to the foot.\nChange either number and the outline follows. A size the cut would refuse (a foot no smaller than the leg) shows the plain side instead.",
+  "pub_date": "2026-12-06T20:50:45.657Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhvd3lmbDhuK09NaG1HdWZBaUxCWFhvdU5iNkJJL2w0dEpzaWFsYWwyNG5zWnJmc0FreHR4Q2tWNlA5WFJ6eElBRDlFRnBPV2gweUxvZkxZVTZVbndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg5NTE0CWZpbGU6Q2FiaW5ldENBRF8wLjcuNTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy41MAppL2pCQ1BGVDJqOEFNU2NWQTl5MlRKbVN4N0FTNmN4TlRNUGtVN2pFMDNjOHhuZ29RbTY2R05aVmdWckNaTXdVL2NvYTE2ZW56WEpPUDZ1RlVNeFJBdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.50_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVET0c0L3IzV1Z4c2t4ci9HS3M5ejlrdUtJTWJsYUFocjBYN2JtWmg3cGdsSEE1Vk9EbWF4WnBJOW11RnZ4ODdHcnQveFdqUlc3VzBFMllFdjdXOXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTkwMjQ0CWZpbGU6Q2FiaW5ldENBRF8wLjcuNTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy41MQpkRFpld2NKenRKNjB0NWlQYU1jS09Sb3p3Wk9HU05YQ2R2OVNJY2hMTU9oQkxoMVk5bVhZRitFOTdwYjBLN283eXR1Yk1kM0tlT0ZqRnBMOGtWNkhCdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.51_x64-setup.exe"
     }
   }
 }
