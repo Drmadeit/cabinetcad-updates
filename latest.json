@@ -1,11 +1,11 @@
 {
-  "version": "0.7.30",
-  "notes": "A new job on a phone shows how to add a cabinet\nOn a phone, a job with no cabinets yet has a big \"+ Add a cabinet\" button at the top of the drawing. It opens the Cabinet list, where cabinets are added. It goes away once the job has a cabinet.",
-  "pub_date": "2026-12-06T03:35:49.221Z",
+  "version": "0.7.31",
+  "notes": "The Sketchpad walkthrough points at the tool to pick\nThe side table walkthrough now shows you where the tool is: the tool the step needs pulses, with a small hand pointing at it, until you pick it. On a phone the tool strip slides over to it and shows its name.\n\"Copy it into four legs\" points at Copy first, then at Select and Copy again for the second pair.",
+  "pub_date": "2026-12-06T04:25:51.642Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlKS214d3RXSEkvQ01IbHIvQzR3UFI5UUw2WktUUjVidkZRMUY0b0I2Y1NzWW8rUTNGakgvWjlZeFlnd294dDlZdzloM0pKUEpySFp5YXJ0SFhidmdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI4MTQ3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4zMApnT01Gd0lvRk9ZODFLbGVZZTFKc0xuVGhkdVZYcG9JVHpSb0ZkTk5LZUk0UDFBa2pKTXJwMDR6VGdrd0VwclA5TjA1U2tWVzRCNHRxcC83UjMwVGdEQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.30_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJIa0UzaU5xTndlMTg3dzRoVHh0NmF5MzBaMEdUaDM1VmhiOU9DaS9OYmlTVGZ5TW51WFV4QWVZQWVDZUVOR1hNQlA5aHBlaEhCK0VvRTBwcUJMbEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTMxMTUwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4zMQpqMlFhbkJRZlUyeVBsNFRqcm9DRnhFTm1GWElCNnkybEdvZnhaL3RCMmh0U0xzQk1SQjI0dUVrVmtFRkoyZ1JpUG9Ddk5vKzdMckVPNWlIZ0txN1VCQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.31_x64-setup.exe"
     }
   }
 }
