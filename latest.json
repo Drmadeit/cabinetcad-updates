@@ -1,11 +1,11 @@
 {
-  "version": "0.7.43",
-  "notes": "On a phone the measurement box is one line again, and a tap opens the whole tip\nThe measurement box on a phone is back to one line. It reads W × D × H until there are real numbers, and each letter turns into its measurement as you draw or key it in.\nThe tip under the tools shows two lines; tap it to read all of it, tap again to fold it. The × still closes it.",
-  "pub_date": "2026-12-06T14:59:32.003Z",
+  "version": "0.7.44",
+  "notes": "Board and Angles are on the phone's Sketchpad tools\nOn a phone you can now draw a real board (3/4 ply, 1×4, 1×6, 2×4) and miter, bevel, taper or lean a piece. Both tools are at the end of the tool strip; slide it to the left to reach them.\nPick Board or Angles and its choices show as a row of cards under the tools: the stock for a board, End, Taper or Lean for an angled cut.",
+  "pub_date": "2026-12-06T15:41:41.273Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdoekpiek5mNTJyWWJhZTc4MEtmeWpJM2g4M04zUGd2b1JiNkhKeXBOMEJQcGNETzdCMXZkUzZiWWRQbnJXdzM5elRack0xMTdJa08rWXBXQkdJT2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY5MTcwCWZpbGU6Q2FiaW5ldENBRF8wLjcuNDNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy40Mwp4YUZRYWMweTVKNGI3d3dYWGEyVElSWnN1SWhoaVk5K2lHbnhYeGNtaXoxSXpmdDQ3TzNSeHV4RVJ2WDVuTGt1Q2ZTYmpZSjFsRmk1Q0daZGloR3FEUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.43_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhReGQxcVV3MzBiOU9PQzh6d2YrMCtsc3VrWkNsV01TdjhvZ2tsSG12VSsvL1ExMElYTS82K2NpdjFoaVNXclJvZVc3YjVNS2lQS1RxZWVGcUtWSlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTcxNjk5CWZpbGU6Q2FiaW5ldENBRF8wLjcuNDRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy40NApyOVNKa3B6WnQ2c3NiQVZua2xVd0dkcjRDbm15SVBNcVlxbUZzNFRvVDhQZXREbXlpVXdhV3pEQmtOYldkeGpVQVBXVnRVejF3OE01bE01eUZkZGNCZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.44_x64-setup.exe"
     }
   }
 }
