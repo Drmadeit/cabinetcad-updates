@@ -1,12 +1,12 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.7.44 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.44_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.7.45 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.45_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.7.44: Board and Angles are on the phone's Sketchpad tools
+What's new in 0.7.45: On a phone the 123 button no longer sits on a piece's steps
 
-- On a phone you can now draw a real board (3/4 ply, 1×4, 1×6, 2×4) and miter, bevel, taper or lean a piece. Both tools are at the end of the tool strip; slide it to the left to reach them.
-- Pick Board or Angles and its choices show as a row of cards under the tools: the stock for a board, End, Taper or Lean for an angled cut.
+- Once a model has steps along the bottom of the screen, the 123 and Look buttons move up above them, level with + Save view. They were sitting on top of the steps.
+- With Angles picked, tapping "all four" or "b bevel" on the pad before tapping the piece now says what to tap first. "All four" used to jump to the Arc tool.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
