@@ -1,11 +1,11 @@
 {
-  "version": "0.7.53",
-  "notes": "The right-click menu in Sketchpad stays a menu's width\nA long note in a piece's right-click menu (\"Cut by hand, not on the CNC: ...\") had stretched the whole menu half way across the screen. The note wraps now and the menu stays narrow.",
-  "pub_date": "2026-12-06T21:34:34.715Z",
+  "version": "0.7.54",
+  "notes": "Make door: a bevel on the inside edge, round the panel\nTwo more styles under Recessed in Make door: a recessed panel with a bevelled inside edge, and the same with an eased outside edge.\nThe bevel runs round the panel on the inside edge of the stiles and rails and meets itself in a miter at each corner.",
+  "pub_date": "2026-12-06T22:36:37.053Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDdQWmVRV3JxV1RmWmIzbk8xanJZVTQweFdteXU3bThlUS8zN1VWOTJyN3ByS2dVT3B0Vys0aHZ5bEhYYjdjNURRVHpMYkVxV3YwSW4rWEFNZEdDaHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTkyODczCWZpbGU6Q2FiaW5ldENBRF8wLjcuNTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy41MwoyamhRNS9PZy93RzRwNEZYQ3hmeTR3Y29OS1F0WjRvQmd3UmgvcUF0U1pOR0tKb3RBR2FORHZyd2pPcFI3OUlNYklBZ0JVMVFaQnNYMWhKVWgvM0tEZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.53_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDB4TDJJVkV2M01qZTNUN0ZYMWlGcG0vUVUyanZGdDdXQkJvdlJseVIrTEdOUVlITi8vN0ZUTW80Q3N2UVRLdHQ2WVI3OHhPZkN2R2JBR2h1aUF5Y3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTk2NTk1CWZpbGU6Q2FiaW5ldENBRF8wLjcuNTRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy41NApuV0lBNUJUQjhFOXNQYk5lWTA5ek5KdWVhd2tZQ2FTdEtRdjNRSDBLd3Z4V3AvM0h6UEFZWjRpdHYzZGc1UDFoRU43T0hTZEt5VHJ5bi9lS1FNNHpEUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.54_x64-setup.exe"
     }
   }
 }
