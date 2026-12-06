@@ -1,11 +1,11 @@
 {
-  "version": "0.7.35",
-  "notes": "The side table walkthrough works by touch all the way to four legs\nOn a phone or tablet the walkthrough no longer tells you to drag a box around both legs or to Shift-tap: a finger can't do either. It says to tap one leg, tap Pick more, then tap the other.\nAfter the first copy the walkthrough points you on: Select pulses, and once both legs are picked, Copy pulses again.",
-  "pub_date": "2026-12-06T08:37:15.907Z",
+  "version": "0.7.36",
+  "notes": "Keying 3/4 on the phone's number pad no longer opens Search\nIn Sketchpad on a phone, tapping / on the number pad (to key in 3/4) popped Search open over the model. The / is part of the size now, as it is on a keyboard.",
+  "pub_date": "2026-12-06T09:41:49.168Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDZoN0lDVUxZeGlzdGR6Q3MvN1lZdnJVeFRUUjBLaUtIbmc2RGJvMVMxV0NzQXZzWHJQRXZza2psT201eFcwNXdQWG9HM1A0V0xSTTNKZVQwejhnR3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ2MjM0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4zNQpsaXYzWGczZ211L2w3T0J2ZUdmNUt0VEx1K0ZPYXN0RkV5ZFlKcFprdUkxQXZ5Q2RZNDVWMkxKczNILytha0g4VUZuWjhtOWpYcWJ1ZkRQaWR2WHFBdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.35_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlsZ2RMZE9MRTZqWjBEMWhxNUx0SHU5QzZXazdxYVl4bHpmVVIraXBOeTZIRE5JU1laVlppYjJDZENjaktBQytZMnZLaXNacGZyYkRWZDBwUWd1cFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTUwMTA3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4zNgpCRytkKzZMSVNtcFphTDMvazFOUnFobS9ERHp1VHk3bkxGZWZ1L0ZYMjFFNDMzenM0bVlJTjlkeVA4Z3ZNNlFHMGlJR0cySGN1SHVRT1krY2FQNDlCZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.36_x64-setup.exe"
     }
   }
 }
