@@ -1,11 +1,11 @@
 {
-  "version": "0.7.52",
-  "notes": "Right-click a face and make it a door\nIn Sketchpad, right-click the face of a piece (press and hold on a phone) and pick Make door: Shaker, Shaker with narrow rails, Recessed panel with an eased or bevelled edge, or a Slab with an eased or bevelled edge.\nThe frame and the panel depth are your shop's own door settings, so a door made here matches the doors on your cabinets. Each style shows its sizes under its name.\nOne Undo takes the whole door off again.",
-  "pub_date": "2026-12-06T21:17:06.705Z",
+  "version": "0.7.53",
+  "notes": "The right-click menu in Sketchpad stays a menu's width\nA long note in a piece's right-click menu (\"Cut by hand, not on the CNC: ...\") had stretched the whole menu half way across the screen. The note wraps now and the menu stays narrow.",
+  "pub_date": "2026-12-06T21:34:34.715Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDBoQVR4VVkraE9XR1d2WXlyZ2Y5VEl2MkphV2gvRnVNUGtiYnpSRkhJNkladGtxNTk3TTY0Ny91bk1EaVhUNG5UUENXblFCcWE1dGIxaElqRk1KVGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTkxODI1CWZpbGU6Q2FiaW5ldENBRF8wLjcuNTJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy41Mgp2TlowVERybGF5MFpucDNtOGJrcHQxdHpxSVdCbjlqblRzWmQ0elhPSWVIUkxlYVdYYWxiM2NKeXpjZG1WUXVpUmJQVENKQmlON0ptZ0NXR2tHQ0ZBZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.52_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDdQWmVRV3JxV1RmWmIzbk8xanJZVTQweFdteXU3bThlUS8zN1VWOTJyN3ByS2dVT3B0Vys0aHZ5bEhYYjdjNURRVHpMYkVxV3YwSW4rWEFNZEdDaHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTkyODczCWZpbGU6Q2FiaW5ldENBRF8wLjcuNTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy41MwoyamhRNS9PZy93RzRwNEZYQ3hmeTR3Y29OS1F0WjRvQmd3UmgvcUF0U1pOR0tKb3RBR2FORHZyd2pPcFI3OUlNYklBZ0JVMVFaQnNYMWhKVWgvM0tEZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.53_x64-setup.exe"
     }
   }
 }
