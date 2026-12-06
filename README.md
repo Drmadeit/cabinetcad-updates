@@ -1,12 +1,12 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.7.46 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.46_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.7.47 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.47_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.7.46: Angles tells a finger what to tap when a tap misses the piece
+What's new in 0.7.47: A keyed-in board can be aimed along red, green or blue
 
-- With Angles picked on a phone or tablet, a tap that misses the piece now says what to tap: the end of a piece, a side of a piece, or a piece at its foot. It used to do nothing and say nothing.
-- On a touch screen the words beside a board or an angled cut say tap, key in and the pad's own keys ("other side on the pad", "all four on the pad"). They named Ctrl and A.
+- With the Board tool, tap where the board starts, then pick red, green or blue on the number pad and key in its length. On a phone a keyed-in board always ran along red, because there was no mouse to point the way.
+- The box beside the board says which way it will run ("along green") and when it is flipped to the other side of its line.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.

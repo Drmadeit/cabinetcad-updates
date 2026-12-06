@@ -1,11 +1,11 @@
 {
-  "version": "0.7.46",
-  "notes": "Angles tells a finger what to tap when a tap misses the piece\nWith Angles picked on a phone or tablet, a tap that misses the piece now says what to tap: the end of a piece, a side of a piece, or a piece at its foot. It used to do nothing and say nothing.\nOn a touch screen the words beside a board or an angled cut say tap, key in and the pad's own keys (\"other side on the pad\", \"all four on the pad\"). They named Ctrl and A.",
-  "pub_date": "2026-12-06T17:35:44.756Z",
+  "version": "0.7.47",
+  "notes": "A keyed-in board can be aimed along red, green or blue\nWith the Board tool, tap where the board starts, then pick red, green or blue on the number pad and key in its length. On a phone a keyed-in board always ran along red, because there was no mouse to point the way.\nThe box beside the board says which way it will run (\"along green\") and when it is flipped to the other side of its line.",
+  "pub_date": "2026-12-06T18:35:53.433Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDIvcDlZcEh0elFRYTFsbDRwN2tDVzhwMEtOUEVKZVJoWGJqYVVIbisyM2x0aTBHYi9sZUNpSm5ERWJIZTl2aWRwQU9xUFFzS2t4YkxaMFAxUGV1YVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc4NTQzCWZpbGU6Q2FiaW5ldENBRF8wLjcuNDZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy40Ngp4RW1mS05LcFBVSzVsTG5Gdk9yQjF4bmVwVGlIc0Y1MzNEVjV3VVprKzYxazJadEp3QzVlM0ZBeUNJSTBzeHdZTVoxVkIrV205dVlKdVM1UUhmeGFDdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.46_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNkdk9ucUlGSWhpT2Y0YkJ1djFQUDlOK0kzYkUyWjAwOVM1dnMrTkM5TXY4d0ZDWVZReU56UVJUbzJFVFV4QTBGR3pXek0xV09VQXVKbDJaRHd6UWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTgyMTUxCWZpbGU6Q2FiaW5ldENBRF8wLjcuNDdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy40NwplZnFoVUlZd25BUWlTcUh4SWljblVvR0JkczRCWldpZU94YnNPamc5NE9PRHdiZ2c1aHc1Qmw3bGtMd0JUNWlQRTZWczMxS0NJRzdVb1R5a2FLcTZCZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.47_x64-setup.exe"
     }
   }
 }
