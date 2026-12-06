@@ -1,11 +1,11 @@
 {
-  "version": "0.7.37",
-  "notes": "The side table walkthrough keeps the legs square and the top easier to draw by touch\nCopying the legs: the steps now say to follow the red line, then the green line, until the readout says \"on red axis\" or \"on green axis\". A copy dragged a little off the line went off square, and the top then missed a leg.\nOn a phone or tablet the top step starts with \"Pinch to zoom in until the tops of the legs are easy to tap\", then two taps: one leg's outer corner, then the opposite leg's.",
-  "pub_date": "2026-12-06T10:41:59.548Z",
+  "version": "0.7.38",
+  "notes": "The side table walkthrough says so when the top misses a leg\nA top that isn't over all four legs no longer moves the walkthrough on. The step stays put and says: undo it, then draw from one leg's outer corner to the opposite leg's. On a phone the one-line card shows it too.\nDragging a copy or a move with a finger, the readout no longer talks about the Ctrl key.",
+  "pub_date": "2026-12-06T11:36:28.477Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlYNHRyWGZkYlZFK0xUUE04cVJhbTQzbmhtQ0lQVDhmWkV0TE5VcXhtK1p2ZUdLOHB5Qzk4cjUzUGUwakpSWmo5TklLb09EZG83dFJsZVZWQ2xhaHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTUzNzE4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4zNwp0RWNKWXczdzVvRVpUVVluWkYvZ3ppZnlEbUIrNHhkOHdlRWY1YWJOc1JUSmJ3bFJjclQzZFYybFljYTJMQkIzQVlnUXBJaG9nYjNtbXMrNmxKc1VCdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.37_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFTMUtKYTI5S3NVNUNucUlYZ2x3cm9qQ1IrNFlnU1ZML3lXd05BOWxWdFJQbE1DTjkzcnJDNXNTcFE4TkpOL3FkY01Yc2l5SWFKaEZFdjAzajVFSUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTU2OTg2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4zOApEVE92ODRQcXExUkJGN0tEZnJxb2J2MHhVcjV5SWcvSE1GOHYxSW9Ic3pPV2EycWp0enA4N3RTY0txRjdiV3p4Ynp3YktPdWtacWZrRk53Z05XbDBCQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.38_x64-setup.exe"
     }
   }
 }
