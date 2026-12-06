@@ -1,11 +1,11 @@
 {
-  "version": "0.7.29",
-  "notes": "Sketchpad on a phone: a small 123 button opens the number pad, and tools say their names\nSketchpad on a phone: the number pad no longer jumps out by itself. A small 123 button floats in the bottom corner; tap it and the pad opens over the bottom of the model. The model stays the size it was. Hide makes it small again.\nSketchpad on a phone: the tool you picked shows its name next to its icon, so a tap on any tool tells you what it is.",
-  "pub_date": "2026-12-06T03:12:41.774Z",
+  "version": "0.7.30",
+  "notes": "A new job on a phone shows how to add a cabinet\nOn a phone, a job with no cabinets yet has a big \"+ Add a cabinet\" button at the top of the drawing. It opens the Cabinet list, where cabinets are added. It goes away once the job has a cabinet.",
+  "pub_date": "2026-12-06T03:35:49.221Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDcxa3Y5U3FmOEh2YyszMFBpR1NBeFlHTWpQandxeU9TNzFnVStpVjJiTDR4c29jZnRhUHF2eGdsaFJsNmFlb0s2WEdwSGp3ZTliUUhsblFMUmFXVkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI2NzYwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4yOQpVZlRoV2VjYUZ0UFU5cE0vSU1leWZjSUtmYWlHT29heHhkeEVJQ1VjRFBFSk9pK1pYa1lwUWVrR2Fnc1JLZE1SeFNPaytwa2U4WnBKcTZ5bnFkZGJBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.29_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlKS214d3RXSEkvQ01IbHIvQzR3UFI5UUw2WktUUjVidkZRMUY0b0I2Y1NzWW8rUTNGakgvWjlZeFlnd294dDlZdzloM0pKUEpySFp5YXJ0SFhidmdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI4MTQ3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4zMApnT01Gd0lvRk9ZODFLbGVZZTFKc0xuVGhkdVZYcG9JVHpSb0ZkTk5LZUk0UDFBa2pKTXJwMDR6VGdrd0VwclA5TjA1U2tWVzRCNHRxcC83UjMwVGdEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.30_x64-setup.exe"
     }
   }
 }
