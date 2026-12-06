@@ -1,11 +1,11 @@
 {
-  "version": "0.7.31",
-  "notes": "The Sketchpad walkthrough points at the tool to pick\nThe side table walkthrough now shows you where the tool is: the tool the step needs pulses, with a small hand pointing at it, until you pick it. On a phone the tool strip slides over to it and shows its name.\n\"Copy it into four legs\" points at Copy first, then at Select and Copy again for the second pair.",
-  "pub_date": "2026-12-06T04:25:51.642Z",
+  "version": "0.7.32",
+  "notes": "A tablet's top bar is half as tall, and no brown bars on the room plan\nOn a tablet or any touch screen, the room plan no longer shows thick brown bars on fridge panels and fillers. Those are the finger-sized areas for grabbing a thin piece: they still work, they just aren't painted.\nInside a job on an upright tablet the top bar takes two rows instead of four, so the drawing gets about 100 more pixels of height.",
+  "pub_date": "2026-12-06T05:39:34.858Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJIa0UzaU5xTndlMTg3dzRoVHh0NmF5MzBaMEdUaDM1VmhiOU9DaS9OYmlTVGZ5TW51WFV4QWVZQWVDZUVOR1hNQlA5aHBlaEhCK0VvRTBwcUJMbEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTMxMTUwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4zMQpqMlFhbkJRZlUyeVBsNFRqcm9DRnhFTm1GWElCNnkybEdvZnhaL3RCMmh0U0xzQk1SQjI0dUVrVmtFRkoyZ1JpUG9Ddk5vKzdMckVPNWlIZ0txN1VCQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.31_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDlPcUVtK0VxdDhxSCtFTUpXZXJFOHV2cnlpWFk2blVmY2NnNHlQaEpzT3lsRnVRKytyNjNmOFgyM3dSTk1zRllVd0RWSEh4Ti9BVTRPd2o0cGRqdmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM1NTczCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4zMgo5cG5jd084QmdpVzhCTWxDcWxyaTVRQkpPdm0wRnBvYUJIZ3BUbnJHMW9nVEx4WmxHbFNDUjYxTFlFZ3A0ZWxac1JQV2hZZ3l1UWRwSWpSTnpiYzZBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.32_x64-setup.exe"
     }
   }
 }
