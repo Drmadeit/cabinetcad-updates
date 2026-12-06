@@ -1,11 +1,11 @@
 {
-  "version": "0.7.47",
-  "notes": "A keyed-in board can be aimed along red, green or blue\nWith the Board tool, tap where the board starts, then pick red, green or blue on the number pad and key in its length. On a phone a keyed-in board always ran along red, because there was no mouse to point the way.\nThe box beside the board says which way it will run (\"along green\") and when it is flipped to the other side of its line.",
-  "pub_date": "2026-12-06T18:35:53.433Z",
+  "version": "0.7.48",
+  "notes": "On a phone the notes button by the job name is no longer cut off\nThe round notes button beside the job name on a phone shows whole. Its bottom edge was cut off by the row of page tabs under it.",
+  "pub_date": "2026-12-06T19:36:19.122Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNkdk9ucUlGSWhpT2Y0YkJ1djFQUDlOK0kzYkUyWjAwOVM1dnMrTkM5TXY4d0ZDWVZReU56UVJUbzJFVFV4QTBGR3pXek0xV09VQXVKbDJaRHd6UWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTgyMTUxCWZpbGU6Q2FiaW5ldENBRF8wLjcuNDdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy40NwplZnFoVUlZd25BUWlTcUh4SWljblVvR0JkczRCWldpZU94YnNPamc5NE9PRHdiZ2c1aHc1Qmw3bGtMd0JUNWlQRTZWczMxS0NJRzdVb1R5a2FLcTZCZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.47_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlxYjZLSTJDOTZYSUhCaUFpVGM3V3N0VDg2REZBZ1ZoSGhVODdEcHJBaHV2WGZmczhhdkdiVzFNR2RIdXJhYTFidHo1ZUU5UjB5UnAxNEtuSEpGU1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg1Nzc3CWZpbGU6Q2FiaW5ldENBRF8wLjcuNDhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy40OApPM2gwV3JRZ3djRjE1NlhDL2hTWlZuSWJsNitXdEFLaVl6RFA5WnROaTNPM2tRVkRwR1Fmci9Na0x2UnZpUnlscmU4bGNKUVZCZ21za1pyanhGS3JBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.48_x64-setup.exe"
     }
   }
 }
