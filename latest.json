@@ -1,11 +1,11 @@
 {
-  "version": "0.7.38",
-  "notes": "The side table walkthrough says so when the top misses a leg\nA top that isn't over all four legs no longer moves the walkthrough on. The step stays put and says: undo it, then draw from one leg's outer corner to the opposite leg's. On a phone the one-line card shows it too.\nDragging a copy or a move with a finger, the readout no longer talks about the Ctrl key.",
-  "pub_date": "2026-12-06T11:36:28.477Z",
+  "version": "0.7.39",
+  "notes": "The side table walkthrough can be finished by touch on a phone\nDrawing the top by touch: the steps now say to tap the top of a leg near its outer corner, not the corner itself. A finger on the very corner often landed on the leg's side, and the top stood up on edge.\nA piece that isn't a top over all four legs (short of a leg, or stood on edge) keeps the walkthrough on that step and says to undo it and draw again.",
+  "pub_date": "2026-12-06T12:43:39.538Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFTMUtKYTI5S3NVNUNucUlYZ2x3cm9qQ1IrNFlnU1ZML3lXd05BOWxWdFJQbE1DTjkzcnJDNXNTcFE4TkpOL3FkY01Yc2l5SWFKaEZFdjAzajVFSUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTU2OTg2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4zOApEVE92ODRQcXExUkJGN0tEZnJxb2J2MHhVcjV5SWcvSE1GOHYxSW9Ic3pPV2EycWp0enA4N3RTY0txRjdiV3p4Ynp3YktPdWtacWZrRk53Z05XbDBCQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.38_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC80dHBtbTc0Uis5THdvV2YvOThENWhsbTd6d0tEazR5VTFwTkRFMGdnL1htdGdiOWRYTmpEazQ1TUQyT0JmdldTTENFNDZ6WWx2UFNUZWNtQ2p1SVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTYxMDE3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4zOQpueEZYbmtaaG00VHNoVytoK2NPaW41WE1hZ0VBZUVkeVJYNjJjcUlZMjVIR1BydEsrc1lLNTBvYmF0RW4xQ0d0a3VxaGdYWWRjbEpwQnhTTDFKcXhBdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.39_x64-setup.exe"
     }
   }
 }
