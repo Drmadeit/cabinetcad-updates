@@ -1,12 +1,12 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.7.32 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.32_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.7.33 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.33_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.7.32: A tablet's top bar is half as tall, and no brown bars on the room plan
+What's new in 0.7.33: A tablet's pages fit the screen exactly
 
-- On a tablet or any touch screen, the room plan no longer shows thick brown bars on fridge panels and fillers. Those are the finger-sized areas for grabbing a thin piece: they still work, they just aren't painted.
-- Inside a job on an upright tablet the top bar takes two rows instead of four, so the drawing gets about 100 more pixels of height.
+- On a tablet every page was a hair (8 pixels) wider than the screen, so pages could slide sideways a little and the Hood and Drawer builders' right edge sat under the edge of the glass. Pages are exactly the screen's width now.
+- Drawer builder on a tablet: a long material name in the parts table goes onto a second line instead of being cut off.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.

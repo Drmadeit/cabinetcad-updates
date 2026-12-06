@@ -1,11 +1,11 @@
 {
-  "version": "0.7.32",
-  "notes": "A tablet's top bar is half as tall, and no brown bars on the room plan\nOn a tablet or any touch screen, the room plan no longer shows thick brown bars on fridge panels and fillers. Those are the finger-sized areas for grabbing a thin piece: they still work, they just aren't painted.\nInside a job on an upright tablet the top bar takes two rows instead of four, so the drawing gets about 100 more pixels of height.",
-  "pub_date": "2026-12-06T05:39:34.858Z",
+  "version": "0.7.33",
+  "notes": "A tablet's pages fit the screen exactly\nOn a tablet every page was a hair (8 pixels) wider than the screen, so pages could slide sideways a little and the Hood and Drawer builders' right edge sat under the edge of the glass. Pages are exactly the screen's width now.\nDrawer builder on a tablet: a long material name in the parts table goes onto a second line instead of being cut off.",
+  "pub_date": "2026-12-06T06:36:45.991Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDlPcUVtK0VxdDhxSCtFTUpXZXJFOHV2cnlpWFk2blVmY2NnNHlQaEpzT3lsRnVRKytyNjNmOFgyM3dSTk1zRllVd0RWSEh4Ti9BVTRPd2o0cGRqdmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM1NTczCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4zMgo5cG5jd084QmdpVzhCTWxDcWxyaTVRQkpPdm0wRnBvYUJIZ3BUbnJHMW9nVEx4WmxHbFNDUjYxTFlFZ3A0ZWxac1JQV2hZZ3l1UWRwSWpSTnpiYzZBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.32_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlOTXRabjl5TnNDaTl3cmNyWjVaTjEzcHZhY2VuSHB6Q2h6dVhKMTZYaUx5UTQ2UW9MdkZjY0VrWkF2Sm5RM0JpUklvQ0NoMnQ5MjJmSDZ1dXgrdHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM5MDA0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4zMwpFdytvWk1Nd05uWERwY2QrSWZiNXZWM2lhU1RHTnhIK2NOd2lHdWo2ZjgrbnFkKy9uRUVPQ29NdXNaS0gvU0orRTZhMzJJQUlBL3pvWHdzZEQ3THdEUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.33_x64-setup.exe"
     }
   }
 }
