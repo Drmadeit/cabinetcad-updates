@@ -1,11 +1,11 @@
 {
-  "version": "0.7.63",
-  "notes": "Sketchpad: change some of a row on their own\nRight-click a piece in a row and choose Pick every other one: it picks that piece and every second one from it.\nWith several linked pieces picked, right-click and choose Change these on their own. Change one of them and only those change: every other slat taller, the end posts thicker.\nThey keep their places in the row, so One more, One fewer and the spacing still work on the whole row.",
-  "pub_date": "2026-12-07T12:34:06.261Z",
+  "version": "0.7.64",
+  "notes": "Make door: a panel raised with a cove or an ogee\nMake door has two more panels under Your own: Raised, cove and Raised, ogee.\nCove is a scoop from the flat up to the panel's face, with a crisp line where it meets the face. Ogee is an S: a scoop low down, rounded over into the face.\nBoth can have any rails, inside edge and outside edge, and can be saved as a style of your own.",
+  "pub_date": "2026-12-07T13:35:36.489Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHkvYXlZMFkwKzU3MVVlcWJvT01wMitaczEvN3VOcVFYRUE0R0cvc3Z1Z0NJOEoyMVhzNHJwRVNHa3hwODBIUWthN1ZnYzdZZ0hTVTk4c3RpKzkxVVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQ2ODQ1CWZpbGU6Q2FiaW5ldENBRF8wLjcuNjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy42MwpHYnEzb2pzUkU3SGhpZWpwVFAvQ3RCYy9YYXZqd2lwK2pRaGRVclNkT1lXaS9EVUd0SXJ5emVsREtWWWZMT3hYN052UERSc1d1ZU50akxXSkhvR0FEUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.63_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRNWGJyWFJUT2lRUTRrMTcweHBYYkVVNnUwR0xpekt5anZETmMrNklkMHYydVBwY3M1c09tdjFBZGVRR20rSnoxN1JXOEFZUzVrMUNBZmRtblVzOXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjUwNTM0CWZpbGU6Q2FiaW5ldENBRF8wLjcuNjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy42NAo4MVJOYTFsTWpvZEhGcThKL0NVYldTTTdoZ2o1NmJadVhlZXlWN1Y2YmNPUTdMTFg5TUkrQnlSV0cwWWxuZzVmNW9qRHR6aWthb3BQMUl0NC9hTkFDUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.64_x64-setup.exe"
     }
   }
 }
