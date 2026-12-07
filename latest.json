@@ -1,11 +1,11 @@
 {
-  "version": "0.7.58",
-  "notes": "Make door: a raised panel, and a bead on the inside edge\nYour own door has a third kind of panel, Raised: the middle stays at the face, with a flat and a bevel cut all round it inside the frame.\nThe inside edge has a sixth shape, Bead: a small half round at the rim with a step beside it.",
-  "pub_date": "2026-12-07T07:36:18.773Z",
+  "version": "0.7.59",
+  "notes": "Sketchpad: a row of pieces that stays a row\nRight-click a piece and choose Make a row…: say how many, which way (right, left, back, front or up) and how far from one to the next. Slats, shelves, balusters.\nIt stays a row. Right-click any piece of it later for One more, One fewer, or a new spacing, and the whole row moves to suit.",
+  "pub_date": "2026-12-07T08:39:51.575Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDMvWXd1Y2l6SC9IVUpXODcrRmM4SFdNbUpHV241aEtWREs1TG0wOGhhWHhLTkZGVmNaWHYxS1RZQzFmL1FMZDNndTVvd0tEMkVRQldkTHFzM2JoSlF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI4OTc3CWZpbGU6Q2FiaW5ldENBRF8wLjcuNThfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy41OAozWmtqcVZXWnRxbGhPZHp4dU9NZCtIOWZVWDlzc2JzbFB6OFZXVnp1cklHRlZLY0V6YUs1Yk5Xa3IycmpxR0pnNi9uSG9ibFNMOEJJR1R0N1R1a1FBdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.58_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhtUHE4aGpLVC80bzQ1STRUTDgzMmxBd05WRUZnekk3Y1p3VGJtR2szdTQ3T0RnRWZDMkdjM2VoTUJDZDgwQlZDOVdCd2RyU0ljaUIrY3I2OHFnM0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjMyNzI1CWZpbGU6Q2FiaW5ldENBRF8wLjcuNTlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy41OQp1NzRRdDY5c2p4Wk5iNElKN1QyNS9TVmFVM216YUMwOHR4TjhsM3dKUmJrTEJScDF1VzAxRjUvckJTREZKZmZIK0pqSzJoRVdXNkx5RFo5clU4eGdCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.59_x64-setup.exe"
     }
   }
 }
