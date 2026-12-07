@@ -1,11 +1,11 @@
 {
-  "version": "0.7.68",
-  "notes": "Sketchpad: a face frame on a face\nRight-click a face in Sketchpad and choose Face frame…: two stiles the full height and two rails between them, drawn standing on that face.\nTwo buttons pick whether the frame runs past each side by your shop's overhang or sits flush.\nThe four pieces are one group, drawn in one step: one Undo takes them away.",
-  "pub_date": "2026-12-07T17:36:24.351Z",
+  "version": "0.7.69",
+  "notes": "Sketchpad: drawer fronts on a face\nRight-click a face in Sketchpad and choose Drawer fronts…: pick 1 to 6, and that many slab fronts are drawn standing on that face, all one height.\nTwo buttons pick whether they sit inside your shop's reveals or run edge to edge.\nThe fronts are one group, drawn in one step: one Undo takes them away.",
+  "pub_date": "2026-12-07T18:37:52.119Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9QT0VzWDAzOGpwNHkvSnJ4c1hNQjFsQWFCeUZ4NEJUR29ReTV1VTd1OEVobFVTSzJjbmtKNmJvRk5jelBueXk0cndkUjJMMUxCZk1vTTF1WTBBMmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjY0OTgzCWZpbGU6Q2FiaW5ldENBRF8wLjcuNjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy42OAppdTNHY2haVnJrUXQwWSs2L1o5VGx3dmVFdUl1UXVnUzZLRGVGNlpPcjFxRTc0T2krcDJ0NklndHA4ZUt4Z3NyK24wQlgrQnF6MVM5Rms0aEdoaStBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.68_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhYQU5XS0Y3OVJmZk5YNW5ZRXJaV2hZYXg4THR5ZlNCY1ZhWjVyNEgrUGx5dFAwaklXMWlraGhBM25BUFZzSEdYZTI4RHZlUkt3aDIxc0lTdUk5UmdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjY4NjcwCWZpbGU6Q2FiaW5ldENBRF8wLjcuNjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy42OQp6MnJYUHpmM2thYlNNSGlWd0VQSkdWempsNlVJVE5NcDBleFB2VHk0SHRNbk5IbmNUcTFCbENTSGF4cVgyZUUvSmVvWVhpQzhxV3gzbjdObHJBSVNBdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.69_x64-setup.exe"
     }
   }
 }
