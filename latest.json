@@ -1,11 +1,11 @@
 {
-  "version": "0.7.64",
-  "notes": "Make door: a panel raised with a cove or an ogee\nMake door has two more panels under Your own: Raised, cove and Raised, ogee.\nCove is a scoop from the flat up to the panel's face, with a crisp line where it meets the face. Ogee is an S: a scoop low down, rounded over into the face.\nBoth can have any rails, inside edge and outside edge, and can be saved as a style of your own.",
-  "pub_date": "2026-12-07T13:35:36.489Z",
+  "version": "0.7.65",
+  "notes": "Sketchpad: shelf-pin holes on a face\nRight-click a face in Sketchpad and choose Shelf-pin holes…: it says the rows it will drill, and one button drills them.\nThe rows run the long way of the face: a front row, a back row, and a middle row on a deep side. Two buttons pick which edge the front row is nearest.\nThe hole size, depth, spacing and setbacks are your shop's shelf-pin settings, the same ones the cabinets use.",
+  "pub_date": "2026-12-07T14:36:29.548Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRNWGJyWFJUT2lRUTRrMTcweHBYYkVVNnUwR0xpekt5anZETmMrNklkMHYydVBwY3M1c09tdjFBZGVRR20rSnoxN1JXOEFZUzVrMUNBZmRtblVzOXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjUwNTM0CWZpbGU6Q2FiaW5ldENBRF8wLjcuNjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy42NAo4MVJOYTFsTWpvZEhGcThKL0NVYldTTTdoZ2o1NmJadVhlZXlWN1Y2YmNPUTdMTFg5TUkrQnlSV0cwWWxuZzVmNW9qRHR6aWthb3BQMUl0NC9hTkFDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.64_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDliSUR5c05IR2lwaVc1Yno2YkJ3d0tQclBnMVRuck9Sc0twbGxYNUdQUXZ2K1NGdmUySW15L0FMRUo1QkdRVU52SnJvRlp3VVJMS3ZDM1N5ZlY1alFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU0MTg4CWZpbGU6Q2FiaW5ldENBRF8wLjcuNjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy42NQo5TzJaUnhWVlM1KzhVQVZpZys4VmsxMHVKbUV3SjArdUpiYkg1SU9rK055NkI1b2l6WG9FdWdNUzhFTERoWWY4aHdwWW9pZ3FuOGZOc3JRVTBUa1lEUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.65_x64-setup.exe"
     }
   }
 }
