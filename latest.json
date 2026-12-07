@@ -1,11 +1,11 @@
 {
-  "version": "0.7.55",
-  "notes": "Make door: pick your own panel, rails, inside edge and outside edge\nMake door has a new part at the bottom, Your own: pick the panel (recessed or flat), the rails (full or narrow), the inside edge (square or bevelled) and the outside edge (square, eased or bevelled), then press Make this door.\nThe sizes are said in words as you pick, so you see what you'll get before you make it.",
-  "pub_date": "2026-12-07T04:39:23.315Z",
+  "version": "0.7.56",
+  "notes": "Make door: keep your own door as a named style\nUnder Make this door there's a name box: type a name, press Save style, and the door you picked is one of your shop's own styles.\nYour styles are listed first in Make door, under Yours. One click makes the door; the small × beside it takes the style away.",
+  "pub_date": "2026-12-07T05:37:23.611Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFTQ2xFN05MUUZsdDRWWUV0TWh3SnZFY3k3Ny9uSmtBSlFUK2lmQ3gwTDVmMWRMampnZGI4aWxUWGhqOHU3bE5GS3VrTzBSdkx5VnRtazd1ckxNWXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjE4MzYyCWZpbGU6Q2FiaW5ldENBRF8wLjcuNTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy41NQpxdUdsTjM1WjBleWI4aGIzakhiNEIreXpqNnFaeVhYajdDYnVoVE1zQW16YzRUSWs2eGNHQUNHVllHYW5aRFYzQy9mekZxeEY3NjNPaURzZnpGU29CQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.55_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHd1a3h6ZnV5d1I4S0pIK3VFbVRzbjczSFhzdVpGSDR1NExoNW5nT1JqVHM4N3RZcGwzWjNVM3BKU2t2bHpxS0JhTGJzUlY0SmRDdEUwd3JBL3d1blE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjIxODQyCWZpbGU6Q2FiaW5ldENBRF8wLjcuNTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy41Ngo2eHR4WVpmWVQwM3p4Z1JiTW5YS0dHaGhZTFFJUXBoK3N5NDNHYm9VQnhRRjZENE1oUFQyVHlldGlIN2J0NFAxS2pZWFhKWWE3OFByZVU1YnN0NUlCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.56_x64-setup.exe"
     }
   }
 }
