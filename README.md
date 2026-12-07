@@ -1,12 +1,12 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.7.66 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.66_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.7.67 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.67_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.7.66: Sketchpad: a run of like steps is one chip
+What's new in 0.7.67: Sketchpad: metric holes read in millimetres
 
-- Thirty shelf-pin holes are now one chip in the step list, "30 × hole", instead of thirty chips saying the same thing.
-- Click the chip to see each step; the small arrow on the first one folds them back into one.
+- A 5 mm shelf-pin hole now reads "⌀5 mm" in the step list, not the nearest inch fraction. The same for 8 mm, 35 mm and any other whole-millimetre hole that is no inch drill.
+- Inch sizes (1/4", 3/8", 1") still read the way the job does.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.

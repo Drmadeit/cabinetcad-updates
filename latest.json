@@ -1,11 +1,11 @@
 {
-  "version": "0.7.66",
-  "notes": "Sketchpad: a run of like steps is one chip\nThirty shelf-pin holes are now one chip in the step list, \"30 × hole\", instead of thirty chips saying the same thing.\nClick the chip to see each step; the small arrow on the first one folds them back into one.",
-  "pub_date": "2026-12-07T15:36:40.158Z",
+  "version": "0.7.67",
+  "notes": "Sketchpad: metric holes read in millimetres\nA 5 mm shelf-pin hole now reads \"⌀5 mm\" in the step list, not the nearest inch fraction. The same for 8 mm, 35 mm and any other whole-millimetre hole that is no inch drill.\nInch sizes (1/4\", 3/8\", 1\") still read the way the job does.",
+  "pub_date": "2026-12-07T16:36:41.959Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtRWmRHMVhCT1BTL21OaEJOY1lLd3FXSEVOaDZ4eDlzRUtOcmduc0lraDJtcUNsQkFDZHFTcFk3S3g0Z0FjbTZ3c0VxVVNwVVdjZnlXOUJPVmNCT0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU3Nzk5CWZpbGU6Q2FiaW5ldENBRF8wLjcuNjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy42NgpPVm9aT0dOc1FYUjlDVHcva1B4MFVJQWYvOGlDUms5eTJDZXpmUWh4b1h2L3VadXZyQWJ5c1JIa3RUTkMxSGdBY3Y0YTFBQnBHNGxmaFJpcWZGUUdBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.66_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHcxTm5Xc25zLy9nbFIweVhyL2FNc21lSkFGenlnTUFMaE1TOC9mdThkS0J1SVZyaWxKQ3NPQW4raVB2R0lrWmRVbGRVMzdBODVPMTIwVEcwM1ZxQ3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjYxNDAwCWZpbGU6Q2FiaW5ldENBRF8wLjcuNjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy42NwpDeTZrSndwZXlScndhdjBZM2RtOTJLM1RIWkcwd28wdWpzSFNqZnBUV1VPS0x1M0lBd0lNU2VyMXoydTcvSkF3ZnZZNlNmOVpyYTlJMklnRENwS0hCdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.67_x64-setup.exe"
     }
   }
 }
