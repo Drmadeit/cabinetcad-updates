@@ -1,12 +1,12 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.7.57 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.57_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.7.58 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.58_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.7.57: Make door: rounded, cove and ogee inside edges
+What's new in 0.7.58: Make door: a raised panel, and a bead on the inside edge
 
-- Your own door has three more inside edges to pick: Rounded, Cove and Ogee, next to Square and Bevelled.
-- Each runs round the panel on the inside edge of the stiles and rails and meets itself in a miter at each corner. You can save one as a style of your own.
+- Your own door has a third kind of panel, Raised: the middle stays at the face, with a flat and a bevel cut all round it inside the frame.
+- The inside edge has a sixth shape, Bead: a small half round at the rim with a step beside it.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
