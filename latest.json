@@ -1,11 +1,11 @@
 {
-  "version": "0.7.59",
-  "notes": "Sketchpad: a row of pieces that stays a row\nRight-click a piece and choose Make a row…: say how many, which way (right, left, back, front or up) and how far from one to the next. Slats, shelves, balusters.\nIt stays a row. Right-click any piece of it later for One more, One fewer, or a new spacing, and the whole row moves to suit.",
-  "pub_date": "2026-12-07T08:39:51.575Z",
+  "version": "0.7.60",
+  "notes": "Sketchpad: Copy then x4 or /4 makes a row that stays a row\nCopy a piece, then type x4 or /4 and Enter: the pieces are now one row. Right-click any of them later for One more, One fewer or a new spacing.\nFixed: /4 after a copy put the in-between pieces past the far end. They now land between the first piece and the copy, evenly spaced.\nA piece in a row has Pick the whole row on its right-click menu, to move, turn, group or paint the row together.",
+  "pub_date": "2026-12-07T09:36:23.250Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhtUHE4aGpLVC80bzQ1STRUTDgzMmxBd05WRUZnekk3Y1p3VGJtR2szdTQ3T0RnRWZDMkdjM2VoTUJDZDgwQlZDOVdCd2RyU0ljaUIrY3I2OHFnM0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjMyNzI1CWZpbGU6Q2FiaW5ldENBRF8wLjcuNTlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy41OQp1NzRRdDY5c2p4Wk5iNElKN1QyNS9TVmFVM216YUMwOHR4TjhsM3dKUmJrTEJScDF1VzAxRjUvckJTREZKZmZIK0pqSzJoRVdXNkx5RFo5clU4eGdCUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.59_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVqaXJKdTBMdHFrcjRnWlF5R2tkYUFUT0Y3SklSQ1l2UFdhbE5XU0xjZTJIOUhYQ0MwR0cyOEpJbU1xSFBPaWQ5WTRvUWl2VGI2NEppOVZQeDJpc2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjM2MTgyCWZpbGU6Q2FiaW5ldENBRF8wLjcuNjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy42MApWZ2Q1OGFtYVpEL2Z1ZXQ3Qy9uZGpabGJiQmNxTWJjTHduNFl4My8veVFTWVY0b2UrTm9CTUdja2NHbkhaVTFHSXBYV290dGRNMHNWR2V0L0dVRjNDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.60_x64-setup.exe"
     }
   }
 }
