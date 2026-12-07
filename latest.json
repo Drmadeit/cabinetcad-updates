@@ -1,11 +1,11 @@
 {
-  "version": "0.7.69",
-  "notes": "Sketchpad: drawer fronts on a face\nRight-click a face in Sketchpad and choose Drawer fronts…: pick 1 to 6, and that many slab fronts are drawn standing on that face, all one height.\nTwo buttons pick whether they sit inside your shop's reveals or run edge to edge.\nThe fronts are one group, drawn in one step: one Undo takes them away.",
-  "pub_date": "2026-12-07T18:37:52.119Z",
+  "version": "0.7.70",
+  "notes": "Sketchpad: mid rails and mid stiles on a face frame\nFace frame… on a face's right-click menu now has Mid stiles and Mid rails: none, 1, 2 or 3 of each.\nThey split the frame into equal openings, and the menu says how many openings and their size before you draw.\nThe whole frame is still one group, drawn in one step.",
+  "pub_date": "2026-12-07T19:34:53.087Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhYQU5XS0Y3OVJmZk5YNW5ZRXJaV2hZYXg4THR5ZlNCY1ZhWjVyNEgrUGx5dFAwaklXMWlraGhBM25BUFZzSEdYZTI4RHZlUkt3aDIxc0lTdUk5UmdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjY4NjcwCWZpbGU6Q2FiaW5ldENBRF8wLjcuNjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy42OQp6MnJYUHpmM2thYlNNSGlWd0VQSkdWempsNlVJVE5NcDBleFB2VHk0SHRNbk5IbmNUcTFCbENTSGF4cVgyZUUvSmVvWVhpQzhxV3gzbjdObHJBSVNBdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.69_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHl5b0d3dFdjdmcxbjdia05KSnMxTklBNnZ2QmV4TkNsYXB5eWM4N3NhbHhtTFowb29acmg0TnhWcUJiYnNGMmV0QW9yZUpSM3Z0WlJHRDJ4QXNUcHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjcyMDkxCWZpbGU6Q2FiaW5ldENBRF8wLjcuNzBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy43MAphZmJBSFh2OXlBcnBRcXlib0hSQSswK2VCMXlhaW1uZ0dnNFdLczJ5MGl3MXlSbjhSaDhJcm96YlRseE52eVZhYWl0dmpvek1iRnpodGxJN0NZN1pCdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.70_x64-setup.exe"
     }
   }
 }
