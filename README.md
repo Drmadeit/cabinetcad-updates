@@ -1,13 +1,13 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.7.70 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.70_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.7.71 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.71_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.7.70: Sketchpad: mid rails and mid stiles on a face frame
+What's new in 0.7.71: Sketchpad: a set-height top drawer front
 
-- Face frame… on a face's right-click menu now has Mid stiles and Mid rails: none, 1, 2 or 3 of each.
-- They split the frame into equal openings, and the menu says how many openings and their size before you draw.
-- The whole frame is still one group, drawn in one step.
+- Drawer fronts… on a face's right-click menu now has Heights: All equal, or your shop's top drawer front height on top.
+- With the top front set (7" to start), the fronts below it share what's left equally.
+- The menu says each height before you draw.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
