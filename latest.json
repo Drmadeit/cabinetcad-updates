@@ -1,11 +1,11 @@
 {
-  "version": "0.7.56",
-  "notes": "Make door: keep your own door as a named style\nUnder Make this door there's a name box: type a name, press Save style, and the door you picked is one of your shop's own styles.\nYour styles are listed first in Make door, under Yours. One click makes the door; the small × beside it takes the style away.",
-  "pub_date": "2026-12-07T05:37:23.611Z",
+  "version": "0.7.57",
+  "notes": "Make door: rounded, cove and ogee inside edges\nYour own door has three more inside edges to pick: Rounded, Cove and Ogee, next to Square and Bevelled.\nEach runs round the panel on the inside edge of the stiles and rails and meets itself in a miter at each corner. You can save one as a style of your own.",
+  "pub_date": "2026-12-07T06:39:25.571Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHd1a3h6ZnV5d1I4S0pIK3VFbVRzbjczSFhzdVpGSDR1NExoNW5nT1JqVHM4N3RZcGwzWjNVM3BKU2t2bHpxS0JhTGJzUlY0SmRDdEUwd3JBL3d1blE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjIxODQyCWZpbGU6Q2FiaW5ldENBRF8wLjcuNTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy41Ngo2eHR4WVpmWVQwM3p4Z1JiTW5YS0dHaGhZTFFJUXBoK3N5NDNHYm9VQnhRRjZENE1oUFQyVHlldGlIN2J0NFAxS2pZWFhKWWE3OFByZVU1YnN0NUlCUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.56_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDlEVThTZFBwQVNHKzZyL1o5Q045QnMyRHIrclR0T2lHQTRyU0hJc1V2YlJEekFZQTgvN1BwaDhZZDNpMUxnTkxZOFBycnhQOU5uL1BsYWRxTUUwekE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI1NTY0CWZpbGU6Q2FiaW5ldENBRF8wLjcuNTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy41NwpWTnkrZDFITnFuNndtYTVFRVozdUZZQnBVRFNtQjk1RDFRMjJyVEJrcG9jcGRWTTZsRkdiYVo2YnIxdXZwbEZ3Ym1BN0x2alE2bXY1aHYyRnVFcm9Edz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.57_x64-setup.exe"
     }
   }
 }
