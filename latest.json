@@ -1,11 +1,11 @@
 {
-  "version": "0.7.71",
-  "notes": "Sketchpad: a set-height top drawer front\nDrawer fronts… on a face's right-click menu now has Heights: All equal, or your shop's top drawer front height on top.\nWith the top front set (7\" to start), the fronts below it share what's left equally.\nThe menu says each height before you draw.",
-  "pub_date": "2026-12-07T20:34:29.311Z",
+  "version": "0.7.72",
+  "notes": "Sketchpad: a drawer opening on top of a face frame\nFace frame… on a face's right-click menu now has Drawer opening on top: None, or your shop's top drawer opening (5-9/16\" to start).\nIt puts a drawer rail under that opening, and what's left below is shared by the openings underneath.\nThe menu says the size of the openings below before you draw.",
+  "pub_date": "2026-12-07T21:39:25.725Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC90MVNXNzEwb2hiZnpTZS9hK0dSL3ZWZlNRUkh0RnlWNkpqTFlWTVZrZW5PZWlOWXJ6eHhPM3hHUFMvaEs5UEdUeVlDaVhNQW9QcnllaDhMaTBvWVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc1NjY4CWZpbGU6Q2FiaW5ldENBRF8wLjcuNzFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy43MQpMZG53S2RKb3dhdzVEL1RneTIzYjhyN0VyRHNPQTFmSEtMaG5YOEVkYWNTeXErMUxaSmlraFBxbG9yRThqM2ZhdWZjcnNubit3OGRPTWZZNTlRUThCZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.71_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVBRFJPRmJCc0N4TFUvZFNTaThCT3l0cVVaZWZiRFN2OWhyeGVXTFJzU0tIUWtKOFh4N0tkREVWdEJNekNGeWFQU1MyOFloZEY3K013bVFmVmpTakFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc5NTY0CWZpbGU6Q2FiaW5ldENBRF8wLjcuNzJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy43MgpuY2wyMWwyR3NWNFUwTVlPWUZYRXdvejlWMXFmb3dEMWRjY0Q2cmJuOE5FcUVkUUZmWHRoSm1Gc28vWUVaV2FrYm9waXNLMjZ5UjBBaHR3RnYxcm5BQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.72_x64-setup.exe"
     }
   }
 }
