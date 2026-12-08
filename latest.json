@@ -1,11 +1,11 @@
 {
-  "version": "0.7.73",
-  "notes": "Phone: the cabinet's picture scrolls from empty space\nOn a phone, the cabinet's picture now turns only when your finger lands on the cabinet itself.\nA finger on the empty space around it, or down either edge of the picture, scrolls the page.\nTwo fingers still zoom and slide the picture.",
-  "pub_date": "2026-12-08T01:26:33.433Z",
+  "version": "0.7.74",
+  "notes": "Phone: the hood's drawing scrolls from empty space\nOn a phone, the Hood builder's drawing now turns only when your finger lands on the hood itself.\nA finger on the empty space around it, or down either edge, scrolls the page.\nThat makes every cabinet, drawer box and hood picture on a phone follow the same rule.",
+  "pub_date": "2026-12-08T01:34:45.756Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlFeU1SRW1KSVdOaFlSclc5bGFXMWhVNXBpeGpiaUZYa29paTJKWlZIZjNvKzNqNGFRTHdWZVBBRGwyRUNVeTVDbWtiaW4zd0xKL0FBcXpYTjF4OVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjkzMTkxCWZpbGU6Q2FiaW5ldENBRF8wLjcuNzNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy43Mwp0ZlFjdi9BSHZsTVFLL2hlKzFRUGRSWjQzenJvQkEveUVOWGQ4b1dGOVpOVmVSQmduV2tqRUdKVGhGdVBTMTMwaWtrNUlUbXVUSEFYamlmZ2FBVGVBdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.73_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9LKzR3UUNXL1BqVGdWcXR1b1ZYRVMySFBQc0xMNk16ZDZwSE5MUjEyUHBDVVk3V0UwbGNSdjBkSUhFVEQ1UlJEdkowV1NNRktUOHRjRWZxVllBeGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjkzNjg0CWZpbGU6Q2FiaW5ldENBRF8wLjcuNzRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy43NApjMndtd2syakFxM09YK2ZYYlF1cmkrUEVYZFo0cmRMVnVrMWlPRmZ6dlV0djFyQTMrdHlQZ094SWZ1L3BKNmlKM3pDMGpyVUpnK3J3M0hkbDRndGVDQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.74_x64-setup.exe"
     }
   }
 }
