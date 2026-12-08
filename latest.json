@@ -1,11 +1,11 @@
 {
-  "version": "0.7.78",
-  "notes": "Sketchpad: the picked piece's name is out from under the buttons\nPick a piece in Sketchpad and its name now shows in the middle of the top, one row down, where you can read it and right-click it.\nIt used to sit in the top right corner, under Bring in a file, Send to a job and Done on a laptop, and under Save view on an upright tablet.",
-  "pub_date": "2026-12-08T05:42:30.612Z",
+  "version": "0.7.79",
+  "notes": "Sketchpad: the strip of steps stays off the tool bar\nWith the tools down the left side, the strip of steps along the bottom now starts past the tool bar.\nIt used to lie across the last tools, so Name and Delete were hidden behind it on a laptop and an upright tablet.",
+  "pub_date": "2026-12-08T06:40:37.080Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9udzlqRzRwTDdtWGtDOVZrakp2U213NVRaQ1JLUXd0ejJqNUxGVVpsR2Fzb1lFYUQ5V25CMkE2WE1mN3lIUzUxVHZ3aGY0dTA4RmVwaGM2WVNsNWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzA4NTQ4CWZpbGU6Q2FiaW5ldENBRF8wLjcuNzhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy43OApWR1NwZFlTVGU4dk13by9INmIzSkRyME4zVEJIODcrVHRCOHV2NUFhaHFTYk9McnpzZSt0Qit1QWFTUFlKUkN6K1FiUVJwVi9Kd0FWYUo2ZkoyVlNDQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.78_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhPM0ZJZmt3RFJDMGZJQmlNbnNja2tXUDZRbFZMV2VFbjYxMjBGYVFiTXNJWElCVFprUnhSYlpjY1EwUDdHTktuWVpzY0tya1FONXVqa01vVndIT0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzEyMDM1CWZpbGU6Q2FiaW5ldENBRF8wLjcuNzlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy43OQp2SWxUaXJ0TE5GSXUrVHFPNE5SU3ZTWWg0Y0VacUtyaDNiaTdHYm9teVVwbnpWNnc3TjBpZTBnaHFabE5aeTYxV3VTNElkNVpUaGYwcjNsWXVGZjZBdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.79_x64-setup.exe"
     }
   }
 }
