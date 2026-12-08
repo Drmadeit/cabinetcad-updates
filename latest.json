@@ -1,11 +1,11 @@
 {
-  "version": "0.7.83",
-  "notes": "Sketchpad: tap a starting size to make it yours\nFace frame… and Drawer fronts… name the shop sizes that are still starting guesses. Each one is now a button: tap it and Job settings opens right on that size, lit up, ready to set.\nBefore, the note only said \"(Settings)\" and you had to go find each one.",
-  "pub_date": "2026-12-08T10:42:58.953Z",
+  "version": "0.7.84",
+  "notes": "Sketchpad: Make door and Shelf-pin holes open their starting sizes too\nMake door… and Shelf-pin holes… now work like Face frame… and Drawer fronts…: each starting-guess size under the menu is a button that opens that setting in Job settings.",
+  "pub_date": "2026-12-08T11:41:10.292Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9teEZ6Tlp6ajlMUW1UVWhhSlFuSmVMS1FqWjYrTkZ2Wm5TdE5lZGh4N0lYcmExYXBwR2FmODVvYks4UkdmYjRieFJMWTNIRG80b0NWQUpwUkRHelF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzI2NTc3CWZpbGU6Q2FiaW5ldENBRF8wLjcuODNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy44MwplbUZSTnoySXJQdGV6aUxCdVFGejhLaWRzSlRTVG92WUdoQWg3N1J0dElYSVRBcHV2Y09INW1SRFhGWC9BbEczR2JmRkpLTU16bWhHZ2lzbWVHYnFDZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.83_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDdGdy82MlBLSHhaTGtDRzRFV09HM2VhNks5REdEWS9icGdNSkNvYzBZUDF3Z1BpTU9rRHk2UzhUb1lzUlRteHI2SVBpYll4UjF1V2xxZWdNMUEyUEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzMwMDY4CWZpbGU6Q2FiaW5ldENBRF8wLjcuODRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy44NApXQXBIWHZWWWQrSzVNeStlU0dXSnlka0tFN3doME9iRTNtOWtuMzBldmxqRWdUZ2VxSzJWSGpDTnpTaFNnamJDZFV4UXk4Z3ZWTGhseHR0aVdhNlVCQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.84_x64-setup.exe"
     }
   }
 }
