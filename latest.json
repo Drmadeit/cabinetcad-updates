@@ -1,11 +1,11 @@
 {
-  "version": "0.7.75",
-  "notes": "Sketchpad: the side-table lesson keeps its place\nWith the Make a side table lesson open, drawing a face frame no longer moves the lesson on to its second step.\nThe lesson took the frame's two stiles for two table legs. Pieces drawn as a group are no longer counted as legs.",
-  "pub_date": "2026-12-08T02:40:46.033Z",
+  "version": "0.7.76",
+  "notes": "Sketchpad: fronts on a face frame's openings\nFace frame… on a face's right-click menu now has Fronts on the openings: None or Slab fronts.\nSlab fronts draws a front over each opening, standing on the frame and lapped onto it by your shop's face-frame overlays.\nTwo fronts sharing a mid rail or mid stile each lap onto it and leave your shop's gap between them.",
+  "pub_date": "2026-12-08T03:40:55.219Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDYyN2Y4bVBpd2FybEVyK0I1KzNaVExCN0FMUjZyekJuejVwalhUaXVjMDl5Y2dvUExPWjZmTWxHQnB6WjUrUlVKQzhhR0RIWEo3dGFkaUZuQW1ON3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njk3NjQzCWZpbGU6Q2FiaW5ldENBRF8wLjcuNzVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy43NQpXMTh4M2MrKzdpc3NvMG95NHZLU1VZK21tNTQ3eUt3SmRIVHZaQ0V0TlJ6YjEvS0IvU25OT0UxTklSQUcwcmFzNXF6c0lnQmdoTjNHZFZsZnJ2akNCUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.75_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9oV3dmY3ZuNGo0OXBma2E1aTdBc2l6SkowdFZ2UzhZL1VnVGNiOXRPc2FSeFFwa1JxUDd5dFNZdFB6MW53b2NNTldlRUxDMnkrajN3SS8xaWNGZFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzAxMjUzCWZpbGU6Q2FiaW5ldENBRF8wLjcuNzZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy43Ngp6SDZhMkpBaFVBZVRCOU5URGNlZnhxTHFQU2FLeUMybTZGVDArZ2NvQlVOVTdSVUF0bkpFVDJMNzF3VG5tUExsbHJMY0poQUFCNmhRK1g2azNLc3pCZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.76_x64-setup.exe"
     }
   }
 }
