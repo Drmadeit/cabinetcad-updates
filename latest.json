@@ -1,11 +1,11 @@
 {
-  "version": "0.7.84",
-  "notes": "Sketchpad: Make door and Shelf-pin holes open their starting sizes too\nMake door… and Shelf-pin holes… now work like Face frame… and Drawer fronts…: each starting-guess size under the menu is a button that opens that setting in Job settings.",
-  "pub_date": "2026-12-08T11:41:10.292Z",
+  "version": "0.7.85",
+  "notes": "Hood builder: a convex front's fields say front, not dome\nA convex front hood showed \"Dome skin\" and \"Dome curve\" in its Shape fields. They now read \"Front skin\" and \"Front curve\". A dome keeps its own names.",
+  "pub_date": "2026-12-08T13:41:25.164Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDdGdy82MlBLSHhaTGtDRzRFV09HM2VhNks5REdEWS9icGdNSkNvYzBZUDF3Z1BpTU9rRHk2UzhUb1lzUlRteHI2SVBpYll4UjF1V2xxZWdNMUEyUEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzMwMDY4CWZpbGU6Q2FiaW5ldENBRF8wLjcuODRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy44NApXQXBIWHZWWWQrSzVNeStlU0dXSnlka0tFN3doME9iRTNtOWtuMzBldmxqRWdUZ2VxSzJWSGpDTnpTaFNnamJDZFV4UXk4Z3ZWTGhseHR0aVdhNlVCQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.84_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9JSXdPb01TazZKOFdJUld6U1VrNHY5aGdYeU1qU3prNkgzY1JoT1plTnpXTjlFQndrS2VlZjNIbW9hbmdpKzAzSW9JVHAxTnR2VDc3MUIrK0J6QndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM3MjgzCWZpbGU6Q2FiaW5ldENBRF8wLjcuODVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy44NQpNczZ6aW1GMGtWWDdoMlBJTUNMb1pFYnBOS0dqakxnQkRFUFh4d3JOTkozRmVYZHRmVVR2NVZIWHliN2owWWRxenVuRjRmSEJpRUJNdjZFRkZLdEtCdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.85_x64-setup.exe"
     }
   }
 }
