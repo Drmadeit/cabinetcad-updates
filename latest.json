@@ -1,11 +1,11 @@
 {
-  "version": "0.7.76",
-  "notes": "Sketchpad: fronts on a face frame's openings\nFace frame… on a face's right-click menu now has Fronts on the openings: None or Slab fronts.\nSlab fronts draws a front over each opening, standing on the frame and lapped onto it by your shop's face-frame overlays.\nTwo fronts sharing a mid rail or mid stile each lap onto it and leave your shop's gap between them.",
-  "pub_date": "2026-12-08T03:40:55.219Z",
+  "version": "0.7.77",
+  "notes": "Sketchpad: a pair of doors on a wide opening\nFace frame… with Slab fronts now draws a pair of doors where one door would be wider than your shop's pair width (23-1/2\" to start).\nThe two doors are named Left door and Right door, with your shop's gap between them.\nA drawer front is never split: it stays one piece above the pair.",
+  "pub_date": "2026-12-08T04:41:50.161Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9oV3dmY3ZuNGo0OXBma2E1aTdBc2l6SkowdFZ2UzhZL1VnVGNiOXRPc2FSeFFwa1JxUDd5dFNZdFB6MW53b2NNTldlRUxDMnkrajN3SS8xaWNGZFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzAxMjUzCWZpbGU6Q2FiaW5ldENBRF8wLjcuNzZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy43Ngp6SDZhMkpBaFVBZVRCOU5URGNlZnhxTHFQU2FLeUMybTZGVDArZ2NvQlVOVTdSVUF0bkpFVDJMNzF3VG5tUExsbHJMY0poQUFCNmhRK1g2azNLc3pCZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.76_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVNTjZEL2owQlJyK0ZaV3B3Z2FHNnZrQ1pZN2FQaFBiNnR0MHh0Nktua3BvQmhDdWJBZ0IveklVRmIvWFcxcVpDOHppdnBNRnJpLzBJREZiQ3VUVGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzA0OTA3CWZpbGU6Q2FiaW5ldENBRF8wLjcuNzdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy43Nwo5TEtnQWhSVGFiR0lGaG1DQnY3SjE4dGRFNnFKYnIrOVE3aEVaZWtlYXBKNVFPbldlbkZlV0x6S3pBSXN5VHRoL05KMXJORERaZkNRaWZrT2lqSmJDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.77_x64-setup.exe"
     }
   }
 }
