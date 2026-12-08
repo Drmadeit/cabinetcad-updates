@@ -1,11 +1,11 @@
 {
-  "version": "0.7.90",
-  "notes": "Search understands units, metric, address and remnant\nTyping address or customer opens Job details. It was only under File before.\nTyping units or metric finds the two settings for how sizes read and what a plain typed number means. Typing remnant, offcut or scrap finds the leftover settings.",
-  "pub_date": "2026-12-08T18:39:10.339Z",
+  "version": "0.7.91",
+  "notes": "On a phone the cut list keeps each part's name in one piece\nThe part's code now sits under its name on a phone. Sharing the line, it broke names in two: Right on one line, end on the next.\nSearch answers to more everyday words, held by tests: csv, pdf, explode, delete, dxf, accessory, units, metric, address and remnant.",
+  "pub_date": "2026-12-08T21:38:36.445Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHpKVExQK1k1VUNhL1NCNS92NVJhZXlOdm41bjd2NVlWL0QwcWFHYUNhaUxKQzA5emVmVm8rNEN5OGU5WTI4c1R6RVUreTdmUDlFLy9xUkc2SFBLTHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzU1MTQ5CWZpbGU6Q2FiaW5ldENBRF8wLjcuOTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy45MAowNTYvR2preUVONzdNdkhQOHlGbEE0Vk5PTW9MT0JZODBqSzJISDkrSWRZT3pEQUs5UUQyeTcyOG5MV1VNeVN3WTJqbjlvbUxYdTlNSjl4UXF5YUNEUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.90_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDBqTlFTRml3U0xySWVpSkxMUm5rS29uSlhHeXVobFlRWkJRcWZwbHc5VDhvM00xQWFyN3FqcDQyUnhzUyt3NWFRV1Z3a3F5YkZCcUpPOE1CYU4xUlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzY1OTE1CWZpbGU6Q2FiaW5ldENBRF8wLjcuOTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy45MQpndm5nMi8xR3pYMzMyaThJVXZ1OU1vY3RyVkpQN1E4ZTZVVHJZTU56L0gwVENSRGUzM0M4Q0tsOUVxYXR4aGJrK1dMbnBUQUI3bUlReU5ReDdna3ZBdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.91_x64-setup.exe"
     }
   }
 }
