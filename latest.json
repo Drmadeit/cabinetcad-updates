@@ -1,11 +1,11 @@
 {
-  "version": "0.7.92",
-  "notes": "On a phone the History page says History at the top\nHistory opened on a phone with no name anywhere and Design lit in the strip of pages. It now keeps its own title.\nPages that have a button on that strip (Cut list, CNC, Drawings, Purchase list) are unchanged: the button names them.",
-  "pub_date": "2026-12-08T22:40:22.557Z",
+  "version": "0.7.93",
+  "notes": "Shop floor is in search\nTyping shop floor, scan or label in search now opens the Shop floor page. It had a button on the bar and nothing in search.\nOn a phone the first line of the Keyboard shortcuts list is no longer cut in half.",
+  "pub_date": "2026-12-08T23:44:05.748Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhYS08xUDFiNUlQbEcwQkhQdTJpSHo0clpOc290K3c4VE1uZ1lNRy9NamhUWjQvb1pqQVdaTmJjVE16WWNzVzZ6K2xrZHJ4SzloRkhNaVBRMjZmRUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzY5NjIxCWZpbGU6Q2FiaW5ldENBRF8wLjcuOTJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy45MgptV0M4UGhlb0krTk9rVzBPQ3Bmb2xSVWdWOTJacDdFeXozN0xlYTdkZEloVCt3QmdrRmxSa29vQ1BlSTdqc0tnWk5TTGVWVFFKSUtnanNHcnYyWmJCQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.92_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDdxaXZreDQyN0RGUUNlRVpJQVd6QnA2a1k2OUZMdEw2ZndDNzBKNXlFcDFNSU9yQkpvU0dMdStOM1gwdmhrdmIyNmlLY3VsQ0phK2NNM0JRWXNPUHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzczNDQ0CWZpbGU6Q2FiaW5ldENBRF8wLjcuOTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy45MwpVQk1jUlM0SXdsRnRqTytGS0w2L3VUVFBBSU9aMDdWU3BndnNZMVY2MHRNb29ybUxaMzNyVHlHR3NtR2s5QVZUcVpCL0JvVDlqdG5hOCtRbHJKcjJDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.93_x64-setup.exe"
     }
   }
 }
