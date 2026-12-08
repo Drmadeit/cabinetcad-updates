@@ -1,11 +1,11 @@
 {
-  "version": "0.7.81",
-  "notes": "Sketchpad: the picked piece's name clears the Pull it apart slider\nWith more than one piece drawn, the Pull it apart slider joins the top row and is taller than the buttons. The picked piece's name sat a hair under it; it sits just below it now.",
-  "pub_date": "2026-12-08T08:43:23.751Z",
+  "version": "0.7.82",
+  "notes": "On a tablet the notes button shows just its number\nOn an upright tablet the button beside the job's name read \"1 note about the jol\", cut off mid-letter, and squeezed the save status. It shows the number alone there now; tap it for the notes.\nA laptop or desktop still reads \"1 note about the job\".",
+  "pub_date": "2026-12-08T09:55:10.095Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDBoYTVkMDdkbkFqbkJFYVdRN0hVWkptQUM4WERhN3l2aVRIbWEwc3pJRDRPMG1tNmY3ZEJ5TGtDUUF2RkJKUTJaMDIwTnJmYytuTDJJVzIvRm5CR3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzE5NDAyCWZpbGU6Q2FiaW5ldENBRF8wLjcuODFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy44MQpQR0R1dktFQjFmalFnRk5BbVNnZnp4THBFM2xJenNlY2ROT1BkNXR3aEJNcUJtTzZXVnltcndjQUlaWTZFOFFYR3Zyb1lTUUlyL0NiWWZqT0tVUlVCdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.81_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVYQ3JTZk1nUzBqTGE2czBWRmpTWjJZSUNacGtJNjhlWnlXelB6YStrbktSMHJWMjAvam9mREVBMjdlQkpzVHJ5b3RyMW1IQlFMdXErYTd5cit5aGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzIzNzA4CWZpbGU6Q2FiaW5ldENBRF8wLjcuODJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy44MgpWNktRS1Ztd2VPS1ZjU0JLYlp5TExqTWF5eGdjaENxQTVlcmlSOUZXSE8zOVlOZE9GZ2RtUjJRL1MwcVFEYmJkeFFqeUFuWUJtWlNKNVVhbU9JZzVCQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.82_x64-setup.exe"
     }
   }
 }
