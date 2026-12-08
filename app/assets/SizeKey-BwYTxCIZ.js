@@ -1,0 +1,1 @@
+import{c as e}from"./core-settings-m1vmTzWW.js";import{t}from"./jsx-runtime-LKYXHABd.js";var n=t();function r(t){let r=e(t.display);return r?(0,n.jsx)(`p`,{className:`size-key muted small`,children:r}):null}export{r as t};
