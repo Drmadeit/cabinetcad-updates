@@ -1,11 +1,11 @@
 {
-  "version": "0.7.74",
-  "notes": "Phone: the hood's drawing scrolls from empty space\nOn a phone, the Hood builder's drawing now turns only when your finger lands on the hood itself.\nA finger on the empty space around it, or down either edge, scrolls the page.\nThat makes every cabinet, drawer box and hood picture on a phone follow the same rule.",
-  "pub_date": "2026-12-08T01:34:45.756Z",
+  "version": "0.7.75",
+  "notes": "Sketchpad: the side-table lesson keeps its place\nWith the Make a side table lesson open, drawing a face frame no longer moves the lesson on to its second step.\nThe lesson took the frame's two stiles for two table legs. Pieces drawn as a group are no longer counted as legs.",
+  "pub_date": "2026-12-08T02:40:46.033Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9LKzR3UUNXL1BqVGdWcXR1b1ZYRVMySFBQc0xMNk16ZDZwSE5MUjEyUHBDVVk3V0UwbGNSdjBkSUhFVEQ1UlJEdkowV1NNRktUOHRjRWZxVllBeGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjkzNjg0CWZpbGU6Q2FiaW5ldENBRF8wLjcuNzRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy43NApjMndtd2syakFxM09YK2ZYYlF1cmkrUEVYZFo0cmRMVnVrMWlPRmZ6dlV0djFyQTMrdHlQZ094SWZ1L3BKNmlKM3pDMGpyVUpnK3J3M0hkbDRndGVDQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.74_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDYyN2Y4bVBpd2FybEVyK0I1KzNaVExCN0FMUjZyekJuejVwalhUaXVjMDl5Y2dvUExPWjZmTWxHQnB6WjUrUlVKQzhhR0RIWEo3dGFkaUZuQW1ON3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njk3NjQzCWZpbGU6Q2FiaW5ldENBRF8wLjcuNzVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy43NQpXMTh4M2MrKzdpc3NvMG95NHZLU1VZK21tNTQ3eUt3SmRIVHZaQ0V0TlJ6YjEvS0IvU25OT0UxTklSQUcwcmFzNXF6c0lnQmdoTjNHZFZsZnJ2akNCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.75_x64-setup.exe"
     }
   }
 }
