@@ -1,11 +1,11 @@
 {
-  "version": "0.7.88",
-  "notes": "Type dxf in search to get part outlines for a cabinet or the whole job\nSearch now offers \"DXF outlines of every part in the job\" and, with a cabinet picked, the same for just that cabinet. One drawing per sheet part, plus a parts list.\nBefore, typing dxf found only a setting. The outlines were only reachable from the Hood builder's DXF button.",
-  "pub_date": "2026-12-08T16:40:01.437Z",
+  "version": "0.7.89",
+  "notes": "Search understands csv, pdf, explode, delete and accessory\nTyping csv or excel finds the Cut list, pdf finds Drawings, explode finds the 3D view, and accessory finds Accessories.\nWith a cabinet picked, typing delete offers to remove it. Undo puts it back.",
+  "pub_date": "2026-12-08T17:40:33.707Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHpqWXFiejBkbi92Z3g5a0d5d1o5T2xkbUlmbjgxd1EyU2pWdThNYkJSZGJGTFJDOGlDQkJSZzdrM20xY01CeSttbjJBb2czMk5GY2cvaFR6a2M1NFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ3OTk5CWZpbGU6Q2FiaW5ldENBRF8wLjcuODhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy44OApqc1gyc0JjN1RUWDhINVFwcVg5NjNYcmg1c3NiNVJpWnFodEU2MERKYTJZbEFyNkNWMGk0S3oxeCtXa1NNcVlCNFFBeTNFZUpIaVdBRG9QNjdsRTREQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.88_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlkcTd2WjFKVGh1RlF2b0dMNFpPenM3KzJiSi9SUHpJQ2ZlTUIxNnc0a0NjUlk0SHh4RWtvdnBmRGFYc24yL25adDNyZnY4MGhLUFpITlo2a3VWU3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzUxNjMxCWZpbGU6Q2FiaW5ldENBRF8wLjcuODlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy44OQpaNnVyY3c2OVZyNzFueUc2dWpYSk9XRkxQcTBDS21ZN0E4QnRUSXM2Smx2bEFHMXo3cE9YemF5Ujl5di9ZaW80MzVKeEVSa01CbDB4aTlhZ01jSjVBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.89_x64-setup.exe"
     }
   }
 }
