@@ -1,11 +1,11 @@
 {
-  "version": "0.7.91",
-  "notes": "On a phone the cut list keeps each part's name in one piece\nThe part's code now sits under its name on a phone. Sharing the line, it broke names in two: Right on one line, end on the next.\nSearch answers to more everyday words, held by tests: csv, pdf, explode, delete, dxf, accessory, units, metric, address and remnant.",
-  "pub_date": "2026-12-08T21:38:36.445Z",
+  "version": "0.7.92",
+  "notes": "On a phone the History page says History at the top\nHistory opened on a phone with no name anywhere and Design lit in the strip of pages. It now keeps its own title.\nPages that have a button on that strip (Cut list, CNC, Drawings, Purchase list) are unchanged: the button names them.",
+  "pub_date": "2026-12-08T22:40:22.557Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDBqTlFTRml3U0xySWVpSkxMUm5rS29uSlhHeXVobFlRWkJRcWZwbHc5VDhvM00xQWFyN3FqcDQyUnhzUyt3NWFRV1Z3a3F5YkZCcUpPOE1CYU4xUlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzY1OTE1CWZpbGU6Q2FiaW5ldENBRF8wLjcuOTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy45MQpndm5nMi8xR3pYMzMyaThJVXZ1OU1vY3RyVkpQN1E4ZTZVVHJZTU56L0gwVENSRGUzM0M4Q0tsOUVxYXR4aGJrK1dMbnBUQUI3bUlReU5ReDdna3ZBdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.91_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhYS08xUDFiNUlQbEcwQkhQdTJpSHo0clpOc290K3c4VE1uZ1lNRy9NamhUWjQvb1pqQVdaTmJjVE16WWNzVzZ6K2xrZHJ4SzloRkhNaVBRMjZmRUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzY5NjIxCWZpbGU6Q2FiaW5ldENBRF8wLjcuOTJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy45MgptV0M4UGhlb0krTk9rVzBPQ3Bmb2xSVWdWOTJacDdFeXozN0xlYTdkZEloVCt3QmdrRmxSa29vQ1BlSTdqc0tnWk5TTGVWVFFKSUtnanNHcnYyWmJCQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.92_x64-setup.exe"
     }
   }
 }
