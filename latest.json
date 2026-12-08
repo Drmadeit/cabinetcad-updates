@@ -1,11 +1,11 @@
 {
-  "version": "0.7.85",
-  "notes": "Hood builder: a convex front's fields say front, not dome\nA convex front hood showed \"Dome skin\" and \"Dome curve\" in its Shape fields. They now read \"Front skin\" and \"Front curve\". A dome keeps its own names.",
-  "pub_date": "2026-12-08T13:41:25.164Z",
+  "version": "0.7.86",
+  "notes": "On a phone the Hood builder's four buttons are back in one row\nCut list, DXF, Drawings and Save sit four across again at the top of the Hood builder, all the same size.\nThey had slipped to three across with Save alone on a second row, after DXF was added.",
+  "pub_date": "2026-12-08T14:38:32.902Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9JSXdPb01TazZKOFdJUld6U1VrNHY5aGdYeU1qU3prNkgzY1JoT1plTnpXTjlFQndrS2VlZjNIbW9hbmdpKzAzSW9JVHAxTnR2VDc3MUIrK0J6QndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM3MjgzCWZpbGU6Q2FiaW5ldENBRF8wLjcuODVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy44NQpNczZ6aW1GMGtWWDdoMlBJTUNMb1pFYnBOS0dqakxnQkRFUFh4d3JOTkozRmVYZHRmVVR2NVZIWHliN2owWWRxenVuRjRmSEJpRUJNdjZFRkZLdEtCdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.85_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlqY2RpV3hPRU5sZzBCNWJnVGoyaFpyL2c3RzNMdEpkVjFncE1ycVBTMkh2RitIQUN4VWdKb1NrWC9pL2NwNmFDN0cwWCttRFhQMXduOG5RVHFvTFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQwNzExCWZpbGU6Q2FiaW5ldENBRF8wLjcuODZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy44NgpnUHcrYWNoQWZ4SGwyK2hxaThmeWFlUytlNktvUUh4QVY5bmtuNGowQ2dCano3cWNMSWdxR2VIQVd4MkptR1JYTjMxNnlRZ3FlYyt3ZlVGZmZTeVZCZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.86_x64-setup.exe"
     }
   }
 }
