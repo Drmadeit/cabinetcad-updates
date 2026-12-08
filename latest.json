@@ -1,11 +1,11 @@
 {
-  "version": "0.7.80",
-  "notes": "Sketchpad: your shop says which runs through, the mid stile or the mid rail\nNew shop setting: Where a mid stile meets a mid rail. Pick the rail runs through (how it starts) or the stile runs through.\nWith the stile through, Face frame… draws each mid stile in one piece from the bottom rail to the top rail, and cuts each mid rail and drawer rail to fit between the stiles.\nThe openings come out the same size either way.",
-  "pub_date": "2026-12-08T07:41:04.902Z",
+  "version": "0.7.81",
+  "notes": "Sketchpad: the picked piece's name clears the Pull it apart slider\nWith more than one piece drawn, the Pull it apart slider joins the top row and is taller than the buttons. The picked piece's name sat a hair under it; it sits just below it now.",
+  "pub_date": "2026-12-08T08:43:23.751Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlpbHU0amJzTUxXSURZL2srL25IVUJzenVqNlNmYnFET01lYWozNXZTVmFVcUpyQWtvU1JFbXhzdVI4OUcxY2N5ZTdMYmVDN1h4V0FGWllMWDRJWlF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzE1NjYzCWZpbGU6Q2FiaW5ldENBRF8wLjcuODBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy44MAowTnNlUlBnbGE1R1JQRzhCTEp5N2tFR2VuQ0J3K2h5Q2pTcDVkT2VJWG1GcWNvN05ZRFZKSHZiaW5BZktMK1crWkQyUTdVdmdVQnV3bXZIV1hUSG5Cdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.80_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDBoYTVkMDdkbkFqbkJFYVdRN0hVWkptQUM4WERhN3l2aVRIbWEwc3pJRDRPMG1tNmY3ZEJ5TGtDUUF2RkJKUTJaMDIwTnJmYytuTDJJVzIvRm5CR3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzE5NDAyCWZpbGU6Q2FiaW5ldENBRF8wLjcuODFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy44MQpQR0R1dktFQjFmalFnRk5BbVNnZnp4THBFM2xJenNlY2ROT1BkNXR3aEJNcUJtTzZXVnltcndjQUlaWTZFOFFYR3Zyb1lTUUlyL0NiWWZqT0tVUlVCdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.81_x64-setup.exe"
     }
   }
 }
