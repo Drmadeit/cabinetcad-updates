@@ -1,11 +1,11 @@
 {
-  "version": "0.7.77",
-  "notes": "Sketchpad: a pair of doors on a wide opening\nFace frame… with Slab fronts now draws a pair of doors where one door would be wider than your shop's pair width (23-1/2\" to start).\nThe two doors are named Left door and Right door, with your shop's gap between them.\nA drawer front is never split: it stays one piece above the pair.",
-  "pub_date": "2026-12-08T04:41:50.161Z",
+  "version": "0.7.78",
+  "notes": "Sketchpad: the picked piece's name is out from under the buttons\nPick a piece in Sketchpad and its name now shows in the middle of the top, one row down, where you can read it and right-click it.\nIt used to sit in the top right corner, under Bring in a file, Send to a job and Done on a laptop, and under Save view on an upright tablet.",
+  "pub_date": "2026-12-08T05:42:30.612Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVNTjZEL2owQlJyK0ZaV3B3Z2FHNnZrQ1pZN2FQaFBiNnR0MHh0Nktua3BvQmhDdWJBZ0IveklVRmIvWFcxcVpDOHppdnBNRnJpLzBJREZiQ3VUVGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzA0OTA3CWZpbGU6Q2FiaW5ldENBRF8wLjcuNzdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy43Nwo5TEtnQWhSVGFiR0lGaG1DQnY3SjE4dGRFNnFKYnIrOVE3aEVaZWtlYXBKNVFPbldlbkZlV0x6S3pBSXN5VHRoL05KMXJORERaZkNRaWZrT2lqSmJDZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.77_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9udzlqRzRwTDdtWGtDOVZrakp2U213NVRaQ1JLUXd0ejJqNUxGVVpsR2Fzb1lFYUQ5V25CMkE2WE1mN3lIUzUxVHZ3aGY0dTA4RmVwaGM2WVNsNWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzA4NTQ4CWZpbGU6Q2FiaW5ldENBRF8wLjcuNzhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy43OApWR1NwZFlTVGU4dk13by9INmIzSkRyME4zVEJIODcrVHRCOHV2NUFhaHFTYk9McnpzZSt0Qit1QWFTUFlKUkN6K1FiUVJwVi9Kd0FWYUo2ZkoyVlNDQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.78_x64-setup.exe"
     }
   }
 }
