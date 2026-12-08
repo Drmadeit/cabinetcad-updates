@@ -1,11 +1,11 @@
 {
-  "version": "0.7.82",
-  "notes": "On a tablet the notes button shows just its number\nOn an upright tablet the button beside the job's name read \"1 note about the jol\", cut off mid-letter, and squeezed the save status. It shows the number alone there now; tap it for the notes.\nA laptop or desktop still reads \"1 note about the job\".",
-  "pub_date": "2026-12-08T09:55:10.095Z",
+  "version": "0.7.83",
+  "notes": "Sketchpad: tap a starting size to make it yours\nFace frame… and Drawer fronts… name the shop sizes that are still starting guesses. Each one is now a button: tap it and Job settings opens right on that size, lit up, ready to set.\nBefore, the note only said \"(Settings)\" and you had to go find each one.",
+  "pub_date": "2026-12-08T10:42:58.953Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVYQ3JTZk1nUzBqTGE2czBWRmpTWjJZSUNacGtJNjhlWnlXelB6YStrbktSMHJWMjAvam9mREVBMjdlQkpzVHJ5b3RyMW1IQlFMdXErYTd5cit5aGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzIzNzA4CWZpbGU6Q2FiaW5ldENBRF8wLjcuODJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy44MgpWNktRS1Ztd2VPS1ZjU0JLYlp5TExqTWF5eGdjaENxQTVlcmlSOUZXSE8zOVlOZE9GZ2RtUjJRL1MwcVFEYmJkeFFqeUFuWUJtWlNKNVVhbU9JZzVCQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.82_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9teEZ6Tlp6ajlMUW1UVWhhSlFuSmVMS1FqWjYrTkZ2Wm5TdE5lZGh4N0lYcmExYXBwR2FmODVvYks4UkdmYjRieFJMWTNIRG80b0NWQUpwUkRHelF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzI2NTc3CWZpbGU6Q2FiaW5ldENBRF8wLjcuODNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy44MwplbUZSTnoySXJQdGV6aUxCdVFGejhLaWRzSlRTVG92WUdoQWg3N1J0dElYSVRBcHV2Y09INW1SRFhGWC9BbEczR2JmRkpLTU16bWhHZ2lzbWVHYnFDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.83_x64-setup.exe"
     }
   }
 }
