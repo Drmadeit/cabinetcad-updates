@@ -1,11 +1,11 @@
 {
-  "version": "0.7.86",
-  "notes": "On a phone the Hood builder's four buttons are back in one row\nCut list, DXF, Drawings and Save sit four across again at the top of the Hood builder, all the same size.\nThey had slipped to three across with Save alone on a second row, after DXF was added.",
-  "pub_date": "2026-12-08T14:38:32.902Z",
+  "version": "0.7.87",
+  "notes": "In a computer's browser, a job downloads and no longer says AirDrop\nThe web version on a computer says Download this job and Download CSV, and downloads the file. It had offered to share by AirDrop, which is a phone's word.\nThe Assistant page in a computer's browser now says it works in the Windows program, not \"on your computer\".",
+  "pub_date": "2026-12-08T15:42:15.148Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlqY2RpV3hPRU5sZzBCNWJnVGoyaFpyL2c3RzNMdEpkVjFncE1ycVBTMkh2RitIQUN4VWdKb1NrWC9pL2NwNmFDN0cwWCttRFhQMXduOG5RVHFvTFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQwNzExCWZpbGU6Q2FiaW5ldENBRF8wLjcuODZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy44NgpnUHcrYWNoQWZ4SGwyK2hxaThmeWFlUytlNktvUUh4QVY5bmtuNGowQ2dCano3cWNMSWdxR2VIQVd4MkptR1JYTjMxNnlRZ3FlYyt3ZlVGZmZTeVZCZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.86_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHp3Z3VJUmkxYld4NklkTkxCL3VKZEJjdnMzSk95SCtIUG00cnZITVIyQVBJYlN6SzRvT1JqQ2IvNnprWTVvVGFvOHJjNCtxcW5iQkFSZW1xUXZJV2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ0NTMzCWZpbGU6Q2FiaW5ldENBRF8wLjcuODdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy44NwpTeUlpTWJIOUJXMGVxdHBlOERsbkdwREhUU0V2K1g4QWdYc1hzVkhaWEZvWXVJbFpjS3RmdHBSTHBGVGhiUUFrbSt6anZEeWFHQkxBNHYwd3NVV1lEdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.87_x64-setup.exe"
     }
   }
 }
