@@ -1,11 +1,11 @@
 {
-  "version": "0.7.112",
-  "notes": "Five yes-or-no questions in the app's own box\nFive questions that came up as the browser's grey pop-up are now asked in the app's own box, with a button named for what it does and Cancel: Back to the starting set (Machine setup), putting the price book or the shop's choices back from a backup, clearing a rerun's ticks, and the list of changes before a corner cabinet moves its neighbors.\nThe questions read word for word as before. Escape or a click outside is Cancel. Where the answer would lose work, the box opens on Cancel so Enter can't do it by accident.",
-  "pub_date": "2026-12-09T22:42:53.579Z",
+  "version": "0.7.113",
+  "notes": "Community questions in the app's own box\nTen more yes-or-no questions moved from the browser's grey pop-up to the app's own box: signing out of the Community, sharing a cabinet, taking a post or an idea down, merging ideas, loading an idea file, and the owner's questions about a shop's key.\nOn a phone, the big + Add a cabinet button no longer sits on top of the Community page when the job is empty.",
+  "pub_date": "2026-12-09T23:40:45.686Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDV0SUtDZVAzSExYSzIxYmhBUFdYMWtJZ2hvbEZDRGpXblBiUzE3c3JFQWlFVkNZYjdab0lja09EZUc4eFczN3h5M1did0FaQXZ2aVNYdlhDOEx3Qnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODU2MTcyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTEyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTEyCmRpUnFvdWV0bHZ0YmZieFVXUmliWkdHTWFkSmsyRjRzRmhWNlluQjF1ZHRzWW9tRTNORWozL1NDTU5OWGRhMHV0SE44MWY1cEpJN3pMa0o1V2k3cUNBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.112_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFmb2VLSGVyanM5ZGN5WHRVTWNEQWRBMTBIRGduUVV2aWlJcnRzb1hpSzY1MHRQK01ReVNWWnh4Q1V3c1ByQzVId295aml2UTRnTWc2WDNwakl2RXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODU5NjQ0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTEzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTEzCmRyaXVIRVd3cVNMbEl0ZnRKdXVhRzJTZUJWTGFEZjloeEIrdk1NUmJiWGx3bmVXbEpwS3dvZXVMUnVURDkwZ2FvQ3lIcThpTndYV3J5S1l5RjA5MUFBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.113_x64-setup.exe"
     }
   }
 }
