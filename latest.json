@@ -1,11 +1,11 @@
 {
-  "version": "0.7.96",
-  "notes": "Search finds rename, zoom and sheet size\nTyping rename in search now offers Rename this job.\nTyping sheet size or 5x10 now lists the two sheet settings first.\nTyping zoom or mouse opens the Keyboard shortcuts list, which says how the mouse works.",
-  "pub_date": "2026-12-09T02:39:54.586Z",
+  "version": "0.7.97",
+  "notes": "Rename a job without a pop-up\nRename this job, from the File menu or search, now puts the cursor in the name box at the top with the old name picked. Type the new name and press Enter.",
+  "pub_date": "2026-12-09T03:42:29.515Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtuWExGbWVURTh6Z3I0cXJJZFlOaUNuWjE3a1JIRjhyYXR0a1ZhSVhSelBtenp2eUdRS0k2THhKeHhHZWtiWkhBUERwaGVNSFJEVWNtSk1Fc1NpTlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzgzOTkzCWZpbGU6Q2FiaW5ldENBRF8wLjcuOTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy45Ngp6OEpadnNsVUl3SGNmL1FtVjZRNzZ4THdObkttTEl3eFFSVDhYeDlkVjNVRFNrcUlhRDRpd0lOUFhBN0Q0VnZZSnBDNzZoMENoUGxZaXF5a3FkZy9BZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.96_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJsVzMxSURqWE1HcGQ0K2ZGeC80dTlob3c5NHNMaU1oRFNPRzd3UGI2dFFtdHNRcEh4YlZCZVBMbU8rZ3JEZmxjMzVSZ0drcWhmZTl2QTdaaFRmYUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzg3NzQ4CWZpbGU6Q2FiaW5ldENBRF8wLjcuOTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy45NwpmZWtWOFdVdDFoVkFScDNvTWFVZlFWZ3FnNjNFUUg4cGpJTzEyUG01QkViNmV5a21PU3ZTeUxkQWV6b1A3bnJxUVpmOUFCa0U0VUFiNnNrODh3ZEtCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.97_x64-setup.exe"
     }
   }
 }
