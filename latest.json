@@ -1,11 +1,11 @@
 {
-  "version": "0.7.104",
-  "notes": "Keep a copy as… asks the name in the app's own Save box\nOn the web and on a tablet, File › Keep a copy as… now opens the same Save box as a first save, with the job's name and \"(copy)\" ready to change. It used to be a plain browser pop-up.",
-  "pub_date": "2026-12-09T12:46:47.922Z",
+  "version": "0.7.105",
+  "notes": "Search finds pullout, rollout and handles\nSearch now finds a name whether you type it as one word or with a hyphen: \"pullout\" finds the pull-out settings, \"rollout\" finds roll-out shelves, \"trash pullout\" finds the trash pull-out.\n\"handles\" finds the pulls and knobs setting.",
+  "pub_date": "2026-12-09T13:41:38.080Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFuLy9tc3NrVHd2MXJjQkN4S3BFeHkvOVhCS3VVVXFjeWRQaklxeDhKVXlaY000c0FkSjdPSTFER1dHWFBTRk1JQnJsQkZieXhpQjJQSkIwU3lYZHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODIwNDA2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTA0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTA0CjkzVVBYRzNkalYrbXU3RWpCVFB2dWpGQkxvU1RCbkxiS1dCbCs4MUMybXc3d0dHN2xDakcvR2YrTnVIMXBjTVBYWVloNnN4TkFVM3dvWVFiMkpqd0NBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.104_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDQ1aU91dnBxWGN2MW8weDNUbGJyZFRFNzdLREQ4VHNick40Z2dVcGlHejNDUWJRR0dPZHFablhZNi9ISit5TE94WHhaSGY2bEJmbHNTY0w5c0txdHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODIzNjk2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTA1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTA1ClZxeFNPdXI4RTJWQ0hBZG1hS0dWa2ZkNW10cThTNGxMOGpiTjRURU5TMG4zcm5PY3VQamp5SGdxVWpLdmJDWlM5cXNoUjBGZUNlOUtORUlZenlQYkR3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.105_x64-setup.exe"
     }
   }
 }
