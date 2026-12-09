@@ -1,11 +1,11 @@
 {
-  "version": "0.7.106",
-  "notes": "Search finds tabs, invoice, tool list and feedback\nMore everyday words now lead somewhere in search: \"invoice\" and \"bid\" find the customer quote, \"tool list\" finds Machine setup, and \"feedback\" or \"idea\" finds Report a problem or suggest a feature.\n\"tabs\" finds the onion skin setting, since the skin is what holds small parts on this machine.",
-  "pub_date": "2026-12-09T14:40:17.600Z",
+  "version": "0.7.107",
+  "notes": "Search: Add a cabinet\nTyping \"add cabinet\" in search now offers Add a cabinet first. It opens Design with the cabinet list showing and the Type to add box ready, so you can type B24 or \"lazy susan\" straight away.\nBefore, the first line was an Undo that only happened to mention cabinets, and there was no way to add one from search.",
+  "pub_date": "2026-12-09T15:43:26.911Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhGR0JRY0p6YW9YTm5ibW04MUVNOUViOVhYaFpOVUN0SW13MDROcjA4S3pSVWZBeDNPSnlxdXlvVXJnM012VDNlY2tWcDk0WEhSaENMbGZ6MGdTbEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI3MjE2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTA2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTA2CjdPYjJlejkzQzZsVDNIcy9QOEVQdzlKdllkMGx6cXo0V2hycTVHdkRjcWkya2cwK09MQUVQU29qRnBkY2JpMXVPLzNsQWh6VGJEZkEvcXpxYWdwakNRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.106_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhmS2ZoSFdFMFc4VStPQmlLZjBZSGsxUGRaYmN3dWg5V1pjTCt3RGh1M1NWcFJEdUU0UlBlM0dnNGVsMTBWRnhHY0dqdE1GN0RaNjh6V2ZDUFIyVUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODMxMDA1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTA3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTA3CjBtMFVQL0VvWGc3UVA5dWp6R0JYbVM1MVVYZ25oaXBBVGgxcmpLSWZ5THRaM3BuQkZSNldlUlBJNlZrSVM2bHpHMWZMUiswZkRrL3lBYUloN2pNZEN3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.107_x64-setup.exe"
     }
   }
 }
