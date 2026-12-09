@@ -1,11 +1,11 @@
 {
-  "version": "0.7.94",
-  "notes": "Search opens the Shop cost sheet and This week properly\nShop cost sheet from search opened the Purchase list and stopped there the first time. It now goes on to the cost sheet.\nThis week from search lit Home but left the page you were on showing. It now opens This week.",
-  "pub_date": "2026-12-09T00:39:48.921Z",
+  "version": "0.7.95",
+  "notes": "On a laptop the Design screen's top buttons stay on one line\nOn a laptop with both side columns open, + Add a room, Job cut list and Job settings broke their words onto two lines. They now read on one line, in one row.",
+  "pub_date": "2026-12-09T01:46:54.535Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDdLTW5vM1RST0tJYi95ZjdleGoxaE5YSnR5Zk43VldQVjdYZTg0SzRzUHRETEwzMjQ2OTZBM0J6OElWTWgrOXBlT1BWSHg2YTZuNHF6L3hlRDJ0VlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzc2Nzg3CWZpbGU6Q2FiaW5ldENBRF8wLjcuOTRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy45NAptYTNTOGRWL2M4cVR5MFp3NnVGQmxOd0dJVjdwVFBSVk9CKzdwUXJET0J0eVVLMTk1MU42aXBTQjVjZkNCR056REZyYkRYMnozTkhNYk9pRWVtUFNCUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.94_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJqQjA5SGtHbC9RNHYvczkvdmlmVFJESGVQaU1LSHcvOHI3NEZyT0FYcVgrZ0ZyRUdzZ2JCaE1XU215aXFNVzdUSnpzNjV1VS90d1cxQmlubkxHL1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzgwODEzCWZpbGU6Q2FiaW5ldENBRF8wLjcuOTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy45NQpVZmR4ZXpMZ0tYdTdqVWxIYmZndFgyVXhUa1p6Y2VlZVU3ZFJrZk5YbEZQM2pGendXSFRhSWVia2RLR29xbGo4bUl4Q3lZYWYzUFVWa3NobWdESWFCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.95_x64-setup.exe"
     }
   }
 }
