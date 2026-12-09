@@ -1,11 +1,11 @@
 {
-  "version": "0.7.95",
-  "notes": "On a laptop the Design screen's top buttons stay on one line\nOn a laptop with both side columns open, + Add a room, Job cut list and Job settings broke their words onto two lines. They now read on one line, in one row.",
-  "pub_date": "2026-12-09T01:46:54.535Z",
+  "version": "0.7.96",
+  "notes": "Search finds rename, zoom and sheet size\nTyping rename in search now offers Rename this job.\nTyping sheet size or 5x10 now lists the two sheet settings first.\nTyping zoom or mouse opens the Keyboard shortcuts list, which says how the mouse works.",
+  "pub_date": "2026-12-09T02:39:54.586Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJqQjA5SGtHbC9RNHYvczkvdmlmVFJESGVQaU1LSHcvOHI3NEZyT0FYcVgrZ0ZyRUdzZ2JCaE1XU215aXFNVzdUSnpzNjV1VS90d1cxQmlubkxHL1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzgwODEzCWZpbGU6Q2FiaW5ldENBRF8wLjcuOTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy45NQpVZmR4ZXpMZ0tYdTdqVWxIYmZndFgyVXhUa1p6Y2VlZVU3ZFJrZk5YbEZQM2pGendXSFRhSWVia2RLR29xbGo4bUl4Q3lZYWYzUFVWa3NobWdESWFCUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.95_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtuWExGbWVURTh6Z3I0cXJJZFlOaUNuWjE3a1JIRjhyYXR0a1ZhSVhSelBtenp2eUdRS0k2THhKeHhHZWtiWkhBUERwaGVNSFJEVWNtSk1Fc1NpTlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzgzOTkzCWZpbGU6Q2FiaW5ldENBRF8wLjcuOTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy45Ngp6OEpadnNsVUl3SGNmL1FtVjZRNzZ4THdObkttTEl3eFFSVDhYeDlkVjNVRFNrcUlhRDRpd0lOUFhBN0Q0VnZZSnBDNzZoMENoUGxZaXF5a3FkZy9BZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.96_x64-setup.exe"
     }
   }
 }
