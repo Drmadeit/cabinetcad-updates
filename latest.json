@@ -1,11 +1,11 @@
 {
-  "version": "0.7.100",
-  "notes": "Utensil dividers can be made on their own\nOn the Accessories page, Utensil dividers now make a drawer box with the slats in it and no cabinet, like the other drawer inserts. It used to start a whole cabinet.\nThe starting box is 17-5/8\" wide, 6\" tall and 21\" deep, with three slats 2-1/2\" tall and 19-3/4\" long and four slots 3-5/8\" wide.",
-  "pub_date": "2026-12-09T08:39:39.178Z",
+  "version": "0.7.101",
+  "notes": "A drawer insert made on its own says it is in the drawer box\nThe note on an insert made on its own said it was in the top drawer, with no cabinet in sight. It now says in the drawer box.",
+  "pub_date": "2026-12-09T09:40:34.408Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDdSMWNET1E2Z2JVYzhNN0djcTRyQWhPWS9rV2J4UnBQRVNYVWZ1U2tIM0k0V1liYVNMTGYrTXl1eTFOUXlvVmNRS25CQ2YzUmxDWlRqcERyZ2VEendVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA1NTc3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTAwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTAwCkxsR2pHNXdjdGdLWFp2SW1jREtmNE5GN3NCK3h5UDhBOUdGeUhoSkUxWURkL1pBUlVMaTZML2UvNzdyQmJaeitCOUFOb05tK0p5YnQ1SHUweGVUSkJRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.100_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhoRGt4RldzOEsrdmJvWWhPenJZa0pjdmEyZzVMdmRENUkxUlNPMjR3YzhTdVQrSnd5dUVpdUxFZWxKVTc0U0c3Z1BlcCtaU3BEc29kVDZvb3NjS3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA5MjMzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTAxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTAxCjRLMDl4elNpRWdxNzNtdFp6UXJjVUZmRkZPSURETmtKMm9nT0NaN3JRaGZiM05helJ2YldqNmdLSUthQldIbVN0UUsyQloxU3dWb1BQL0haYVhEQ0JRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.101_x64-setup.exe"
     }
   }
 }
