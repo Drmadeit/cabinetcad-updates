@@ -1,11 +1,11 @@
 {
-  "version": "0.7.110",
-  "notes": "Sketchpad search shows its own tools first\nWhile you are in Sketchpad, search puts Sketchpad's tools ahead of the cabinets' settings. Typing \"box\" used to show the Box material setting first; now the Box tool comes before it. \"row\", \"move\", \"round\" and \"measure\" do the same.\nThe cabinet settings are still found, lower down, and typing a setting's whole name still puts it first.",
-  "pub_date": "2026-12-09T18:38:55.644Z",
+  "version": "0.7.111",
+  "notes": "CNC zone on a tablet: two rows of buttons, not three\nOn an upright tablet, the CNC zone's buttons over the drawing took three rows, with Cabinet parameters alone on the second and + Add a room alone on the third. They now fit in two, which gives the drawing more room.",
+  "pub_date": "2026-12-09T19:41:35.998Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDk0bHkrekMxZFk2MTBpOG80blpJTmdZWjJhMGxQYjJCZlBaL1pzRnhSenBhTThaM0o5K3p2aGZkbXVpL2VOUno4WCtVOXBqYkludzlsNG5YUkx5VndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQxNTM0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTEwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTEwCnNyc29yTythblYyNzFTNGxnS3M0VitJWnR3S1JjRi96T0pwM1RMMU9uQXpFTjBqVzNwT0NzNllmVEF6dkRsTjZRVytRQy8rUEtuVytybTFKU0tubEJnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.110_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDZXa0VJODVPbUQ4RzZzeHc1VExZbDU0dENYRE9rdGhHUldxR3RPS3U3dHFlcFhhenpGV2llODhiaUhDYXNUZStHVk5nQmFCNFNhQlBiUGxTMTV2QXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ1Mjk0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTExX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTExCjBwTVJtZ0dYd1Z0TUVNR0VQN1g2d0Z4RnRVSEF5TUxaM2htNnJud2daVDVrbVRGRmtqNXBXb1hMRUllWGlZRUFQZ2h3M284b1hwbXcrQjZXY1lDa0JBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.111_x64-setup.exe"
     }
   }
 }
