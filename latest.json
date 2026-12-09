@@ -1,11 +1,11 @@
 {
-  "version": "0.7.98",
-  "notes": "Search puts the open screen's own action first\nTyping delete with a cabinet picked now lists Remove (that cabinet) first. Sketchpad's Delete tool used to come ahead of it.\nInside Sketchpad its own tools still come first.",
-  "pub_date": "2026-12-09T05:40:18.454Z",
+  "version": "0.7.99",
+  "notes": "The Accessories page says how each card really starts\nThe line at the top of Accessories said everything that goes in a drawer is made on its own. Utensil dividers start a cabinet, so the line now says each card tells you how it starts.",
+  "pub_date": "2026-12-09T07:40:27.372Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhXTGszc3d2UlNsL1VBNG9tRXpsZnE5L1pSRUs1R3pLa2FXSjZWTHhkRWc5bTFlV2hlZWVIa3N1Nk01L0wwbGxvT0luTXJ5eHJzMlo5bCtiWGZ2ZUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzk0ODE3CWZpbGU6Q2FiaW5ldENBRF8wLjcuOThfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy45OAowZlVYMmRXcUlZR3ptbjhCcFVDSVpuYUxVRFEzeUNEV1ZValFBaGVHb1c2M3BvWGJhQWdwNVFmSW5kL1dieVlLeStzclJnOGlBakYyVk4xUjFERDJEQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.98_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFnLy93U1RkTGxXc2V2YUhGRkJyZUl5SU1SMnhVMXRxS3FscVB4QVpLT24wTzVtN2h1MmQ1UHk2a1N1dFpPRytOcnEwMzZoMmVrRldBRnkrL08rYXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODAyMDI2CWZpbGU6Q2FiaW5ldENBRF8wLjcuOTlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy45OQpxNjdsTkJyajVIdjRBQ3c0VGFIMWVHSSt1c1RFcm13RnZNdjkyRTdEMXBNNDBjR1FsMDdPdTdTenh0Y2JYNGQ2K2tUMVFONUdYbVJhSVUwVk1EdVBDQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.99_x64-setup.exe"
     }
   }
 }
