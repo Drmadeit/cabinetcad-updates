@@ -1,11 +1,11 @@
 {
-  "version": "0.7.101",
-  "notes": "A drawer insert made on its own says it is in the drawer box\nThe note on an insert made on its own said it was in the top drawer, with no cabinet in sight. It now says in the drawer box.",
-  "pub_date": "2026-12-09T09:40:34.408Z",
+  "version": "0.7.102",
+  "notes": "Sketchpad: a grid of several pieces\nA row of several pieces together (a post with its cap, a leg with its foot) can now become a grid. Right-click any piece of the row and pick Add rows…\nEvery piece is repeated in each new row with the joints between them, and it stays one pattern: One more row, One row fewer, one more place in every row, and both spacings work from any piece.",
+  "pub_date": "2026-12-09T10:42:21.123Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhoRGt4RldzOEsrdmJvWWhPenJZa0pjdmEyZzVMdmRENUkxUlNPMjR3YzhTdVQrSnd5dUVpdUxFZWxKVTc0U0c3Z1BlcCtaU3BEc29kVDZvb3NjS3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA5MjMzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTAxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTAxCjRLMDl4elNpRWdxNzNtdFp6UXJjVUZmRkZPSURETmtKMm9nT0NaN3JRaGZiM05helJ2YldqNmdLSUthQldIbVN0UUsyQloxU3dWb1BQL0haYVhEQ0JRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.101_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJKek9SMWVuLzl3dDV4dkVIa29ybUQyaVFuV3pkOFBaNU45aUQ5ODhHbFdvOWs4aW9Bc0ZSN2djUlJVSlFoZ2N3OG9TeExmU25KL0s4cnNCRkpOMlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODEyOTM5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTAyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTAyCjhaQU1Jakg4bExBeHF4eEhNbnFFcDl3aGJyblNKRC93V3lBN3ZNQkZ5Z0tVKzZsOUY5YW10d0daUTZiNStFUlRBek5kazU2bFlqUi82SmxKM1h5SkNBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.102_x64-setup.exe"
     }
   }
 }
