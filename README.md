@@ -1,12 +1,12 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.7.105 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.105_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.7.106 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.106_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.7.105: Search finds pullout, rollout and handles
+What's new in 0.7.106: Search finds tabs, invoice, tool list and feedback
 
-- Search now finds a name whether you type it as one word or with a hyphen: "pullout" finds the pull-out settings, "rollout" finds roll-out shelves, "trash pullout" finds the trash pull-out.
-- "handles" finds the pulls and knobs setting.
+- More everyday words now lead somewhere in search: "invoice" and "bid" find the customer quote, "tool list" finds Machine setup, and "feedback" or "idea" finds Report a problem or suggest a feature.
+- "tabs" finds the onion skin setting, since the skin is what holds small parts on this machine.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
