@@ -1,12 +1,12 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.7.108 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.108_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.7.109 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.109_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.7.108: Search: Ballpark price, login, my jobs, vote
+What's new in 0.7.109: Sketchpad search: top view, zoom fit, group
 
-- The Ballpark price box (a price range for a phone call, before any drawing) can now be opened from search: type "estimate" or "ballpark". Before, the button on Home was the only way in.
-- More words lead somewhere: "login" finds Account and sync, "my jobs" and "what's new" find Home, "poll" and "vote" find the Community.
+- In Sketchpad, search can now turn the view: type "top view", "front view" or any side and the view glides there, the same as clicking the view cube. "zoom fit" frames your shapes.
+- "group", "align", "union" and "select all" lead to the Select tool, with a line saying those are on a picked shape's menu and that Ctrl+A picks everything.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.

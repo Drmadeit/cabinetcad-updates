@@ -1,11 +1,11 @@
 {
-  "version": "0.7.108",
-  "notes": "Search: Ballpark price, login, my jobs, vote\nThe Ballpark price box (a price range for a phone call, before any drawing) can now be opened from search: type \"estimate\" or \"ballpark\". Before, the button on Home was the only way in.\nMore words lead somewhere: \"login\" finds Account and sync, \"my jobs\" and \"what's new\" find Home, \"poll\" and \"vote\" find the Community.",
-  "pub_date": "2026-12-09T16:39:57.358Z",
+  "version": "0.7.109",
+  "notes": "Sketchpad search: top view, zoom fit, group\nIn Sketchpad, search can now turn the view: type \"top view\", \"front view\" or any side and the view glides there, the same as clicking the view cube. \"zoom fit\" frames your shapes.\n\"group\", \"align\", \"union\" and \"select all\" lead to the Select tool, with a line saying those are on a picked shape's menu and that Ctrl+A picks everything.",
+  "pub_date": "2026-12-09T17:48:39.198Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNNWndSOUdxWjFURHY5d2JZcnhxZnV1NTJ1c2ZuOUhFeGlScUdmZmp5Z0JDRmFjdWRzQzBDdGZ2Tyt4dTNZc3dtNCswNWhvbjVYblhpcG12R2crSGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODM0Mzk1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTA4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTA4CnloRkZIcGZjZkhXL0dYdWZBRkNOSnUzUFVZQzI0TWhMZUFhcWs1NzRqOVJXcjM2V0ZKdkhBQjd4a2V0OUN2Q1VxOUxtbzA2cFN5aUlMUUo2cUFKQ0F3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.108_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhpWHd2eGp2MmlxQ3IwMWtYN3FvQUxMWVhjaVlSbGF0M0NkSzVFM0N0b2pneGd0TjZyU29ETURCZ1BZRThHbmpVRXFzT2VTOXpGcWtWN2p6ZzkrVVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODM4NTE3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTA5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTA5CmNSUGE2RGw1SFFpVDhJTExaTmk4c09tWjA1R3lnUm5XT3dXZG11V3RydkI0K3VlSDdCN3ZRZFl4a2NMWmdrbHJqcVRPWWdaa3cvR2dtaW1TQjluSERBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.109_x64-setup.exe"
     }
   }
 }
