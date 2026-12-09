@@ -1,11 +1,11 @@
 {
-  "version": "0.7.103",
-  "notes": "Sketchpad: rows of several pieces start out clear of each other\nMake a row… on several pieces together now offers a first spacing that clears all of them: twice what they take up together. Before, it used only the first piece, so a post with a wide cap started out overlapping.\nAdd rows… on a row of several does the same for the distance from row to row.",
-  "pub_date": "2026-12-09T11:43:10.153Z",
+  "version": "0.7.104",
+  "notes": "Keep a copy as… asks the name in the app's own Save box\nOn the web and on a tablet, File › Keep a copy as… now opens the same Save box as a first save, with the job's name and \"(copy)\" ready to change. It used to be a plain browser pop-up.",
+  "pub_date": "2026-12-09T12:46:47.922Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhGem56aThVYUtYakFCNU96VHBsSWVBK2NKa1FkSmk5cUxBZWlmaEdaaDRrdnZyamhuZGltQ1I4OTFYcXF1RmVERHJnTTNTYStHQVNCaU0zYjdmSkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE2NTg4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTAzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTAzCmhmcnlsL2h1dHF5cm5aUnExakl2ZHhNYmUrZHo4VERnbldGNXllOTdTN2cycFAvMDl6ZXZsT29CTzhxNU5VT1EveXJ0RVpMdnU5WjQwdTdXcXZLZUFBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.103_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFuLy9tc3NrVHd2MXJjQkN4S3BFeHkvOVhCS3VVVXFjeWRQaklxeDhKVXlaY000c0FkSjdPSTFER1dHWFBTRk1JQnJsQkZieXhpQjJQSkIwU3lYZHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODIwNDA2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTA0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTA0CjkzVVBYRzNkalYrbXU3RWpCVFB2dWpGQkxvU1RCbkxiS1dCbCs4MUMybXc3d0dHN2xDakcvR2YrTnVIMXBjTVBYWVloNnN4TkFVM3dvWVFiMkpqd0NBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.104_x64-setup.exe"
     }
   }
 }
