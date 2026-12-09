@@ -1,11 +1,12 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.7.97 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.97_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.7.98 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.98_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.7.97: Rename a job without a pop-up
+What's new in 0.7.98: Search puts the open screen's own action first
 
-- Rename this job, from the File menu or search, now puts the cursor in the name box at the top with the old name picked. Type the new name and press Enter.
+- Typing delete with a cabinet picked now lists Remove (that cabinet) first. Sketchpad's Delete tool used to come ahead of it.
+- Inside Sketchpad its own tools still come first.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
