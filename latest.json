@@ -1,11 +1,11 @@
 {
-  "version": "0.7.99",
-  "notes": "The Accessories page says how each card really starts\nThe line at the top of Accessories said everything that goes in a drawer is made on its own. Utensil dividers start a cabinet, so the line now says each card tells you how it starts.",
-  "pub_date": "2026-12-09T07:40:27.372Z",
+  "version": "0.7.100",
+  "notes": "Utensil dividers can be made on their own\nOn the Accessories page, Utensil dividers now make a drawer box with the slats in it and no cabinet, like the other drawer inserts. It used to start a whole cabinet.\nThe starting box is 17-5/8\" wide, 6\" tall and 21\" deep, with three slats 2-1/2\" tall and 19-3/4\" long and four slots 3-5/8\" wide.",
+  "pub_date": "2026-12-09T08:39:39.178Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFnLy93U1RkTGxXc2V2YUhGRkJyZUl5SU1SMnhVMXRxS3FscVB4QVpLT24wTzVtN2h1MmQ1UHk2a1N1dFpPRytOcnEwMzZoMmVrRldBRnkrL08rYXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODAyMDI2CWZpbGU6Q2FiaW5ldENBRF8wLjcuOTlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy45OQpxNjdsTkJyajVIdjRBQ3c0VGFIMWVHSSt1c1RFcm13RnZNdjkyRTdEMXBNNDBjR1FsMDdPdTdTenh0Y2JYNGQ2K2tUMVFONUdYbVJhSVUwVk1EdVBDQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.99_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDdSMWNET1E2Z2JVYzhNN0djcTRyQWhPWS9rV2J4UnBQRVNYVWZ1U2tIM0k0V1liYVNMTGYrTXl1eTFOUXlvVmNRS25CQ2YzUmxDWlRqcERyZ2VEendVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA1NTc3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTAwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTAwCkxsR2pHNXdjdGdLWFp2SW1jREtmNE5GN3NCK3h5UDhBOUdGeUhoSkUxWURkL1pBUlVMaTZML2UvNzdyQmJaeitCOUFOb05tK0p5YnQ1SHUweGVUSkJRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.100_x64-setup.exe"
     }
   }
 }
