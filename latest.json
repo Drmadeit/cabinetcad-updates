@@ -1,11 +1,11 @@
 {
-  "version": "0.7.118",
-  "notes": "A first visit on a phone opens on a clean Home\nOn a phone, a first visit opened Home with a big + Add a cabinet button above everything, before Your jobs and + New job. It no longer shows on Home. It still shows over the drawing of a job with no cabinets, where it belongs.",
-  "pub_date": "2026-12-10T03:39:15.133Z",
+  "version": "0.7.119",
+  "notes": "A new job on a phone shows its name and the face frame or frameless choice\nOn a phone, starting a new job opened the How do you want to start? screen without the job's name and without the face frame or frameless choice. Both are back, with Start my next jobs this way too.",
+  "pub_date": "2026-12-10T04:42:04.846Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDA2UjkxS2xFWUc2NS81b0l4TTRYdHN5MjhjSjdVUHhwR2FxZmhiaTNST2VQUG9vc1dPc0pqSlI4aHVUR3hKK3Zhd0NYNnpSNkZOU0hVV1ZNbE90VmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODczOTUzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTE4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTE4CkgyZU5keHAycENLUE1TT200M2dGWGdOSEFsRUVKUXRLZVBYbWducnFZTlNGWC9UdUxhQXNRQlBtbHpPUXB6SGwyZkJsYmFLQmJySWs3ZWxjWGhmWUFRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.118_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDQyS1ArMlpqV0t5YzVkNnVCc1hrL1hNZUU5ZmdwaFgvRWcwUTMzNHptdzhzRjFjWjNhLzA3OUNCeGlLNjdqV1R0ZzZlWVJNa0Y2bjhTNllsMmV3Z1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODc3NzIzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTE5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTE5CklBN3VBa0RvbXQxUEQ2WTZzRERyMnEybGRXdUJaL20zTUZWcWtvTmxVeWNWV0prc3ZGbW9TQy80S3BPTHlFNjhCMEFZemJSQ3Uxak1yWmhRb2RQQkFRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.119_x64-setup.exe"
     }
   }
 }
