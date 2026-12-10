@@ -1,11 +1,11 @@
 {
-  "version": "0.7.126",
-  "notes": "Search finds shopping, recut and optimize\nWith a job open, typing shopping into Search finds the Purchase list, recut finds the Cut list and History, and optimize finds the CNC page. Those words found nothing before.",
-  "pub_date": "2026-12-10T21:40:31.683Z",
+  "version": "0.7.127",
+  "notes": "Search finds bringing in a 3D file\nTyping stl, obj, step or import into Search now offers Bring in a CAD file (STEP, STL, OBJ, DAE, DXF). It was only on the File menu and the Sketchpad bar before.",
+  "pub_date": "2026-12-10T22:43:06.709Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVqYkhNeWp2NVRya2twYTFXTHprMnc2WHRBUWlUcUZla2lWMU5LQUlHa2VKdHdNUG1NNFIxcGYrYUZNSnVuaVhsemhGVWlQK0t6bWd3OWZONEJhY2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTM4ODMwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTI2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTI2CjZ1ajFib0gzaksrSnRQTmIzaldiRTNRdlBQeTFJV1BZVjBhd3MxRXVRbkhLSjdvYlRZdTRLTnVwbVVFU3JKRStyVjl0c1N2TnlCQ2hYYkl2SU90ZER3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.126_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRzTXBHeVRCay9XKzV1azVVRW9OSkN6b3VUR0RwNSt5QmJmM1FJTFg5QWk0ejNnSHFRUEZCOXRHQ0FIV3E1UWd0ZnQ3Q2hHZkF6OVgwNWFRQ0tVYXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQyNTg1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTI3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTI3ClcxREF3Z1pjSVgveXFVVHJQZUVyLzRYUWJpejUrNXQwSEhoVkwwWGJDdFJ1SGdxTEZCYWlndDcwbnhJNXI2VW1Kd1JxQVcvS1RLazllMk04Z2g4UEFRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.127_x64-setup.exe"
     }
   }
 }
