@@ -1,11 +1,11 @@
 {
-  "version": "0.7.116",
-  "notes": "Founding member badges, and when reports are read\nThe first 1,000 shops to join the Community get a Founding member badge beside their name. The first 100 get the same badge in gold: Founding 100.\nHelp › Report a problem or suggest a feature now says when reports are read: they are gone through every day at 9:00 AM Eastern.",
-  "pub_date": "2026-12-10T01:55:23.395Z",
+  "version": "0.7.117",
+  "notes": "Rename on a phone asks in the app's own box\nOn a phone, Rename this job (or model) used to bring up the browser's grey pop-up. Now the app's own box comes up at the top with the name ready to type over, and a Rename button.\nThe idea board's question about which version an idea shipped in uses the same box.",
+  "pub_date": "2026-12-10T02:39:16.243Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRlbDZ2L3NwR1l5MDFQanh3NU1rUitRYXk1endENGdaUEFuWWM0MDR1U3ppelhWRnpLRHBURGRkWGYxRlVtd1dBZERnS2RaZTJxcjd5dGI0WWJKb3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODY3NzIxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTE2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTE2CnhMeDVaYXRqZ2ZyU2JIZGJuY09nVkxDeXNneXMyMjBWWjNRQmhLYW5wbUZIWDY3M0poRjRyMkRlM2NzSTRmL21FU0poTFFQMGl5dld5T2ZyNEJ5M0R3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.116_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCsyc1p6S2pKTGJkVjI5cCtqcUp2MWVhSFZ3OHZVVHI2VklHK3VwbVAvaWRxT05FK1ZaQm55eUJmZGUxYXppWGNodG5FcXlNUE5DZ3dJeFJrd3Vvdnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODcwMzUzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTE3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTE3CjhDTjFxVGlDNmV0dWFZNmU4aVVJMHNqWXVpa2MzRlRVUXFZeTRUcVZBVGxWSTI2VUNHbFRTQ0hjUlEwckRmdHM4Y1piK3VmQzBzUG9IcjNpQm5ld0F3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.117_x64-setup.exe"
     }
   }
 }
