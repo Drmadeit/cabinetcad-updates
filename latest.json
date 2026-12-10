@@ -1,11 +1,11 @@
 {
-  "version": "0.7.115",
-  "notes": "Turning the 3D view keeps a small piece on screen\nIn Sketchpad and the 3D view, turning the view while looking at the floor beside your work now turns at the work's own depth. Before, it could turn about a point far behind the work, and a small piece swung off the screen.",
-  "pub_date": "2026-12-10T01:41:34.737Z",
+  "version": "0.7.116",
+  "notes": "Founding member badges, and when reports are read\nThe first 1,000 shops to join the Community get a Founding member badge beside their name. The first 100 get the same badge in gold: Founding 100.\nHelp › Report a problem or suggest a feature now says when reports are read: they are gone through every day at 9:00 AM Eastern.",
+  "pub_date": "2026-12-10T01:55:23.395Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVhYVBZNlUyUHVqMnozTFBIdFhONWFpcUc1OWJtZW1FMlFyeDg2VCs2NU9ZK2xhQ2V5ajFrQnVzSEtuMTNVR1ltMzRlZGh2TkU4QTNqR0hwcGowZEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODY2ODkzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTE1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTE1CjZHY2dMM2pTRW5TN215Zmh2aWxRMHkzYng2L3czVFBHNmQzTFh6WlZ4bEh6KytBbG9uS09LcENwTVpPNDdZdUltNHBXWUlwWWpQRStIeUJCVHN5YkRRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.115_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRlbDZ2L3NwR1l5MDFQanh3NU1rUitRYXk1endENGdaUEFuWWM0MDR1U3ppelhWRnpLRHBURGRkWGYxRlVtd1dBZERnS2RaZTJxcjd5dGI0WWJKb3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODY3NzIxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTE2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTE2CnhMeDVaYXRqZ2ZyU2JIZGJuY09nVkxDeXNneXMyMjBWWjNRQmhLYW5wbUZIWDY3M0poRjRyMkRlM2NzSTRmL21FU0poTFFQMGl5dld5T2ZyNEJ5M0R3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.116_x64-setup.exe"
     }
   }
 }
