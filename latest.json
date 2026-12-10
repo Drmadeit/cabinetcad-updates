@@ -1,11 +1,11 @@
 {
-  "version": "0.7.120",
-  "notes": "Dates on price lines read Nov 29, 2026\nThe date under each price and ballpark number now reads the way you would write it, Nov 29, 2026, not 2026-11-29. The What's new list on Home does the same.",
-  "pub_date": "2026-12-10T08:41:45.013Z",
+  "version": "0.7.121",
+  "notes": "Beta testers: what the first 100 get, and a phone says where a cabinet went\nFree, and it stays free now also says: the first 100 active beta testers get every paid feature free for life. Creating an account signs you up as a beta tester and makes you a Community member; there is no second sign-up.\nOn a phone, adding a cabinet says where it went in one short line at the bottom, like B24 added to Wall 1.",
+  "pub_date": "2026-12-10T09:55:27.916Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtRYkZuT1o1NDZwT3luZHBMc2I2Q1J6QnpzMmdlRjFlc1N4VmZock9ZU2tWTGppUkNDelVkZ0x1Rk1TNk9OcE9NclFoQ2FEOERXZ2d0OTFUWTlnSXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODkyMTAzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTIwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTIwCklIdjdacE9EM0x5VFhiSzJlRUdheUd3aWcwYjZBaTNKdnNkNEVPYmhhVHZKRTZGQ2crTXVRZHFKTXFHcFBjVlFhOXpUWGR6eDRJMCs1WDg5T09PZUJRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.120_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJrWFZ2WDlFSnRtR2pEV3E5KzJFU2N3eHZuQWErV2x4dzJkNEFwNUo0c05TL0xwTkhjbTBTN3B6Z1QrSkpENzhzRWRqU3pCeEZ5WFV2d0pjTmVrMXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODk2NTI2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTIxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTIxCnZCSCtjNFVZa0ZmdWZESU1vYkg5MmpmNlprUEdBbXhMZkFubFo1Qk1wSm4wc1pDN25rV0hWYTE4azBxdFRzbkprQVNEclpyMFZmQnVwM0VOZnpuMUR3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.121_x64-setup.exe"
     }
   }
 }
