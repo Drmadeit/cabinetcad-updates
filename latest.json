@@ -1,11 +1,11 @@
 {
-  "version": "0.7.122",
-  "notes": "Create an account says it makes you a beta tester\nOn the Account page, the Create an account card now says a username and a password are all it takes to be a beta tester and a Community member.",
-  "pub_date": "2026-12-10T10:38:52.479Z",
+  "version": "0.7.123",
+  "notes": "The founding badge stays when you name your shop\nIn the Community, a new shop's founding badge beside Signed in as went away the moment the shop typed its name, and only came back when the Community was opened again. It stays now.",
+  "pub_date": "2026-12-10T12:41:47.298Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDBmeXViWFVnbzJtRm0xOVNPTk5jNFo0VjBUcE5DMVM0ZzhlZ000WnZrT1BjbVRlS2RnTUJhRGlhenJ5ZCtxaWpPMFYvZnMzSVFqU28vMHkvVU4yWVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODk5MTMxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTIyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTIyCnd5SGFhWkVOand5Unh1ZFNpcFcwZXZFUW9TZWJOdlNKTU55c0VmOTB2c0VpNW1JQ1ZyNHE0K2JwazYwWnF0R0YvVzcwVEs2ZlZtVTFNWHVPd2h1NURBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.122_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDY0Y3ZMcU5zbUFZZFJ4MDhaSVlHZHNITWpNSTRXUnlidDVVNGp0SjJCZGNIUkpOS1J3bEE0NFREVDJCckFOWU5IUHNEc1hmSFN6ajVKYjFOREhXMUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA2NTAxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTIzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTIzClpPMzdtMFhSYWhTMnlJREpEZk5POFZIUVJkTDVNbHdvT1BEU1NwWWpwWDJ5ampaYjJYdGcyN3dEeWwveXQwRzIvVlo4Z2tOLzJWbk5NaHc4NzRhR0JBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.123_x64-setup.exe"
     }
   }
 }
