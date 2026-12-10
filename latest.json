@@ -1,11 +1,11 @@
 {
-  "version": "0.7.119",
-  "notes": "A new job on a phone shows its name and the face frame or frameless choice\nOn a phone, starting a new job opened the How do you want to start? screen without the job's name and without the face frame or frameless choice. Both are back, with Start my next jobs this way too.",
-  "pub_date": "2026-12-10T04:42:04.846Z",
+  "version": "0.7.120",
+  "notes": "Dates on price lines read Nov 29, 2026\nThe date under each price and ballpark number now reads the way you would write it, Nov 29, 2026, not 2026-11-29. The What's new list on Home does the same.",
+  "pub_date": "2026-12-10T08:41:45.013Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDQyS1ArMlpqV0t5YzVkNnVCc1hrL1hNZUU5ZmdwaFgvRWcwUTMzNHptdzhzRjFjWjNhLzA3OUNCeGlLNjdqV1R0ZzZlWVJNa0Y2bjhTNllsMmV3Z1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODc3NzIzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTE5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTE5CklBN3VBa0RvbXQxUEQ2WTZzRERyMnEybGRXdUJaL20zTUZWcWtvTmxVeWNWV0prc3ZGbW9TQy80S3BPTHlFNjhCMEFZemJSQ3Uxak1yWmhRb2RQQkFRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.119_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtRYkZuT1o1NDZwT3luZHBMc2I2Q1J6QnpzMmdlRjFlc1N4VmZock9ZU2tWTGppUkNDelVkZ0x1Rk1TNk9OcE9NclFoQ2FEOERXZ2d0OTFUWTlnSXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODkyMTAzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTIwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTIwCklIdjdacE9EM0x5VFhiSzJlRUdheUd3aWcwYjZBaTNKdnNkNEVPYmhhVHZKRTZGQ2crTXVRZHFKTXFHcFBjVlFhOXpUWGR6eDRJMCs1WDg5T09PZUJRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.120_x64-setup.exe"
     }
   }
 }
