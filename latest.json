@@ -1,11 +1,11 @@
 {
-  "version": "0.7.117",
-  "notes": "Rename on a phone asks in the app's own box\nOn a phone, Rename this job (or model) used to bring up the browser's grey pop-up. Now the app's own box comes up at the top with the name ready to type over, and a Rename button.\nThe idea board's question about which version an idea shipped in uses the same box.",
-  "pub_date": "2026-12-10T02:39:16.243Z",
+  "version": "0.7.118",
+  "notes": "A first visit on a phone opens on a clean Home\nOn a phone, a first visit opened Home with a big + Add a cabinet button above everything, before Your jobs and + New job. It no longer shows on Home. It still shows over the drawing of a job with no cabinets, where it belongs.",
+  "pub_date": "2026-12-10T03:39:15.133Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCsyc1p6S2pKTGJkVjI5cCtqcUp2MWVhSFZ3OHZVVHI2VklHK3VwbVAvaWRxT05FK1ZaQm55eUJmZGUxYXppWGNodG5FcXlNUE5DZ3dJeFJrd3Vvdnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODcwMzUzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTE3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTE3CjhDTjFxVGlDNmV0dWFZNmU4aVVJMHNqWXVpa2MzRlRVUXFZeTRUcVZBVGxWSTI2VUNHbFRTQ0hjUlEwckRmdHM4Y1piK3VmQzBzUG9IcjNpQm5ld0F3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.117_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDA2UjkxS2xFWUc2NS81b0l4TTRYdHN5MjhjSjdVUHhwR2FxZmhiaTNST2VQUG9vc1dPc0pqSlI4aHVUR3hKK3Zhd0NYNnpSNkZOU0hVV1ZNbE90VmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODczOTUzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTE4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTE4CkgyZU5keHAycENLUE1TT200M2dGWGdOSEFsRUVKUXRLZVBYbWducnFZTlNGWC9UdUxhQXNRQlBtbHpPUXB6SGwyZkJsYmFLQmJySWs3ZWxjWGhmWUFRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.118_x64-setup.exe"
     }
   }
 }
