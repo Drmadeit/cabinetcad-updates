@@ -1,11 +1,11 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.7.124 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.124_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.7.125 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.125_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.7.124: A router with no tool changer no longer says it has tool holders
+What's new in 0.7.125: Search finds signing up
 
-- On the CNC page, picking the Generic 3-axis router (no tool changer) said the programs were for a machine with 4 tool holders. It now says 4 bits, changed by hand.
+- Typing sign up, create account, register, join, beta, founding, badge, free or paid into Search now finds Account and sync, where an account is made. Those words found nothing before.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.

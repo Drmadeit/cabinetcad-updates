@@ -1,11 +1,11 @@
 {
-  "version": "0.7.124",
-  "notes": "A router with no tool changer no longer says it has tool holders\nOn the CNC page, picking the Generic 3-axis router (no tool changer) said the programs were for a machine with 4 tool holders. It now says 4 bits, changed by hand.",
-  "pub_date": "2026-12-10T15:41:10.491Z",
+  "version": "0.7.125",
+  "notes": "Search finds signing up\nTyping sign up, create account, register, join, beta, founding, badge, free or paid into Search now finds Account and sync, where an account is made. Those words found nothing before.",
+  "pub_date": "2026-12-10T18:39:54.642Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRkTDBXMlFya2FTWjNXR1Y0UW5qV1N2eTZCZGJlNVN3UkJLbUVMUnZ2ajY4ek1wUGxXOWdvczV2V3JNRGI0NW4yVHJsTjBSMzhkR1o2R3NuN1JHRWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE3MjY5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTI0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTI0Cjh6QmRNTGN5Nlo3NEUrcDZvN3h3cjJLd1lLL1RZZVVGVjFOempFSWp3aThWaGxsaVM4cTdjQVJ4S1dzM0NQaEhMeHpSQVp0Y3lueFZEQmxFWDFkL0R3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.124_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhOWDZ6MnZzRDhtd0QrTmlaN09CS0hkUnR2OWFlNWN0MWJTNVRWcElBaEVyVGJPUnd0cEl6V2tUQUVERmN3c29CQVZEa2EyTEFQS2JmQUpCMmoxblFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTI3OTkzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTI1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTI1CngrWGY0OXNoMG9jUjA0YzNkNFlrQk9ldUFxckR0RlBkNjhEVGh2T3VDSHJsdjlyV1VxTWNsVk9UV0tDSFE5YVZTVVVmQUFJdjRnZ3V1U3UxWmdIQ0JRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.125_x64-setup.exe"
     }
   }
 }
