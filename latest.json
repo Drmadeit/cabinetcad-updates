@@ -1,11 +1,11 @@
 {
-  "version": "0.7.113",
-  "notes": "Community questions in the app's own box\nTen more yes-or-no questions moved from the browser's grey pop-up to the app's own box: signing out of the Community, sharing a cabinet, taking a post or an idea down, merging ideas, loading an idea file, and the owner's questions about a shop's key.\nOn a phone, the big + Add a cabinet button no longer sits on top of the Community page when the job is empty.",
-  "pub_date": "2026-12-09T23:40:45.686Z",
+  "version": "0.7.114",
+  "notes": "Two either-or questions with both answers on the buttons\nTyping a code like DB18 as a cabinet's name used to bring up the browser's box with OK and Cancel and a legend saying what each meant. Now the app's own box has two buttons that say it: Build it as DB18, or Just name it \"DB18\".\nThe same for a panel added beside a cabinet that sits off the floor: To the floor, or Riser under it, each with its height.",
+  "pub_date": "2026-12-10T00:39:01.535Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFmb2VLSGVyanM5ZGN5WHRVTWNEQWRBMTBIRGduUVV2aWlJcnRzb1hpSzY1MHRQK01ReVNWWnh4Q1V3c1ByQzVId295aml2UTRnTWc2WDNwakl2RXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODU5NjQ0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTEzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTEzCmRyaXVIRVd3cVNMbEl0ZnRKdXVhRzJTZUJWTGFEZjloeEIrdk1NUmJiWGx3bmVXbEpwS3dvZXVMUnVURDkwZ2FvQ3lIcThpTndYV3J5S1l5RjA5MUFBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.113_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhuODRUeCsyRkIyRmdCRU1EMk9sbFNaaVZpZCthSWQ5TDB6MWM2Z1VSUjZ6bDAzVm82Z3c5djF6OEs2dE0vV09zOVBuL0pQSmg3L2JSeEVyVUlFVGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODYzMTQwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTE0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTE0CmZGWmZnaGMxem1rcHl1NnBrZ0hhQ290dEozZjFYYmw3NEJITDErMGVYMUVJZXBUSURtUXBnVDJZQmRPZjkzMUw5S2hMbXUrZUR6SmoyU1pCdHgyVERnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.114_x64-setup.exe"
     }
   }
 }
