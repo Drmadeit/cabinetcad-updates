@@ -1,11 +1,11 @@
 {
-  "version": "0.7.125",
-  "notes": "Search finds signing up\nTyping sign up, create account, register, join, beta, founding, badge, free or paid into Search now finds Account and sync, where an account is made. Those words found nothing before.",
-  "pub_date": "2026-12-10T18:39:54.642Z",
+  "version": "0.7.126",
+  "notes": "Search finds shopping, recut and optimize\nWith a job open, typing shopping into Search finds the Purchase list, recut finds the Cut list and History, and optimize finds the CNC page. Those words found nothing before.",
+  "pub_date": "2026-12-10T21:40:31.683Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhOWDZ6MnZzRDhtd0QrTmlaN09CS0hkUnR2OWFlNWN0MWJTNVRWcElBaEVyVGJPUnd0cEl6V2tUQUVERmN3c29CQVZEa2EyTEFQS2JmQUpCMmoxblFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTI3OTkzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTI1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTI1CngrWGY0OXNoMG9jUjA0YzNkNFlrQk9ldUFxckR0RlBkNjhEVGh2T3VDSHJsdjlyV1VxTWNsVk9UV0tDSFE5YVZTVVVmQUFJdjRnZ3V1U3UxWmdIQ0JRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.125_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVqYkhNeWp2NVRya2twYTFXTHprMnc2WHRBUWlUcUZla2lWMU5LQUlHa2VKdHdNUG1NNFIxcGYrYUZNSnVuaVhsemhGVWlQK0t6bWd3OWZONEJhY2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTM4ODMwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTI2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTI2CjZ1ajFib0gzaksrSnRQTmIzaldiRTNRdlBQeTFJV1BZVjBhd3MxRXVRbkhLSjdvYlRZdTRLTnVwbVVFU3JKRStyVjl0c1N2TnlCQ2hYYkl2SU90ZER3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.126_x64-setup.exe"
     }
   }
 }
