@@ -1,11 +1,11 @@
 {
-  "version": "0.7.114",
-  "notes": "Two either-or questions with both answers on the buttons\nTyping a code like DB18 as a cabinet's name used to bring up the browser's box with OK and Cancel and a legend saying what each meant. Now the app's own box has two buttons that say it: Build it as DB18, or Just name it \"DB18\".\nThe same for a panel added beside a cabinet that sits off the floor: To the floor, or Riser under it, each with its height.",
-  "pub_date": "2026-12-10T00:39:01.535Z",
+  "version": "0.7.115",
+  "notes": "Turning the 3D view keeps a small piece on screen\nIn Sketchpad and the 3D view, turning the view while looking at the floor beside your work now turns at the work's own depth. Before, it could turn about a point far behind the work, and a small piece swung off the screen.",
+  "pub_date": "2026-12-10T01:41:34.737Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhuODRUeCsyRkIyRmdCRU1EMk9sbFNaaVZpZCthSWQ5TDB6MWM2Z1VSUjZ6bDAzVm82Z3c5djF6OEs2dE0vV09zOVBuL0pQSmg3L2JSeEVyVUlFVGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODYzMTQwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTE0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTE0CmZGWmZnaGMxem1rcHl1NnBrZ0hhQ290dEozZjFYYmw3NEJITDErMGVYMUVJZXBUSURtUXBnVDJZQmRPZjkzMUw5S2hMbXUrZUR6SmoyU1pCdHgyVERnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.114_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVhYVBZNlUyUHVqMnozTFBIdFhONWFpcUc1OWJtZW1FMlFyeDg2VCs2NU9ZK2xhQ2V5ajFrQnVzSEtuMTNVR1ltMzRlZGh2TkU4QTNqR0hwcGowZEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODY2ODkzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTE1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTE1CjZHY2dMM2pTRW5TN215Zmh2aWxRMHkzYng2L3czVFBHNmQzTFh6WlZ4bEh6KytBbG9uS09LcENwTVpPNDdZdUltNHBXWUlwWWpQRStIeUJCVHN5YkRRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.115_x64-setup.exe"
     }
   }
 }
