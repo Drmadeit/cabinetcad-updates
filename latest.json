@@ -1,11 +1,11 @@
 {
-  "version": "0.7.130",
-  "notes": "A ready-made room is the same room whichever way you add it\nA ready-made room added from the Rooms page went in as drawn, so it still opened with the fridge filler and door clearance warnings that one added from Home no longer has. Both ways now add the same room: the fridge gets its fillers and each door its room to open, in one step.",
-  "pub_date": "2026-12-11T02:40:23.194Z",
+  "version": "0.7.131",
+  "notes": "The Assistant hangs uppers where your job says\nWhen the Assistant added a ready-made kitchen, its uppers always hung 54\" off the floor, whatever Job settings said. They now hang at this job's own setting (Upper cabinets hang with their bottom this high).",
+  "pub_date": "2026-12-11T03:38:52.389Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDMvQ0pkUXdkdU9aWFhCUlRPVi9rbVNQdE9oZnJ2ckduWVd1LzBUbldLbFNGaXRCTHRUNFRxR3E5OC9ENW9wbDFIc0R3QS91OEg1TnZndzBROEpBb3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTU2ODIxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTMwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTMwCkZVVDlod1JscGhOYXQ0MGFmZXduUCt0NEZ4ODNNcm9NTVVucFd6Q2xPR3Y4ZE12ZlJyb0Y5RFpyc2t1dk85dldvN1N1SzZsWEdWeThnVnJVQTkrZURnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.130_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHgxbWEvVFg5UEZzTlFxSkRTQkYxRTBldDhyNlZGV2xYbWF5UHVhVXJoS1NybG9QYlgyTUtlRlF4SDdZcnNLQnMwM1hYcW9vSC9nWllzbXcwUkhwNEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTYwMzMwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTMxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTMxCmh3d0J2aVdVRXEzOHZpQU1iMjdLc2wzMTlxOUN0TUF3alpWcHk4QWsxYVB1T2RVMXJCaHA0MlZQWUtrcWhDYy8wMWFzTGVLbVdkTzNhZSt5N2E1ekNRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.131_x64-setup.exe"
     }
   }
 }
