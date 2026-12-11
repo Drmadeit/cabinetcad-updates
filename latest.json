@@ -1,11 +1,11 @@
 {
-  "version": "0.7.136",
-  "notes": "Search takes you out of the Drawer box builder\nWith the Drawer box builder open on a tablet or a computer, going to another page from Search (Shop floor, Cut list, CNC, Community, Home) did nothing: the screen stayed on the builder. Search now leaves the builder and opens the page, the same as the buttons on the bar.",
-  "pub_date": "2026-12-11T10:51:28.571Z",
+  "version": "0.7.137",
+  "notes": "Design and Sketchpad open from inside the Drawer box builder\nWith the Drawer box builder open on a tablet or a computer, choosing Design, a view (Room, 3D), Draw walls or Draw shapes in this job's room from Search or the View menu did nothing. They now leave the builder and open.",
+  "pub_date": "2026-12-11T11:54:36.887Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJpdlYwNjJDOW9yNXJPa05vbW1lQ1psTnhPNm9GL00ycFI1U1BteTR0R3VXWkF2UEcwcmMyb1AxYVN0QlBBRXdock1PZ1NXZ3pQNDVzMzJPeEZyRFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTg2Mjg3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTM2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTM2CjBaMkh0ZFR3TmdPYm1MSWdaaVJCOElQL3R2YlRqOGlONFdKckVjazNOUDhaOEJ6UmpQVVBleXA5NkpSQU5qaWxkZE5ybzMrRTkzcWl3TS9QVkNVZkFRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.136_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDBpMG5LUW03R0RTRlZJTDZkalJ4dWNyeDB0NG9SczVOSlZpUkhESTVJV2hKb05sRHdTYU5Ld2tvNjVydHB2ZCtOWVI1dnQySk5zRlNNYU9NdUlNRkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTkwMDc1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTM3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTM3ClRJeEVrRURiZFl3NzgrQ1V3ZG80a2ROV0Z2UWppOExubU94VmN2VkxSS0NEbXhLdVUwVis4SUh4SkdIa1EzeGhzR3MwWVdOeUcvSVRRd1dDUHRQSUR3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.137_x64-setup.exe"
     }
   }
 }
