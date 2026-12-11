@@ -1,11 +1,11 @@
 {
-  "version": "0.7.138",
-  "notes": "This week opens from inside the Drawer box builder\nWith the Drawer box builder open, File › This week… and This week from Search did nothing: it opened behind the builder. It now leaves the builder and shows the week.",
-  "pub_date": "2026-12-11T12:53:28.436Z",
+  "version": "0.7.139",
+  "notes": "The last steps list stays on a tablet's screen\nOn a tablet, the list of last steps beside Undo ran off the right edge and let the whole page slide sideways. It now sits inside the screen.",
+  "pub_date": "2026-12-11T13:40:19.962Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDAyUHgzL3Uzb01YeUZRaXNROGtLdHByNGw2VUY3TWZIcVZKWXZ3MU0xME5HZGFYOGRYR2RxakpOMWN6WlZzaERHblhkdDdrS1I4cXBmSFNRVlBtRXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTkzNjA3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTM4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTM4ClV0MlVGQVZLOXREdkc0SDNzaVNMT2Nnb09qR0VTOVNUaWdOT1h5aUFLN1dneUF4WDlLKzY4blNZTHcvWHlNdXhtUUUrd0h0RnUxcmNrYnQ0RHpOdEFRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.138_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDN4VW1nYnM2aXNqNmI4Q3Mra0hEbGRObk45ZHFEaFplWXNMV2xzalFScVRjUWZ5M3hDeDN2NmVFMmtZSnZERHU1dG9uQnJ4YmRVZ0NWMEsya3dPb2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk2NDE4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTM5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTM5CkdBd1NhT2c5NUdkQlRDUEZreGxobzlzZ2JITERRVEJ5TE9CUVJsUUoxMUt1YWNDUjZabndaR0pMcmRQZjRSa2srRkZFYTVNaWdnT2crYldSMFhIUkNBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.139_x64-setup.exe"
     }
   }
 }
