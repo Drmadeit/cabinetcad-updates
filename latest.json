@@ -1,11 +1,11 @@
 {
-  "version": "0.7.129",
-  "notes": "The ready-made U-shape no longer opens with cabinets run into each other\nA ready-made U-shape kitchen opened with a warning: the corner upper and a 3\" filler run into each other. Giving the fridge its 1/4\" fillers slid the uppers on that wall 1/2\" into the blind corner. The upper beside the fridge now gives up the 1/2\" instead, the same as the base under it.",
-  "pub_date": "2026-12-11T01:40:56.161Z",
+  "version": "0.7.130",
+  "notes": "A ready-made room is the same room whichever way you add it\nA ready-made room added from the Rooms page went in as drawn, so it still opened with the fridge filler and door clearance warnings that one added from Home no longer has. Both ways now add the same room: the fridge gets its fillers and each door its room to open, in one step.",
+  "pub_date": "2026-12-11T02:40:23.194Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDN6R25veklQMkN1VVB3eGx1OGUzYmhoazhaWlVWbEVYdU9QMG9WaU54M0dYcjB2R2NYRjV2b1RtZnVmbFhRODZlZ0ZGUWgvTC9kRWZmYUdFL1NJdlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTUzMjU0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTI5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTI5Ck9SS1dNSk1leVpTQVB6ODJQR3ZDTmlLV0lOSTNzT3B5TzNTdG15VTNnT1pBVmNhbFd5clFjem9iQzI2TWFvMDg5Y0dWUWV5Ty94OE9EcTNKODdDdEJBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.129_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDMvQ0pkUXdkdU9aWFhCUlRPVi9rbVNQdE9oZnJ2ckduWVd1LzBUbldLbFNGaXRCTHRUNFRxR3E5OC9ENW9wbDFIc0R3QS91OEg1TnZndzBROEpBb3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTU2ODIxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTMwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTMwCkZVVDlod1JscGhOYXQ0MGFmZXduUCt0NEZ4ODNNcm9NTVVucFd6Q2xPR3Y4ZE12ZlJyb0Y5RFpyc2t1dk85dldvN1N1SzZsWEdWeThnVnJVQTkrZURnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.130_x64-setup.exe"
     }
   }
 }
