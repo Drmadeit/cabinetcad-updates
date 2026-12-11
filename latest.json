@@ -1,11 +1,11 @@
 {
-  "version": "0.7.142",
-  "notes": "CNC zone stays CNC zone\nIn a CNC zone job, Design on the top bar brings you back to your parts list, not the cabinet designer.\nThe CNC zone page has no Done button now. You leave it with the top bar; on a phone, the back arrow goes Home.",
-  "pub_date": "2026-12-11T14:52:57.176Z",
+  "version": "0.7.143",
+  "notes": "CNC zone shows your sheets\nThe CNC zone page now shows the sheets your parts are nested on, under the part's picture. They update as you add parts or change sizes.\nTap a sheet to open its full-size map, the checks and the program.",
+  "pub_date": "2026-12-11T15:40:53.039Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhoWUtHbS9QamNFbUNHUlQ1NmF3NS9kUytCdm5WWVJZMkd3aG90QnJjdVBLWVdSVHliU2Y1dys5SnJpVmduZS9zd3AzWUtQL0QvNDllUmhJM3Q3NFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDAwNzc1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTQyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTQyClJZanEzMVZzbk9WQlpDaWxkMkJvMFRhTWxwdEVNR0Z6cU0vUHhzVis4ZnVMRGE4RTlZN3k0cG5xdm9LSTFPVmdWcy9BYllDbUo0OWppYzlUREMrVEF3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.142_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlUenNlRWNDU1FaOGxYZWpqTzh1U1UvZU9TVGZ0KzNXbWRwZ2lrdFJZZFdFQ3BTQ0x2YTJYczZkQ2lxZEMxVitmVHBtQWJCWVlhL0F5dFNHdXdWd0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDAzNjUxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTQzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTQzCjBnN3JMaFRPbk1Td2F6c3JxTFpDOEVMSXh2OVVaV1V1c254TDd1cGVtVUk0SjhTQTlGemozeXM3OWlURFBOMlhzdW5LQnJlNnRvTnM5UWtVL1kySkRnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.143_x64-setup.exe"
     }
   }
 }
