@@ -1,11 +1,12 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.7.132 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.132_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.7.133 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.133_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.7.132: A kitchen the Assistant adds is the same one the screens add
+What's new in 0.7.133: Search finds the Windows program and a rough cost
 
-- When the Assistant added a ready-made kitchen it went in as drawn, so it opened with the fridge filler and door clearance warnings. It now adds the same room as Home and the Rooms page: the fridge has its fillers and each door has room to open.
+- In the web version, typing install, download or windows into Search now finds Get the Windows program, the same download as the card on Home.
+- Typing cost or how much finds the Ballpark price box.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.

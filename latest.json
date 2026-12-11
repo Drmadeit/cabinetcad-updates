@@ -1,11 +1,11 @@
 {
-  "version": "0.7.132",
-  "notes": "A kitchen the Assistant adds is the same one the screens add\nWhen the Assistant added a ready-made kitchen it went in as drawn, so it opened with the fridge filler and door clearance warnings. It now adds the same room as Home and the Rooms page: the fridge has its fillers and each door has room to open.",
-  "pub_date": "2026-12-11T04:45:36.447Z",
+  "version": "0.7.133",
+  "notes": "Search finds the Windows program and a rough cost\nIn the web version, typing install, download or windows into Search now finds Get the Windows program, the same download as the card on Home.\nTyping cost or how much finds the Ballpark price box.",
+  "pub_date": "2026-12-11T07:44:30.045Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJMYVRuUkkramZIYWpHMFVIZjk1OEplWkE2ZDFYeHd3aHVEcjI0aXV5cEgvRUdBa2owaExYcXRLUElVWHp2OWhWeTJMb2NyRGpLK3hNZFhGZ3pOYXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTY0MzM1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTMyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTMyCkEyNVhMcDdhV1pTcVp5MU8wWjhuZ0pwWG1CRU8rbWRBM2hxZUpCMHF6NXoyWGxObnhWbk1sL0xLajNoWTZVNjk0Q2tEb0kwd0c2U0o4UUJoUzZKRkR3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.132_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRPTVN2MUFwejFsakZ5S0RPU2NuNitORjhBWGJLKzYzWEpSRmI3cllocVNGWlc0cEtJZlhiQUI4ZlkyK3V0SG96NEVhd0Rud3VVVlZ3R0k5bHRGamd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTc1MDY4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTMzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTMzCllhaEs5cVN5RkRHUUhZak5VaVhkWHdsRXFBaCtYRERBdlN2UWxNNUtYOUpqWkptOFdMN0cxd3lsYkdXVDZub3lWZ0NtYXc2Q3BwTERQU0JwTDVPY0NnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.133_x64-setup.exe"
     }
   }
 }
