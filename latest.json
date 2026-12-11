@@ -1,11 +1,11 @@
 {
-  "version": "0.7.131",
-  "notes": "The Assistant hangs uppers where your job says\nWhen the Assistant added a ready-made kitchen, its uppers always hung 54\" off the floor, whatever Job settings said. They now hang at this job's own setting (Upper cabinets hang with their bottom this high).",
-  "pub_date": "2026-12-11T03:38:52.389Z",
+  "version": "0.7.132",
+  "notes": "A kitchen the Assistant adds is the same one the screens add\nWhen the Assistant added a ready-made kitchen it went in as drawn, so it opened with the fridge filler and door clearance warnings. It now adds the same room as Home and the Rooms page: the fridge has its fillers and each door has room to open.",
+  "pub_date": "2026-12-11T04:45:36.447Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHgxbWEvVFg5UEZzTlFxSkRTQkYxRTBldDhyNlZGV2xYbWF5UHVhVXJoS1NybG9QYlgyTUtlRlF4SDdZcnNLQnMwM1hYcW9vSC9nWllzbXcwUkhwNEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTYwMzMwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTMxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTMxCmh3d0J2aVdVRXEzOHZpQU1iMjdLc2wzMTlxOUN0TUF3alpWcHk4QWsxYVB1T2RVMXJCaHA0MlZQWUtrcWhDYy8wMWFzTGVLbVdkTzNhZSt5N2E1ekNRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.131_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJMYVRuUkkramZIYWpHMFVIZjk1OEplWkE2ZDFYeHd3aHVEcjI0aXV5cEgvRUdBa2owaExYcXRLUElVWHp2OWhWeTJMb2NyRGpLK3hNZFhGZ3pOYXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTY0MzM1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTMyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTMyCkEyNVhMcDdhV1pTcVp5MU8wWjhuZ0pwWG1CRU8rbWRBM2hxZUpCMHF6NXoyWGxObnhWbk1sL0xLajNoWTZVNjk0Q2tEb0kwd0c2U0o4UUJoUzZKRkR3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.132_x64-setup.exe"
     }
   }
 }
