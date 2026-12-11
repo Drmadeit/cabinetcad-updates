@@ -1,11 +1,11 @@
 {
-  "version": "0.7.135",
-  "notes": "Search finds job-site photos\nTyping photo, picture or camera into Search now finds the Shop floor page, where job-site photos are taken and kept. Photo used to bring up hood settings.",
-  "pub_date": "2026-12-11T09:40:00.158Z",
+  "version": "0.7.136",
+  "notes": "Search takes you out of the Drawer box builder\nWith the Drawer box builder open on a tablet or a computer, going to another page from Search (Shop floor, Cut list, CNC, Community, Home) did nothing: the screen stayed on the builder. Search now leaves the builder and opens the page, the same as the buttons on the bar.",
+  "pub_date": "2026-12-11T10:51:28.571Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlGQS9vclZYNWc1UEdjU2NtbWJmdTIvVTVFZE9VdUREdFQ3Mk04TlBxN1FSaXZkbFpkK0lMWEFiYkVhako3RHBhTUt5MkppMjdsNjVpbHIvSXFtWFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTgxOTk4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTM1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTM1ClhjL3dSTURmakI0NzBrMkdiYTVTUmpSNzVxeUsvbDJnM0ZmbjU1Nk82Wm5hbUNYNkMwNzRObXpjMW9BVEdZaVY4bm91RG4zVW53OURQV3dPNXZnVURRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.135_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJpdlYwNjJDOW9yNXJPa05vbW1lQ1psTnhPNm9GL00ycFI1U1BteTR0R3VXWkF2UEcwcmMyb1AxYVN0QlBBRXdock1PZ1NXZ3pQNDVzMzJPeEZyRFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTg2Mjg3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTM2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTM2CjBaMkh0ZFR3TmdPYm1MSWdaaVJCOElQL3R2YlRqOGlONFdKckVjazNOUDhaOEJ6UmpQVVBleXA5NkpSQU5qaWxkZE5ybzMrRTkzcWl3TS9QVkNVZkFRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.136_x64-setup.exe"
     }
   }
 }
