@@ -1,11 +1,11 @@
 {
-  "version": "0.7.147",
-  "notes": "Phone: the Hood builder wastes less room\nOn a phone, the Hood builder's Pull it apart slider shares a row with Reset view, right under the hood. Reset view had a row to itself.\nThe hood's sizes line and everything below it start 56 px higher.",
-  "pub_date": "2026-12-11T19:42:23.199Z",
+  "version": "0.7.148",
+  "notes": "Phone: Purchase list and Drawings start higher\nOn a phone's Purchase list, Set your prices sits beside the note about starting guesses instead of on a line under it. The list starts 38 px higher.\nOn a phone's Drawings page, Build sheets and Install packet share one row under Print. The page preview starts 30 px higher.",
+  "pub_date": "2026-12-11T20:39:05.510Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNESm1zQlZuSkxKZmYvaEpJaERuRkJFWnpMUEJSaGhTWitrMU5Wa1F5TmNjd2pHcVVGTVFXM3NWSnpSRCtRdkhDWU80QVVHS214cGZNaHYyTWl0cndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDE4MTQxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTQ3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTQ3Cks0YmhGeUc3NkxDb3NXdVJEb2VHaG94Tnc0WDBZTVdob1FxUWRBT1kxUmp6cHo3MFByc1dNM2RvOWt2NTdSVUFsZ2ZBUzJiWHdOZ2Y1c2dYZ1NnQ0FRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.147_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9CcGo4VTN2YkV5eCtXU01UalBtcFFMdUxtL096QXcwWXArd0ZueDZtaU8rOTZDajQvWHNCKzhyL01xWFlzd29rOUpqcit5ZDhtd090UWUwOFhzTXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDIxNTQ0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTQ4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTQ4CmpFYVZ2VHhVL0s3OHVxRVZlSzNyMkYrVHJDOWZzYTRRMWdmWTBqUCtNR2xRWFlBaFVqb1ZMUGxmVVdGV1JaRVRsbitHZlJFM1FSK0ZVNFlzQTdDTUNRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.148_x64-setup.exe"
     }
   }
 }
