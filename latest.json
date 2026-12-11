@@ -1,11 +1,11 @@
 {
-  "version": "0.7.140",
-  "notes": "Phone: the cabinet's drawing starts higher\nOn a phone, in a job with no room yet, + Add a room, Job cut list and Job settings share one row instead of two.\nDrawing / 3D sits on the corner of the cabinet's drawing instead of on a row of its own. Together the drawing starts about 100 px higher, and in 3D the Explode slider and the sizes are on the screen without scrolling.",
-  "pub_date": "2026-12-11T14:25:23.189Z",
+  "version": "0.7.141",
+  "notes": "CNC zone has a screen of its own\nHome's CNC zone card now opens a page with only CNC things on it: a list of your parts, and the picked part in 3D as it will be cut.\nEach part has a name, width, length, how many, material and grain. Copy a part, remove one, or carve on it.\nMachine & bits, Parts out (DXF) and Sheets and program are the only buttons. No rooms, no cabinet list, no job settings.",
+  "pub_date": "2026-12-11T14:40:24.546Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDgvaEVpNUs0eWdMVVFvYXVaZVc3eDV0OCtsSk9vV0RvYXBmVEdnaEFQYlNnU3poQUR0Qm9UU0Y2elRNZk9ZWUdEbmFVTHhIcWdZNE93d1lKaXQrNVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk5MTIxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTQwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTQwCkZ3YlEweEVrVk91c3hyTm8yUXV1ZnBQaVZoUko3OWFkdkZ3SW9aczVCZmw0S1ZwaFlLSzRuWHh5WEVkcFRKcUs2WjI5ek5aalNzODdlVXRkVnRsRUNRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.140_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhIdWROdjR1K0RIbzdneHlFN1Y0QXBVZTRtQ0VPeENERzdvaEpSampzRm5PdUZ3ZFJXaUVKOGJZWHoraERGTUZnN1J5RThub3JEL2tGMzZWU1ZNZ3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDAwMDIyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTQxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTQxCmsyMGVRVHhXN0FNditLdUxWS0piTDZhb201c1NiVkpRN0ZpeGYvdnFJNzhJSStocUFHcGEzOGNacXZnd3VPVnhvUDhUYkhlZURqTnBYb1VSaDZWQ0NnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.141_x64-setup.exe"
     }
   }
 }
