@@ -1,11 +1,11 @@
 {
-  "version": "0.7.128",
-  "notes": "Ready-made rooms leave room for the door beside the fridge\nA ready-made Galley or Single wall kitchen opened with a warning: the door beside the fridge needs at least 1/2\" to open. The room now makes that 1/2\" as it goes in: the fridge's 1/4\" filler becomes 1/2\" and the cabinet beside it gives up 1/4\".\nPressing that fix yourself used to run the wider filler into the upper above it. The upper now moves over with the base.\nA filler wider than 1/4\" beside a fridge counts as its wiggle room.",
-  "pub_date": "2026-12-11T00:47:54.689Z",
+  "version": "0.7.129",
+  "notes": "The ready-made U-shape no longer opens with cabinets run into each other\nA ready-made U-shape kitchen opened with a warning: the corner upper and a 3\" filler run into each other. Giving the fridge its 1/4\" fillers slid the uppers on that wall 1/2\" into the blind corner. The upper beside the fridge now gives up the 1/2\" instead, the same as the base under it.",
+  "pub_date": "2026-12-11T01:40:56.161Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhWcVR4ckwzeGhIOUtoV3VucDlUaVlQODFUbGp2ekt2eXJmS2lCLzVkOGlXZmJxTEVnam9CN0hzdmpGb2YybVFhcEs2eFJQRCtzdnVtUDVwdUtBakFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTUwMDczCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTI4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTI4CjQxblhqK2VidFVUS0dRMXcwNUV4b2hsakJQL1hocGQvRzA0bW5OemNyekJvMTM4OHFhQk1xWlRjZTdSMGcyWld2UzVyeHQ3eFdBZ3JoT3d3alY0SkNRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.128_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDN6R25veklQMkN1VVB3eGx1OGUzYmhoazhaWlVWbEVYdU9QMG9WaU54M0dYcjB2R2NYRjV2b1RtZnVmbFhRODZlZ0ZGUWgvTC9kRWZmYUdFL1NJdlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTUzMjU0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTI5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTI5Ck9SS1dNSk1leVpTQVB6ODJQR3ZDTmlLV0lOSTNzT3B5TzNTdG15VTNnT1pBVmNhbFd5clFjem9iQzI2TWFvMDg5Y0dWUWV5Ty94OE9EcTNKODdDdEJBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.129_x64-setup.exe"
     }
   }
 }
