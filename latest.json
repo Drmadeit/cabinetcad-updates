@@ -1,11 +1,11 @@
 {
-  "version": "0.7.148",
-  "notes": "Phone: Purchase list and Drawings start higher\nOn a phone's Purchase list, Set your prices sits beside the note about starting guesses instead of on a line under it. The list starts 38 px higher.\nOn a phone's Drawings page, Build sheets and Install packet share one row under Print. The page preview starts 30 px higher.",
-  "pub_date": "2026-12-11T20:39:05.510Z",
+  "version": "0.7.149",
+  "notes": "Phone: Shop floor gets to the cabinets sooner\nOn a phone's Shop floor, the Photos heading and Take or pick a photo share one line. The cabinet list starts 46 px higher.",
+  "pub_date": "2026-12-11T21:40:38.235Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9CcGo4VTN2YkV5eCtXU01UalBtcFFMdUxtL096QXcwWXArd0ZueDZtaU8rOTZDajQvWHNCKzhyL01xWFlzd29rOUpqcit5ZDhtd090UWUwOFhzTXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDIxNTQ0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTQ4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTQ4CmpFYVZ2VHhVL0s3OHVxRVZlSzNyMkYrVHJDOWZzYTRRMWdmWTBqUCtNR2xRWFlBaFVqb1ZMUGxmVVdGV1JaRVRsbitHZlJFM1FSK0ZVNFlzQTdDTUNRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.148_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtoTFFqQkVrcm4ybVl0b0lTenRxU2xpKzlKeDhXU1JRZjRyeTlyQ3NkWkhXMjB4WjQ1aXVjNzBrdmRvZXJzWlJCQ0RreTBlQlBheVZ5cWlSS3FlMGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDI1MjM2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTQ5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTQ5CjFYb2c5RXpjaUJJdTkyc3RwSW15RnJ2M05ycVZjS2Q5NUpuM0ZpZHRKcXZudnBoY0EzTytOYzhHTGtBazN4WUI0cFRyOFRlWFd1K2U3L0tIRFlqZEJ3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.149_x64-setup.exe"
     }
   }
 }
