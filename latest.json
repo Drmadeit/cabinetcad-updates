@@ -1,11 +1,11 @@
 {
-  "version": "0.7.127",
-  "notes": "Search finds bringing in a 3D file\nTyping stl, obj, step or import into Search now offers Bring in a CAD file (STEP, STL, OBJ, DAE, DXF). It was only on the File menu and the Sketchpad bar before.",
-  "pub_date": "2026-12-10T22:43:06.709Z",
+  "version": "0.7.128",
+  "notes": "Ready-made rooms leave room for the door beside the fridge\nA ready-made Galley or Single wall kitchen opened with a warning: the door beside the fridge needs at least 1/2\" to open. The room now makes that 1/2\" as it goes in: the fridge's 1/4\" filler becomes 1/2\" and the cabinet beside it gives up 1/4\".\nPressing that fix yourself used to run the wider filler into the upper above it. The upper now moves over with the base.\nA filler wider than 1/4\" beside a fridge counts as its wiggle room.",
+  "pub_date": "2026-12-11T00:47:54.689Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRzTXBHeVRCay9XKzV1azVVRW9OSkN6b3VUR0RwNSt5QmJmM1FJTFg5QWk0ejNnSHFRUEZCOXRHQ0FIV3E1UWd0ZnQ3Q2hHZkF6OVgwNWFRQ0tVYXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQyNTg1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTI3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTI3ClcxREF3Z1pjSVgveXFVVHJQZUVyLzRYUWJpejUrNXQwSEhoVkwwWGJDdFJ1SGdxTEZCYWlndDcwbnhJNXI2VW1Kd1JxQVcvS1RLazllMk04Z2g4UEFRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.127_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhWcVR4ckwzeGhIOUtoV3VucDlUaVlQODFUbGp2ekt2eXJmS2lCLzVkOGlXZmJxTEVnam9CN0hzdmpGb2YybVFhcEs2eFJQRCtzdnVtUDVwdUtBakFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTUwMDczCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTI4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTI4CjQxblhqK2VidFVUS0dRMXcwNUV4b2hsakJQL1hocGQvRzA0bW5OemNyekJvMTM4OHFhQk1xWlRjZTdSMGcyWld2UzVyeHQ3eFdBZ3JoT3d3alY0SkNRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.128_x64-setup.exe"
     }
   }
 }
