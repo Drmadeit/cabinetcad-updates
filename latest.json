@@ -1,11 +1,11 @@
 {
-  "version": "0.7.133",
-  "notes": "Search finds the Windows program and a rough cost\nIn the web version, typing install, download or windows into Search now finds Get the Windows program, the same download as the card on Home.\nTyping cost or how much finds the Ballpark price box.",
-  "pub_date": "2026-12-11T07:44:30.045Z",
+  "version": "0.7.134",
+  "notes": "Search finds the floor plan\nWith a job open, typing floor plan, layout or overhead into Search now finds the Room view, and floor plan finds Drawings too. It found nothing before.",
+  "pub_date": "2026-12-11T08:42:50.669Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRPTVN2MUFwejFsakZ5S0RPU2NuNitORjhBWGJLKzYzWEpSRmI3cllocVNGWlc0cEtJZlhiQUI4ZlkyK3V0SG96NEVhd0Rud3VVVlZ3R0k5bHRGamd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTc1MDY4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTMzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTMzCllhaEs5cVN5RkRHUUhZak5VaVhkWHdsRXFBaCtYRERBdlN2UWxNNUtYOUpqWkptOFdMN0cxd3lsYkdXVDZub3lWZ0NtYXc2Q3BwTERQU0JwTDVPY0NnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.133_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJXKzQ4c2hkMG5BWjhFdU9SU1VyaHRKSkJWZDEvTStlTTFDclIyNXc2Z0NOemlCd3dMZUFUV3g3eHh6WlNhM3VKOTQ2aWxCYUNWNHJNc2VjUGdxeXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTc4NTY5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTM0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTM0Ckh2SVRYR3VDU1hmZDBWS1ZmOFU4cjkyY3piNEltTTZPUG90c2xTSHhwWk0vRHIvRHIvNEhleFdqMEFPc1NLMHlSMU9pMXh2Wi9RMi9yRkhkTUhwYkRBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.134_x64-setup.exe"
     }
   }
 }
