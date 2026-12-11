@@ -1,11 +1,11 @@
 {
-  "version": "0.7.145",
-  "notes": "CNC zone: bring a parts list in\nCNC zone has a new button, Parts in (spreadsheet). Pick a parts list saved as CSV and every row becomes a part, nested on the sheets right away.\nThe file's first row names its columns: Part, Qty, Width, Length, and Material if you like. Sizes can be fractions, decimals or millimeters.",
-  "pub_date": "2026-12-11T17:41:31.554Z",
+  "version": "0.7.146",
+  "notes": "Phone: the Cut list starts higher\nOn a phone, Print, Saw plan and the CSV button share one row instead of two.\nThe note about ticks is one short line. Together the first part shows about 65 px higher, so one more part fits on the first screen.",
+  "pub_date": "2026-12-11T18:39:43.600Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDEvTmc5dVRYT0h3UE5TNW84anVvWDYzbXpmbGFEcVVlVlgxRDRNSFEwaS93c3Zaa29RREJUSkhlMklHSWlkOFhhRS9oMkgyeEJoYkVWWVM5N3FYM0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDEwODkwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTQ1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTQ1CmdqZmlZeEZWb0oxUDVHMDJZWkJ4eWxXOGRIRm9nME9Gc0VMSHJqZWpnKy9qNXdRWnl4Z3JIZnEvT1VBOUR3Y0cvaEQwdFE1REowUnU0bEVzdTcwZkNBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.145_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHpNUk5RZytOenU1QUUwVzF3R252VGlDV0g5L01Bc3pTN3JLaDVBTUIrcFoyeFRXNmVWNE42NUhRVHJpUnRsaWJKN1VpcW1MKzJvWlZxVHUvTndiRkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDE0MzgwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTQ2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTQ2Ckc4ZTFnT2pKc0s1RlJNSXo4Q05CdXFmd2U3clFNdzJza3dVRVZBejRzU0pSWTZidS9VeEJNRTBHSUVPSWxscnJOdzg0YnlJelBNV2tsMjN4R29KdENRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.146_x64-setup.exe"
     }
   }
 }
