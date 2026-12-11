@@ -1,11 +1,11 @@
 {
-  "version": "0.7.139",
-  "notes": "The last steps list stays on a tablet's screen\nOn a tablet, the list of last steps beside Undo ran off the right edge and let the whole page slide sideways. It now sits inside the screen.",
-  "pub_date": "2026-12-11T13:40:19.962Z",
+  "version": "0.7.140",
+  "notes": "Phone: the cabinet's drawing starts higher\nOn a phone, in a job with no room yet, + Add a room, Job cut list and Job settings share one row instead of two.\nDrawing / 3D sits on the corner of the cabinet's drawing instead of on a row of its own. Together the drawing starts about 100 px higher, and in 3D the Explode slider and the sizes are on the screen without scrolling.",
+  "pub_date": "2026-12-11T14:25:23.189Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDN4VW1nYnM2aXNqNmI4Q3Mra0hEbGRObk45ZHFEaFplWXNMV2xzalFScVRjUWZ5M3hDeDN2NmVFMmtZSnZERHU1dG9uQnJ4YmRVZ0NWMEsya3dPb2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk2NDE4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTM5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTM5CkdBd1NhT2c5NUdkQlRDUEZreGxobzlzZ2JITERRVEJ5TE9CUVJsUUoxMUt1YWNDUjZabndaR0pMcmRQZjRSa2srRkZFYTVNaWdnT2crYldSMFhIUkNBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.139_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDgvaEVpNUs0eWdMVVFvYXVaZVc3eDV0OCtsSk9vV0RvYXBmVEdnaEFQYlNnU3poQUR0Qm9UU0Y2elRNZk9ZWUdEbmFVTHhIcWdZNE93d1lKaXQrNVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk5MTIxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTQwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTQwCkZ3YlEweEVrVk91c3hyTm8yUXV1ZnBQaVZoUko3OWFkdkZ3SW9aczVCZmw0S1ZwaFlLSzRuWHh5WEVkcFRKcUs2WjI5ek5aalNzODdlVXRkVnRsRUNRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.140_x64-setup.exe"
     }
   }
 }
