@@ -1,11 +1,11 @@
 {
-  "version": "0.7.150",
-  "notes": "Phone: the page tabs show there are more\nOn a phone, the row of page tabs fades at its right edge while more tabs are hidden that way (Hood builder, Drawer builder, Sketchpad, Shop floor). The fade goes once you slide to the end.",
-  "pub_date": "2026-12-11T22:43:23.862Z",
+  "version": "0.7.151",
+  "notes": "Phone: Job settings gets to the settings sooner\nOn a phone's Job settings, What you make… sits at the end of the You make line instead of on a row under it. The settings start 40 px higher.",
+  "pub_date": "2026-12-11T23:38:42.942Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhiR0pVRi83aDU2TVkzRzZhbmU4SXFuWDdueDNpdTdZc2dHYXEzN3huSXBWSEwxUmpPUnFuMU0rZkF6ZnFDU2Q3NU9Vd3l2RHRKQ1ZweWdqbHlRdUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDI5MDAyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTUwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTUwCktpVFBGbHo3ejc1VGFLRFlvYUlUejNjOGxtUWVoQWJKVUJEMEdSZkRyeFhSQjZKNmxzZHUwNlZtamtoNFZrZ1hnQzNSVDhpK3B3QnkrTEwwRmMyUEN3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.150_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDM0V3RlZzkvdWJYMXNGZi9HdDAzTWlwYVdKUFdUWnorS3dNNlFUSUZjQzRxRllDTWszcS9BcnhhRmVFRjdIcTdLaTV6OU56YXlkTHpYcFhkRW5WbFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDMyMzIxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTUxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTUxCkI2R1RodTJXOW9yQXBrK0tsR0FOWjBHNlRQa0JHYzgyOUVEOFEwZjVBMzRGWUl1Zk1XdzFhNGk5S0gxdzhOU0JHaHZ4VDV3VzVBRGFtMm9ZOVhhTENnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.151_x64-setup.exe"
     }
   }
 }
