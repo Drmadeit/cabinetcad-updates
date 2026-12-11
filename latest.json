@@ -1,11 +1,11 @@
 {
-  "version": "0.7.144",
-  "notes": "A CNC zone job opens in CNC zone\nA CNC zone job now remembers what it is. Save it, close it, open it again, and it comes up on its parts list.\nHome's \"Pick up where you left off\" lands on the parts list too. The cabinet designer never shows in a CNC zone job.",
-  "pub_date": "2026-12-11T16:48:17.091Z",
+  "version": "0.7.145",
+  "notes": "CNC zone: bring a parts list in\nCNC zone has a new button, Parts in (spreadsheet). Pick a parts list saved as CSV and every row becomes a part, nested on the sheets right away.\nThe file's first row names its columns: Part, Qty, Width, Length, and Material if you like. Sizes can be fractions, decimals or millimeters.",
+  "pub_date": "2026-12-11T17:41:31.554Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtHTkNlQXZpVEpHQWRGaW5OaGJqQnVpN0Yzb3Z1Q3Vab1Yyb3A1WFhUNUQ3RnFPVytOZzdVSjdURW5zb0pVRnZmb2ZxdTBvZDU3YnJSaUg5Rk1XT1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDA3Njk1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTQ0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTQ0CnZZY0FUdUlFaFYxZUdIUUtHZmVMK2pWZm5SRnd1MGptVVp5SDJTUXZWSm8vZU9zd0Z6N1Frbnh5dy9pWFQ5YlE5ejBpS05vQ2pBRCtFL0pVZndKcUFRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.144_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDEvTmc5dVRYT0h3UE5TNW84anVvWDYzbXpmbGFEcVVlVlgxRDRNSFEwaS93c3Zaa29RREJUSkhlMklHSWlkOFhhRS9oMkgyeEJoYkVWWVM5N3FYM0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDEwODkwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTQ1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTQ1CmdqZmlZeEZWb0oxUDVHMDJZWkJ4eWxXOGRIRm9nME9Gc0VMSHJqZWpnKy9qNXdRWnl4Z3JIZnEvT1VBOUR3Y0cvaEQwdFE1REowUnU0bEVzdTcwZkNBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.145_x64-setup.exe"
     }
   }
 }
