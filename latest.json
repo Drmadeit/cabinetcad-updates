@@ -1,11 +1,11 @@
 {
-  "version": "0.7.164",
-  "notes": "CNC zone: a part's settings say part\nIn a CNC zone job, the CNC page's shop choices now read Part material: What the part is cut from. They said Panel material and panel.\nHow many now explains itself as Parts of this same size.",
-  "pub_date": "2026-12-12T14:38:57.493Z",
+  "version": "0.7.165",
+  "notes": "CNC zone: a part's material list is sheet goods only\nIn a CNC zone job, the CNC page's Part material list now offers sheet goods only. It also listed 2x4s, pine boards, hardwood and crown moulding, which a flat CNC part can't be cut from.",
+  "pub_date": "2026-12-12T15:38:30.237Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHd6b2xyT29DMlVzVlloU1JsZDNrTUtIbERMN0JJSFZscXo2dDdVc2VIRHE1MTRZL0gzanAzc2dON0lodC9ueVVqajB6aUNRRmpVcjhmV0VkRkpnRmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDg2MzM0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTY0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTY0ClEzd3grYnR4Rk1LeXZFd1JJWW9KMzJBa2xJRXpCQXd1OXBITElyZVZPVENkNkpROGZ0UjFTZlRrbVkzM2dPWDUyV1FRZE51OEVJMVp6YS9qK0tKWUNBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.164_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDg2NjR3WEpmeUJabWt2ZDlVTWRTR2VGMU9ubDQyc1E3S01TRC9qR1JsSi9CSTFSZ1pQYlROdnhYSXozTmRaNUs2cWFxa095UWtWOE1MRFlhZXhKSEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDg5OTA4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTY1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTY1CkZEWWY3VVNIL3A4UWtsT3kzMHNVNVQ3QmY1YUlnT3JlUWZmMzFQVG54b09oamxORHIyZW1PL2kwMFVZdC9KcFMwL09YeklVNXhYSHVRVDFDbUZKMkFBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.165_x64-setup.exe"
     }
   }
 }
