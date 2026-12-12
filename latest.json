@@ -1,11 +1,11 @@
 {
-  "version": "0.7.153",
-  "notes": "Phone: CNC zone's parts list comes before the sheets\nOn a phone, CNC zone shows the picked part, then the parts list and its sizes, then the sheets. The list was under the sheets, about two screens down.",
-  "pub_date": "2026-12-12T01:40:58.044Z",
+  "version": "0.7.154",
+  "notes": "CNC zone: the two add buttons get a gap\nIn CNC zone, Add another part and Parts in (spreadsheet)… sit in one row with a gap between them. They touched each other, and on a tablet they stacked unevenly.",
+  "pub_date": "2026-12-12T02:39:14.229Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHc0S0UzZkxScU14cjlMSkxmUVVIcE1aR3Fxd3lmbE9BS2puZjBPYWZDUE1VYzM5N29WMGl2K1hjcGoyaXM4VlhQY3BhZm5ETzN4ZC84MEc4Y09BelFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDM5NjU2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTUzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTUzClJxeEZlWXRhU1RxdFJ4U09UcmpyQ2lYd1Vyb0l0cDdJU1ZHZDc2eENBMGJlVjdXNUZkc2daRDVzSWlGR1h5ZmQwVlRodHJobXkrZHV4ZHNXeWx3REF3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.153_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHpoNzROdGZkd1hhL3U2WnRhSy8xckFpR1BhT2UzcElrR2s2R1pFZTlEVG1XR0FDUUJNRUNIMjdKbVlrcEQ3ZHdvNFdhakg2UGxmK21FWjR1dzdQdFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDQzMTUyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTU0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTU0Ci8ydDlsck1NNVdJWVludmJzcFN5NzVKLzRvUUl0SFluQVR5V29TZnJHTXhvTndpcDBmOTg3WERRNWtPYUdhMnRtZlM5Yk1qcWxHN2tsNDV5ZlZyNUNRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.154_x64-setup.exe"
     }
   }
 }
