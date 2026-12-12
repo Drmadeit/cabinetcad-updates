@@ -1,11 +1,11 @@
 {
-  "version": "0.7.160",
-  "notes": "CNC zone: the spreadsheet message shows under its buttons\nIn CNC zone, what Parts in and Parts out (spreadsheet) say now shows right under those buttons. On a phone it was above the picture, a screen away, so a press looked like it did nothing.",
-  "pub_date": "2026-12-12T09:39:07.827Z",
+  "version": "0.7.161",
+  "notes": "CNC zone: a copied part keeps its name\nIn CNC zone, the copy button beside a part now makes another one with the same name: copy Shelf and you get Shelf (2). It used to come in as Part, to be renamed by hand.",
+  "pub_date": "2026-12-12T10:37:58.150Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHliZVF4bWVPbnV1eVE0MDAwQzhFNEZmdUFLbFljM3lOY0tiSlVCRlhhWmZJRlhRN0Q5cDFnRE9pWVdpSGtBaUdCeTVyVWMzRnJKM0M0djRUcWU3cHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDY4MzQ2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTYwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTYwCjhQMVZDU1FkemU1TGJJVTdJTTloWGFHcjM4M21zbVpoczRGZS9KZVFJQnllbkVFOCt3Szg5YkJmcVdKaC9sQUtFcHpmdmpiRmRaNTJIaVYxbWIxVEFRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.160_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhQSWxuK1VqVDFaQTVrUXRZbzBtZGtXTXNoVDNCUlBYaHFkMVdQZ2RINXpjYU9VQjRwNjA2amxUbFpGTlpRUG9aMS93NDl1ZVZtN1IySlpKMXpnb1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDcxODc2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTYxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTYxCkZSMGFJMkdLQk1yaVNiaytsK2FiQWdsM2Zyd1Exc3k2UWlqa01RTUgyUFJHeDJsVFViZUlCQXJNbGJBZWJwc2VDT2VTVkJXNlA5NDg3enoydUxTdUFBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.161_x64-setup.exe"
     }
   }
 }
