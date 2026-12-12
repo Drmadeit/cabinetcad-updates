@@ -1,11 +1,11 @@
 {
-  "version": "0.7.162",
-  "notes": "CNC zone: Parts in reads more spreadsheet files\nParts in now reads a parts list saved with semicolons or tabs between the cells, not only commas. Some spreadsheets save that way, and those files brought in nothing before.\nThe file picker also shows .txt and .tsv files, which is what a tab-saved list is.",
-  "pub_date": "2026-12-12T11:42:18.843Z",
+  "version": "0.7.163",
+  "notes": "CNC zone: the shop choices are headed Parts\nIn a CNC zone job, the CNC page's shop choices to confirm are headed Parts instead of Fillers and panels. A parts list has no fillers.",
+  "pub_date": "2026-12-12T12:38:36.124Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDBOT2lDSlloM2dJWFFob3NYSlJTd0tUODVTWEFON2c5dTdpRGVTRDBTN3l3OHRURkhVVFh5ZmJkVHpUMFhHUTZDOTJyNVptbFQ0SHhDdkhBQmxNandZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDc1NzM3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTYyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTYyCkxSbWlyaHMzYlBiYlJ2RnNRdFBHNkJKWUZnZlUyUEhUY3J3NUQ4RzdtMGFuY2ZtS2hYY2NkeGc4WkMxbXVkbjUvN2RkejV6ZDhhd3IvMXc3c1o3WERBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.162_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlLQm9uNi9JMGVPYWFHMWpyczVHWFZBeVgrUS9mOTFrd2hrU2xXU09lVFNTTFhaSDBlRWU1SFBkcE16WWJXZmJHY0JiaWhXSmx2THJNcE54NDJEN3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDc5MTE0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTYzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTYzCjNJTzcyRVlpZ1R0aWhXV3NJRFBudmlIUTNkYkxmMEs0cmx2ckFsQllORWhmSGo3ZS9TMEtLR3dadFdSZ1NsMnJueUZCd003b0xjekg2TytYb2FyRUFnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.163_x64-setup.exe"
     }
   }
 }
