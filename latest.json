@@ -1,11 +1,11 @@
 {
-  "version": "0.7.156",
-  "notes": "CNC zone: the Look around note sticks to CNC\nIn a CNC zone job, the Look around note on the CNC page no longer offers to get doors and drawers cut: a parts list has none. Every other job still shows the offer.",
-  "pub_date": "2026-12-12T05:39:35.114Z",
+  "version": "0.7.157",
+  "notes": "CNC zone: Shop floor says Parts\nIn a CNC zone job, Shop floor heads its list Parts instead of Cabinets. Cabinet jobs still say Cabinets.",
+  "pub_date": "2026-12-12T06:39:30.810Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCthTEx3VzZTdGJxNjlwUDVUbG9yMlQxTTUvS2JWMElDOU04TVY3VWhwSCtKWTJQRlpJdnNCT2RsNEpUcVoyTFdNMlhZU1FET1RTTTY3TXRlZGFtZXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDUzOTczCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTU2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTU2CnI2OU9xMmx2UHJGNkwrUFJSREtzek1xTzM1bW1hTWVFSEF2cWg1b0VOeGtrMkZLMC8wcW9IMktac3dhTjlxRlNmK1phZ1dISWR6VWhmV2dVTmFwMENnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.156_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRvRm5BMjFJQk5RMFBQY0ZHbUhHTjNoQkVHZzd5R0hTaG9xVm5FMUxVVDRLaGxFeGlIKzFBdmo2ZkMzeUUrRzAyU0RyVHJucE5lQytRVGRwVlMzRVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDU3NTY5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTU3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTU3CjFUOUZsYVVyZitpOVJZUjBza2ZINWJkWDFjTjRkWGhHckpOZjFkNjhFUHhveVNYY0dzU0NON2Q2OTJIdGxNZmVYdjB5b3pNWmkwY1V5a2dGRTFzV0N3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.157_x64-setup.exe"
     }
   }
 }
