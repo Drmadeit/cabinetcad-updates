@@ -1,11 +1,11 @@
 {
-  "version": "0.7.168",
-  "notes": "CNC zone: a drawn part's name has no stray 0\nA part brought in from a DXF drawing is named after the drawing. It no longer gets a 0 after its name when the drawing also has a named layer.",
-  "pub_date": "2026-12-12T19:39:04.304Z",
+  "version": "0.7.169",
+  "notes": "CNC zone: a drawing's cutouts come in with the part\nA hole or window drawn inside a part in a DXF now comes in with the part and is cut right through, before the part is cut free.\nThe 3D picture shows the part with its openings, and the list counts them: cut to shape, 2 cutouts.\nAir-cut the first part with cutouts before cutting real material.",
+  "pub_date": "2026-12-12T20:58:32.031Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDU4YXJyUTJFNEVsRTd4emFDbHFzNE5iVU9TYnRHNlFuNmJKYnI1aXZnRm9yUmlCdXcveGZWNnMrckVWdG4xUzExTXJ4Ym5jdVJjNVU4TkxxRkRMeXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA0MzQyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTY4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTY4ClcramM2YVFCS1EyL0Y1c1MyZEtmTlgvL3l2d2JxQUtrQUhTZlp2bkcrVk13RGRPcTFuMEQrWDE3b3BwUG9IdU9SZ091cFYzZnViTVZzOGtiVG9ZTkN3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.168_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDErSW1XQ3RmMDJaRzJVZEY0aS90K3RqUHRyYTkzRzRZV0dnbnJSeFVQYTBZMVM0bEdYeW1CRzgrcVJmT2ljQk9acm1UNmNvdWdvaUM3enR5dzVnQndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA5MTEwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTY5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTY5CnI1TkxvVHF4TUxuM0p1RmFrYmRwODFQeFhQYlFhazljdkZ1ME15cHg2NHd3SzVjY3N0c292Rndsd09IdFJnelRvN0ZnR2dWYVdIQ2o2R2ZsUmZydUJnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.169_x64-setup.exe"
     }
   }
 }
