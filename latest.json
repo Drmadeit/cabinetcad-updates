@@ -1,11 +1,11 @@
 {
-  "version": "0.7.165",
-  "notes": "CNC zone: a part's material list is sheet goods only\nIn a CNC zone job, the CNC page's Part material list now offers sheet goods only. It also listed 2x4s, pine boards, hardwood and crown moulding, which a flat CNC part can't be cut from.",
-  "pub_date": "2026-12-12T15:38:30.237Z",
+  "version": "0.7.166",
+  "notes": "CNC zone: the three add buttons line up\nIn CNC zone, Add a part, Parts in and Parts out now fill their rows edge to edge. On a tablet they were three buttons of three different widths stacked on the left.",
+  "pub_date": "2026-12-12T16:39:43.506Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDg2NjR3WEpmeUJabWt2ZDlVTWRTR2VGMU9ubDQyc1E3S01TRC9qR1JsSi9CSTFSZ1pQYlROdnhYSXozTmRaNUs2cWFxa095UWtWOE1MRFlhZXhKSEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDg5OTA4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTY1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTY1CkZEWWY3VVNIL3A4UWtsT3kzMHNVNVQ3QmY1YUlnT3JlUWZmMzFQVG54b09oamxORHIyZW1PL2kwMFVZdC9KcFMwL09YeklVNXhYSHVRVDFDbUZKMkFBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.165_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJBSkVmN3lhNW1UVzdZRGRpUXMrRXAzUVFFcHNRZ3dHa0dFNWczV0pwZ2hUZW1tS0RDUldUVDVDL3U2RVE1Zjg3bXNKTTRzWVpCNGFOQU5FdkFlNmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDkzNTgyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTY2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTY2Cm5Xd3VtZGdhUk1QNTNDNzR6NGNmL3JOTVlLWkpHamNpQm5kTW9CcTRiVzZTMWMzd0F1WVE1V0dma0VYeEZqb2RCSEF0dWF3Z2NHaEtOSHRrR0NiVkRBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.166_x64-setup.exe"
     }
   }
 }
