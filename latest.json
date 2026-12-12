@@ -1,11 +1,11 @@
 {
-  "version": "0.7.154",
-  "notes": "CNC zone: the two add buttons get a gap\nIn CNC zone, Add another part and Parts in (spreadsheet)… sit in one row with a gap between them. They touched each other, and on a tablet they stacked unevenly.",
-  "pub_date": "2026-12-12T02:39:14.229Z",
+  "version": "0.7.155",
+  "notes": "CNC zone: the top row shows only CNC things\nIn a CNC zone job the row of pages is Home, CNC zone, CNC, Shop floor, Assistant and Community. Drawings, Hood builder, Drawer builder and Sketchpad are left off, and the first page is called CNC zone instead of Design.\nA phone's tabs follow the same rule: CNC zone, Cut list, CNC, Purchase list, Shop floor.",
+  "pub_date": "2026-12-12T04:40:45.051Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHpoNzROdGZkd1hhL3U2WnRhSy8xckFpR1BhT2UzcElrR2s2R1pFZTlEVG1XR0FDUUJNRUNIMjdKbVlrcEQ3ZHdvNFdhakg2UGxmK21FWjR1dzdQdFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDQzMTUyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTU0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTU0Ci8ydDlsck1NNVdJWVludmJzcFN5NzVKLzRvUUl0SFluQVR5V29TZnJHTXhvTndpcDBmOTg3WERRNWtPYUdhMnRtZlM5Yk1qcWxHN2tsNDV5ZlZyNUNRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.154_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHd0dzJobkRRdkxQVjNUbjExZVVzZ3ZrRFNHV2JXcDhKc3grYWZGQ0NXRzVEa3orNGlDdUhTQ1NlNEp4bWx3TVhvTHZ6K3NKb2hIblpOaHdzbUhQL1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDUwNDQzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTU1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTU1CkhGck9JOXFrbWV6cEoycGJnN1h6N015WlNRZFAxOHo4Qmo4cnY4bEUyc0Zia2FSbnNyMjRvRkhyNmlKdk1hb051WjB1cGxHcXkvcWtsTzFRZFZacUFnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.155_x64-setup.exe"
     }
   }
 }
