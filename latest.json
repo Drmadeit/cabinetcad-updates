@@ -1,11 +1,11 @@
 {
-  "version": "0.7.158",
-  "notes": "CNC zone: Parts out as a spreadsheet\nCNC zone has a new button, Parts out (spreadsheet), beside Parts in. It saves the parts list as a spreadsheet file (CSV): Part, Qty, Width, Length and Material.\nParts in reads that file back as the same parts, to the same size, so a list can move to another computer or another job.",
-  "pub_date": "2026-12-12T07:40:18.776Z",
+  "version": "0.7.159",
+  "notes": "CNC zone: grain runs along the part's length\nIn CNC zone the grain box now reads \"Grain runs along the part's length\", to match the Width and Length boxes above it. It said \"the panel's height\".",
+  "pub_date": "2026-12-12T08:38:26.241Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJBczMwaDRXSnpLaGVsNTFrSkZPNE84UU1DZStvUzF0UlZDbjdKQnlFQXp1dFBqaC92RVBnMTNBV3FuSG1TSzByaFNKbGVNVGtxYnpQZ0pnZEVZZEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDYxMjE3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTU4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTU4CnVQWU1QeXRPREVhV0gzMTN1SEIzSEdUMUtZV2YyRmhiY1lZMG0yMWdWS3NjNVJOdzRlQ3FXcDJxTEkyTDNQdWFmUE0vSTBENjhJWERucDRjd3BGOUJBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.158_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHplaThlMWdKdEdiVkJzZUdmOXRIZlQ0SGlTUXpQU0o5V2RySmNnZ0xtZW0vaXVVSzhpT0hDVjBQR3ZlekdjOGFLKzFvbXVBT0FMK241ZWtHSG9NR3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDY0NzA0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTU5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTU5CmVFTEo1aVpFYkQ3VndtZGlRbExBVkVCOEs4cklickFJWUtkUHZydEo5WC9ob2hQQzZJUy82MTlubitLYUIzR3pmZ2lMbFBQTUF3R3FhcWF5aG5COER3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.159_x64-setup.exe"
     }
   }
 }
