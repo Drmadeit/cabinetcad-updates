@@ -1,11 +1,11 @@
 {
-  "version": "0.7.152",
-  "notes": "Phone: the CNC page's tools take one row less\nOn a phone's CNC page, Print sheet maps, Print labels and Save air-cut programs… share the tools' last row. Save air-cut programs… had a row to itself.",
-  "pub_date": "2026-12-12T00:39:12.427Z",
+  "version": "0.7.153",
+  "notes": "Phone: CNC zone's parts list comes before the sheets\nOn a phone, CNC zone shows the picked part, then the parts list and its sizes, then the sheets. The list was under the sheets, about two screens down.",
+  "pub_date": "2026-12-12T01:40:58.044Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9rbTZPZ0haQXFjMUpQT3Q2VndkTVJtaVJlYVdaY2x5ekVmZGRiZ3RadU9lS0NSK1FYYU42TG9qWXVzTzZ0RkdWZzA0eUlUNXRCd0lRd1hpR3dhVFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDM1OTUwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTUyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTUyClBPc3R4enNUVGg3SHV2Zk5GVjJZZnlyWFlMUEtTNGVZQWx5VzhqbVJHdkVXekdqTHFXL1U4NXJiaGNueis0TFo5bWpaT0xEOHVIc2FrZ0RlTmgyUkJRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.152_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHc0S0UzZkxScU14cjlMSkxmUVVIcE1aR3Fxd3lmbE9BS2puZjBPYWZDUE1VYzM5N29WMGl2K1hjcGoyaXM4VlhQY3BhZm5ETzN4ZC84MEc4Y09BelFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDM5NjU2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTUzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTUzClJxeEZlWXRhU1RxdFJ4U09UcmpyQ2lYd1Vyb0l0cDdJU1ZHZDc2eENBMGJlVjdXNUZkc2daRDVzSWlGR1h5ZmQwVlRodHJobXkrZHV4ZHNXeWx3REF3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.153_x64-setup.exe"
     }
   }
 }
