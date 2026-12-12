@@ -1,11 +1,11 @@
 {
-  "version": "0.7.167",
-  "notes": "CNC zone: a DXF drawing comes in as parts cut to shape\nIn CNC zone, Parts in now also takes a DXF drawing. Each closed outline comes in as a part cut to that shape, nested and cut along the shape, with curves cut as true arcs.\nThe line under the buttons says what units the sizes were read in and names anything left out. Cutouts inside a part are left out for now: only the outside shape comes in.\nAir-cut the first shaped part before cutting real material.",
-  "pub_date": "2026-12-12T18:55:06.778Z",
+  "version": "0.7.168",
+  "notes": "CNC zone: a drawn part's name has no stray 0\nA part brought in from a DXF drawing is named after the drawing. It no longer gets a 0 after its name when the drawing also has a named layer.",
+  "pub_date": "2026-12-12T19:39:04.304Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHh2T000S1lZRGU3cUtQaXNMbTllakVSbG9OVEpFcUZFRk1IYTRCZUZnVWlQUXRCbVRCQ1pvRXVrNzluUnB3VVpxWUNvWE5pN00zZ2lyR3M3cmxzU1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTAxNzA1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTY3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTY3Cm1sc1NvRTVWTEJVRE5DdzcxMEk0QWlVQnVMVjBQVUc3SUdtK3p2andHWE5lZUNmMmxnWmRMdjdoSFJYTjVWVzFoaGwxTDNhOG50NW1YMmlZR1VKS0FnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.167_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDU4YXJyUTJFNEVsRTd4emFDbHFzNE5iVU9TYnRHNlFuNmJKYnI1aXZnRm9yUmlCdXcveGZWNnMrckVWdG4xUzExTXJ4Ym5jdVJjNVU4TkxxRkRMeXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA0MzQyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTY4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTY4ClcramM2YVFCS1EyL0Y1c1MyZEtmTlgvL3l2d2JxQUtrQUhTZlp2bkcrVk13RGRPcTFuMEQrWDE3b3BwUG9IdU9SZ091cFYzZnViTVZzOGtiVG9ZTkN3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.168_x64-setup.exe"
     }
   }
 }
