@@ -1,11 +1,11 @@
 {
-  "version": "0.7.170",
-  "notes": "CNC zone: a drawing's round holes are drilled or bored\nA round hole in a DXF drawing (screw, shelf pin, dowel) is now drilled or bored instead of stopping the whole sheet's program. Big round holes are still cut round by the cut-out bit.\nThe 3D picture shows small holes, big holes and windows together on the same part.\nAir-cut the first part with drilled or bored holes before cutting real material.",
-  "pub_date": "2026-12-12T21:54:44.006Z",
+  "version": "0.7.171",
+  "notes": "Carving can't run across a round hole\nA name or outline carved on a plate that has a round hole right through it is now stopped when it runs across the hole, with the reason. Before, only windows and pockets were checked.",
+  "pub_date": "2026-12-12T22:37:49.801Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDV3cGdKMVA2eWFVcFEzUldWYTRtZFRHdDY3QTdTVHJHQ25jSW15MmJKRDlhNjVNclJCUDZ1NWhFcU52cTBicHlod04wbVVYMXg4TzlLN0ZZNGNrd0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTEyNDgyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTcwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTcwCmpiNzAzRm1zRDFqSDJEYkZ5aUFFOWIyMlNiTkxEWnpsdjdwaEExTWE3Qm1PZ0hmRFdhK1didGpNb3I2Z3RnNk9qSFk3TTM2cXVmUlpEMlpndVA0SEJBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.170_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHpPYnNsaWNjbzc4QzMxTnZDY2MxSHdZWlFLSWNsbldLc1NVc2VGNjN2UkpnT3VLaGc5aGdHcFhyc3hoWU44ZHRNS0NiQy91QmprWmFyUWNpNTA3OHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTE1MDY4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTcxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTcxCm5XTWtWK3VVK2NoeERlUG14Q3JXZ1JwbXgwQURyanZSeTk5UWFvZ280ZmtLUU1KMDV5cEpKQlVBVkNXejEzcWRsdU5rVVE5Q0RPellNRlpPa2g1WENRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.171_x64-setup.exe"
     }
   }
 }
