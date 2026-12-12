@@ -1,11 +1,11 @@
 {
-  "version": "0.7.161",
-  "notes": "CNC zone: a copied part keeps its name\nIn CNC zone, the copy button beside a part now makes another one with the same name: copy Shelf and you get Shelf (2). It used to come in as Part, to be renamed by hand.",
-  "pub_date": "2026-12-12T10:37:58.150Z",
+  "version": "0.7.162",
+  "notes": "CNC zone: Parts in reads more spreadsheet files\nParts in now reads a parts list saved with semicolons or tabs between the cells, not only commas. Some spreadsheets save that way, and those files brought in nothing before.\nThe file picker also shows .txt and .tsv files, which is what a tab-saved list is.",
+  "pub_date": "2026-12-12T11:42:18.843Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhQSWxuK1VqVDFaQTVrUXRZbzBtZGtXTXNoVDNCUlBYaHFkMVdQZ2RINXpjYU9VQjRwNjA2amxUbFpGTlpRUG9aMS93NDl1ZVZtN1IySlpKMXpnb1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDcxODc2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTYxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTYxCkZSMGFJMkdLQk1yaVNiaytsK2FiQWdsM2Zyd1Exc3k2UWlqa01RTUgyUFJHeDJsVFViZUlCQXJNbGJBZWJwc2VDT2VTVkJXNlA5NDg3enoydUxTdUFBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.161_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDBOT2lDSlloM2dJWFFob3NYSlJTd0tUODVTWEFON2c5dTdpRGVTRDBTN3l3OHRURkhVVFh5ZmJkVHpUMFhHUTZDOTJyNVptbFQ0SHhDdkhBQmxNandZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDc1NzM3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTYyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTYyCkxSbWlyaHMzYlBiYlJ2RnNRdFBHNkJKWUZnZlUyUEhUY3J3NUQ4RzdtMGFuY2ZtS2hYY2NkeGc4WkMxbXVkbjUvN2RkejV6ZDhhd3IvMXc3c1o3WERBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.162_x64-setup.exe"
     }
   }
 }
