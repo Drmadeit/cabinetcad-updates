@@ -1,11 +1,11 @@
 {
-  "version": "0.7.157",
-  "notes": "CNC zone: Shop floor says Parts\nIn a CNC zone job, Shop floor heads its list Parts instead of Cabinets. Cabinet jobs still say Cabinets.",
-  "pub_date": "2026-12-12T06:39:30.810Z",
+  "version": "0.7.158",
+  "notes": "CNC zone: Parts out as a spreadsheet\nCNC zone has a new button, Parts out (spreadsheet), beside Parts in. It saves the parts list as a spreadsheet file (CSV): Part, Qty, Width, Length and Material.\nParts in reads that file back as the same parts, to the same size, so a list can move to another computer or another job.",
+  "pub_date": "2026-12-12T07:40:18.776Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRvRm5BMjFJQk5RMFBQY0ZHbUhHTjNoQkVHZzd5R0hTaG9xVm5FMUxVVDRLaGxFeGlIKzFBdmo2ZkMzeUUrRzAyU0RyVHJucE5lQytRVGRwVlMzRVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDU3NTY5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTU3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTU3CjFUOUZsYVVyZitpOVJZUjBza2ZINWJkWDFjTjRkWGhHckpOZjFkNjhFUHhveVNYY0dzU0NON2Q2OTJIdGxNZmVYdjB5b3pNWmkwY1V5a2dGRTFzV0N3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.157_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJBczMwaDRXSnpLaGVsNTFrSkZPNE84UU1DZStvUzF0UlZDbjdKQnlFQXp1dFBqaC92RVBnMTNBV3FuSG1TSzByaFNKbGVNVGtxYnpQZ0pnZEVZZEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDYxMjE3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTU4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTU4CnVQWU1QeXRPREVhV0gzMTN1SEIzSEdUMUtZV2YyRmhiY1lZMG0yMWdWS3NjNVJOdzRlQ3FXcDJxTEkyTDNQdWFmUE0vSTBENjhJWERucDRjd3BGOUJBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.158_x64-setup.exe"
     }
   }
 }
