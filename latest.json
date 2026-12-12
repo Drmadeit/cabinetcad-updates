@@ -1,11 +1,11 @@
 {
-  "version": "0.7.171",
-  "notes": "Carving can't run across a round hole\nA name or outline carved on a plate that has a round hole right through it is now stopped when it runs across the hole, with the reason. Before, only windows and pockets were checked.",
-  "pub_date": "2026-12-12T22:37:49.801Z",
+  "version": "0.7.172",
+  "notes": "The flat part picture draws an opening's true edge\nIn the flat picture of a part, an opening with a shape of its own (a slot with round ends, a drawn window) is drawn along that edge with its curves. Before, it showed as the square box around it.",
+  "pub_date": "2026-12-12T23:38:01.395Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHpPYnNsaWNjbzc4QzMxTnZDY2MxSHdZWlFLSWNsbldLc1NVc2VGNjN2UkpnT3VLaGc5aGdHcFhyc3hoWU44ZHRNS0NiQy91QmprWmFyUWNpNTA3OHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTE1MDY4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTcxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTcxCm5XTWtWK3VVK2NoeERlUG14Q3JXZ1JwbXgwQURyanZSeTk5UWFvZ280ZmtLUU1KMDV5cEpKQlVBVkNXejEzcWRsdU5rVVE5Q0RPellNRlpPa2g1WENRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.171_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRYeisyWTQ5ZDFhRmtwQmt5VFdDRUZQckhMbnFGcUN1a3k3ckUyK2FEdGZndjZVM1JuRHNoS21MZWN1L1dUUTBaR01rZjBrU1dMSGRSSEVXQXBPWXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTE4Njc5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTcyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTcyCjN2aGN3VE90YnpKS2ZOZ0hDeERXamkycllyOVdkcE41WG9SME1sUHBxWUlHRTI4azhQYjZKK1R1TFFFcXN3dkdnM21Uek5IS1hibzFiNThJelFpWUJ3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.172_x64-setup.exe"
     }
   }
 }
