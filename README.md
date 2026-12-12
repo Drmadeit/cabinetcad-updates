@@ -1,13 +1,13 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.7.169 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.169_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.7.170 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.170_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.7.169: CNC zone: a drawing's cutouts come in with the part
+What's new in 0.7.170: CNC zone: a drawing's round holes are drilled or bored
 
-- A hole or window drawn inside a part in a DXF now comes in with the part and is cut right through, before the part is cut free.
-- The 3D picture shows the part with its openings, and the list counts them: cut to shape, 2 cutouts.
-- Air-cut the first part with cutouts before cutting real material.
+- A round hole in a DXF drawing (screw, shelf pin, dowel) is now drilled or bored instead of stopping the whole sheet's program. Big round holes are still cut round by the cut-out bit.
+- The 3D picture shows small holes, big holes and windows together on the same part.
+- Air-cut the first part with drilled or bored holes before cutting real material.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
