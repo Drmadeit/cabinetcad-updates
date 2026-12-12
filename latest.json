@@ -1,11 +1,11 @@
 {
-  "version": "0.7.166",
-  "notes": "CNC zone: the three add buttons line up\nIn CNC zone, Add a part, Parts in and Parts out now fill their rows edge to edge. On a tablet they were three buttons of three different widths stacked on the left.",
-  "pub_date": "2026-12-12T16:39:43.506Z",
+  "version": "0.7.167",
+  "notes": "CNC zone: a DXF drawing comes in as parts cut to shape\nIn CNC zone, Parts in now also takes a DXF drawing. Each closed outline comes in as a part cut to that shape, nested and cut along the shape, with curves cut as true arcs.\nThe line under the buttons says what units the sizes were read in and names anything left out. Cutouts inside a part are left out for now: only the outside shape comes in.\nAir-cut the first shaped part before cutting real material.",
+  "pub_date": "2026-12-12T18:55:06.778Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJBSkVmN3lhNW1UVzdZRGRpUXMrRXAzUVFFcHNRZ3dHa0dFNWczV0pwZ2hUZW1tS0RDUldUVDVDL3U2RVE1Zjg3bXNKTTRzWVpCNGFOQU5FdkFlNmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDkzNTgyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTY2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTY2Cm5Xd3VtZGdhUk1QNTNDNzR6NGNmL3JOTVlLWkpHamNpQm5kTW9CcTRiVzZTMWMzd0F1WVE1V0dma0VYeEZqb2RCSEF0dWF3Z2NHaEtOSHRrR0NiVkRBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.166_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHh2T000S1lZRGU3cUtQaXNMbTllakVSbG9OVEpFcUZFRk1IYTRCZUZnVWlQUXRCbVRCQ1pvRXVrNzluUnB3VVpxWUNvWE5pN00zZ2lyR3M3cmxzU1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTAxNzA1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTY3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTY3Cm1sc1NvRTVWTEJVRE5DdzcxMEk0QWlVQnVMVjBQVUc3SUdtK3p2andHWE5lZUNmMmxnWmRMdjdoSFJYTjVWVzFoaGwxTDNhOG50NW1YMmlZR1VKS0FnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.167_x64-setup.exe"
     }
   }
 }
