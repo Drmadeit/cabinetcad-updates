@@ -1,11 +1,11 @@
 {
-  "version": "0.7.172",
-  "notes": "The flat part picture draws an opening's true edge\nIn the flat picture of a part, an opening with a shape of its own (a slot with round ends, a drawn window) is drawn along that edge with its curves. Before, it showed as the square box around it.",
-  "pub_date": "2026-12-12T23:38:01.395Z",
+  "version": "0.7.173",
+  "notes": "The sheet picture shows each part's real shape\nOn the sheet picture, a part cut to a shape is drawn as that shape, with its blank dashed around it. Before, every part showed as a plain rectangle.\nOpenings cut right through a part (windows, round holes) show on the sheet picture too.",
+  "pub_date": "2026-12-13T00:42:32.322Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRYeisyWTQ5ZDFhRmtwQmt5VFdDRUZQckhMbnFGcUN1a3k3ckUyK2FEdGZndjZVM1JuRHNoS21MZWN1L1dUUTBaR01rZjBrU1dMSGRSSEVXQXBPWXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTE4Njc5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTcyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTcyCjN2aGN3VE90YnpKS2ZOZ0hDeERXamkycllyOVdkcE41WG9SME1sUHBxWUlHRTI4azhQYjZKK1R1TFFFcXN3dkdnM21Uek5IS1hibzFiNThJelFpWUJ3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.172_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHd5SGRMVlYybHBFTzZuV0c3ZlRMOUk1Zm8vSlBJWlVMcTV6VkY4RGFSamcya2lxZ0kwQ1MvQ0VHdGJzYitZbE91Qnk4K1ZBalJMQTJwS1ppclh4MUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTIyNTUwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTczX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTczCmEvbDNxbWU4ejhQYTAwajNCOTQzeWZUZHlHWG9mZGo4Qi9qaGd6K2ZVRTQ4OTdaUDZnRFQ3SFhyRncyWllDdG9rVXdmMnpPcDJPTTlIZzJrSmxEbkRRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.173_x64-setup.exe"
     }
   }
 }
