@@ -1,11 +1,11 @@
 {
-  "version": "0.7.183",
-  "notes": "CNC zone: a part is named once on every screen\nA part made in CNC zone was still called Plate Panel in a few places: the part you tap on a sheet map, the small-parts warning, the carved-text part picker, the shop floor's messages, the simulation and the part pictures. It is Plate everywhere now.",
-  "pub_date": "2026-12-13T15:45:05.732Z",
+  "version": "0.7.184",
+  "notes": "Shop floor: tap a part to open it\nOn Shop floor, a row that is one piece, like a part made in CNC zone, now opens that piece when you tap it: the same page its label opens, with Cut, Banded, Built and Loaded. Before, tapping the row did nothing.",
+  "pub_date": "2026-12-13T19:42:32.788Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHpyMHhuN1NvY05qc0JDK2Y5aU9pMW1IVitieU5iTnlnNHU0LzJVOWlieGtiZ2cySDI0d1AxajRDdElIK1Y2ZjFXTk84U2dTNEw0c3UvbWtXRW5WVndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTc2NzA0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTgzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTgzCjFvQnpjQUtBYVh2Q1h3Z2RyZmZjWDNDRVEyQ2M0QThNYXVBUkdHc0JVd1ZNdTdLUERJckRSaTkwWVRLMHNDTVluUXRMZFJiQzJ3NjJkaWluanJKTERBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.183_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDU0MG10WHBkMXV1cEdkdzRiNGx5UWJielJ0ejJDRnIzYkthak5RUjJseW9kVjRueDI0dE5TV2drN1lkT1ZVL0FxL0ZteG5wT2pCL3JlbEdaUG5UVGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTkwOTUxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTg0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTg0CjY2V2kxYmFFZkFOOGlPR0JPZ21Tc1FmamtPamRvdEdQc0FveHI0a005V0tIVkpGZEJXaHkxcXo4bVdZYW9RTnozenkzM255MmthV0V4Qzd2YWZmUEF3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.184_x64-setup.exe"
     }
   }
 }

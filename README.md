@@ -1,11 +1,11 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.7.183 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.183_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.7.184 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.184_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.7.183: CNC zone: a part is named once on every screen
+What's new in 0.7.184: Shop floor: tap a part to open it
 
-- A part made in CNC zone was still called Plate Panel in a few places: the part you tap on a sheet map, the small-parts warning, the carved-text part picker, the shop floor's messages, the simulation and the part pictures. It is Plate everywhere now.
+- On Shop floor, a row that is one piece, like a part made in CNC zone, now opens that piece when you tap it: the same page its label opens, with Cut, Banded, Built and Loaded. Before, tapping the row did nothing.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
