@@ -1,11 +1,11 @@
 {
-  "version": "0.7.175",
-  "notes": "A new check: enough wood left beside every opening\nA hole or window cut right through a part, closer than 1/4 inch to the part's edge or to another opening, now holds that sheet's program. The reason names the part, the opening and how much wood is left.\nThe 1/4 inch is a new shop setting, Least wood beside an opening, under Machine setup, Cutting. It is a guess until you set it. 0 turns the check off.",
-  "pub_date": "2026-12-13T02:55:17.422Z",
+  "version": "0.7.176",
+  "notes": "Curved parts draw the right way round in the small pictures\nThe small picture of a shaped part on the cut list, the labels and the flat part picture drew every curve bulging the wrong way: a round disc showed as a four-pointed star. Curves now draw as they are cut.",
+  "pub_date": "2026-12-13T04:42:54.657Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHgzczF3QzdwMndVbTZlNkhwc0RvR1FDUWtyWFViYTFUajgrZE5zR3BkNndxWXRleE9rRXJ3ZGNLWHYyeGNpOXJBTmdhMzZaTi9XM204amNmT3l0d3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTMwNTE1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTc1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTc1CjdjTHNnM3VzVHgyS1BGcUJDSHRhZGJ3cVI5d1hVRHkzbC90NWNkQmVSWDYyQmlrVjF0RGtSTWozR3ZYVmo1T3V4bnA1UTlycW9MQ1JTSFZXZmdYUERBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.175_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDd5OHl4NVJsclA2Z2E5dG1KRXhxbGo1UEQ1elh5dWVLbjZCazJSdms5d1NVL1EwcFRwZ0NlSUpOVHZiakpPTDhIVHIyVWx4Vi94cncrZVdjVURxb0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTM2OTcyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTc2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTc2CmlnOTY3ajczVFFOVXlrajdGSjhqeHgyMDMwNkErTUVjK1hkbXljTlYwVDZ0T2tpN0lxdGNtd2c2Wmh3TnhsYWFLV1VuN2hpa3VzRDhick8xMEY1aEFnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.176_x64-setup.exe"
     }
   }
 }
