@@ -1,11 +1,11 @@
 {
-  "version": "0.7.179",
-  "notes": "CNC zone: ovals and freeform curves in a drawing come in as parts\nA DXF drawing with an oval or a freeform curved edge now comes into CNC zone as a part, or as a cutout in a part. Before, that outline was left out.\nThe curve is cut as smooth arcs laid end to end, within 0.0004 inch of what was drawn. The message under the buttons says so.",
-  "pub_date": "2026-12-13T10:07:29.562Z",
+  "version": "0.7.180",
+  "notes": "CNC zone: a part is named once in a hold reason\nA part made in CNC zone or brought in from a drawing was named twice over in a hold reason: Plate Panel. It now goes by its own name: Plate.",
+  "pub_date": "2026-12-13T11:45:51.547Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJGZWYzTGFldUZ4Rjk0aUZXaDF2UGtJMFlLa1NEUk43bDBvUExXYUg2and4T3lsK0NFcWNFR1gwQWVqRHpzTk91Z3VLS3FnZ0ZlUGFhbThvOHFzRFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTU2NDQ4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTc5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTc5CkYzNnM0Ly9GbHhIajlPL2h1Z21oM0lYdE5UbHBvT3JGYVA2dHF3UkNvUUNVSktqRndDZDhxVnkrQVFydzNabWszbCtZV2t0Rm1iNXc1NlVST081cENRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.179_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDR2T1kzbnJRRGZwU1BtYWJocmtEbDREVHltVWZpQVArTCtFZ3lEblhnVVVPd0x3Yjg2N0xEZndrdHdKMVR1RVAwdzlmOGxtYnYrblQ3RjJNMENaRndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTYyMzUwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTgwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTgwCjhqaGxRNnZYN3lvOWNxMnB0ckFZVzhsTnRpRlpMZ3BwNDdYS3FXaGg5b2d1ZG5MWHBsRExZa2dGS1F4cmp6TGkzV3ViTUdIc3h6OUd5c1NlN1NQVkNRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.180_x64-setup.exe"
     }
   }
 }
