@@ -1,0 +1,1 @@
+function e(e){let t=e.outline;if(!t||t.length<3)return!1;let n=(e,t)=>Math.abs(e)<.01||Math.abs(e-t)<.01;return!(t.length===4&&t.every(t=>!t.arc&&n(t.u,e.width)&&n(t.v,e.length))&&new Set(t.map(t=>`${t.u>e.width/2}${t.v>e.length/2}`)).size===4)}var t=e=>e.whole&&!e.renamed?String(e.tags.cabinet??e.name):`${e.tags.cabinet??``} ${e.name}`.trim();export{t as n,e as t};
