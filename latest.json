@@ -1,11 +1,11 @@
 {
-  "version": "0.7.174",
-  "notes": "CNC zone: outlines that cross in a drawing are pointed out\nWhen two part outlines in a DXF drawing run across each other, the message under the buttons now says to check the drawing. Before, both came in with nothing said.",
-  "pub_date": "2026-12-13T01:39:41.148Z",
+  "version": "0.7.175",
+  "notes": "A new check: enough wood left beside every opening\nA hole or window cut right through a part, closer than 1/4 inch to the part's edge or to another opening, now holds that sheet's program. The reason names the part, the opening and how much wood is left.\nThe 1/4 inch is a new shop setting, Least wood beside an opening, under Machine setup, Cutting. It is a guess until you set it. 0 turns the check off.",
+  "pub_date": "2026-12-13T02:55:17.422Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHp4bTZ5ZGJONUh4UjlUUGVlS1F3ZWc1ODdKVURaQ1N0MzRqcFFHbngwS2RaWUgwbHc0VUROeVVKTjY5UVVQSlkySTZJY2Vjdmx3MXhwZTMrclIzT3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTI1OTc5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTc0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTc0CmNMNnovQlBJaUJNaXVvNTh3eTZEMVhFb1lZenovR1lja1BWTllEQ054RlB5ak9OVGxRL0plcXBkUk5RcHBndjZsUHhtMzBXUFVzWWVBMHhpN0Z0c0RnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.174_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHgzczF3QzdwMndVbTZlNkhwc0RvR1FDUWtyWFViYTFUajgrZE5zR3BkNndxWXRleE9rRXJ3ZGNLWHYyeGNpOXJBTmdhMzZaTi9XM204amNmT3l0d3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTMwNTE1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTc1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTc1CjdjTHNnM3VzVHgyS1BGcUJDSHRhZGJ3cVI5d1hVRHkzbC90NWNkQmVSWDYyQmlrVjF0RGtSTWozR3ZYVmo1T3V4bnA1UTlycW9MQ1JTSFZXZmdYUERBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.175_x64-setup.exe"
     }
   }
 }
