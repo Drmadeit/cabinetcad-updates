@@ -1,11 +1,11 @@
 {
-  "version": "0.7.176",
-  "notes": "Curved parts draw the right way round in the small pictures\nThe small picture of a shaped part on the cut list, the labels and the flat part picture drew every curve bulging the wrong way: a round disc showed as a four-pointed star. Curves now draw as they are cut.",
-  "pub_date": "2026-12-13T04:42:54.657Z",
+  "version": "0.7.177",
+  "notes": "The cut list says when a part has openings cut through it\nA part with a window or a round hole cut right through it now says so on the cut list, under its name: 2 openings cut through it. Its size alone read like a plain board.",
+  "pub_date": "2026-12-13T05:39:23.764Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDd5OHl4NVJsclA2Z2E5dG1KRXhxbGo1UEQ1elh5dWVLbjZCazJSdms5d1NVL1EwcFRwZ0NlSUpOVHZiakpPTDhIVHIyVWx4Vi94cncrZVdjVURxb0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTM2OTcyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTc2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTc2CmlnOTY3ajczVFFOVXlrajdGSjhqeHgyMDMwNkErTUVjK1hkbXljTlYwVDZ0T2tpN0lxdGNtd2c2Wmh3TnhsYWFLV1VuN2hpa3VzRDhick8xMEY1aEFnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.176_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtRT2doQisvZGZMRlJXRTFxZEUrc1RET3M0blNVL05tYkRta0JOQlRZeGN1aDF3eWNGS0d3bnhpQ3hKMlEzN3FYMkN4eExhcGc5eTI0UnZ4Vnd2SVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTQwMzYyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTc3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTc3ClY2WXhadGhGYktnOU9CUlBwcVZHV0hkL1U4Y3EwUFJQQVVDSFl0M3VoRzlndUszK2p3ek03bWx3MzRhVzlGUHl2bFF0Zk15TnQ1VHlWUU5KUkQ0MURnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.177_x64-setup.exe"
     }
   }
 }
