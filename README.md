@@ -1,11 +1,11 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.7.185 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.185_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.7.186 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.186_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.7.185: Cut list: a CNC zone part is listed by its own name
+What's new in 0.7.186: CNC zone: no Saw plan button on its cut list
 
-- On the cut list, every part made in CNC zone was headed Panel, with its real name in small print under it. Each is now listed by its own name: Plate, Gusset.
+- A CNC zone job is cut on the CNC, so its cut list no longer offers a Saw plan. Print and the CSV stay.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
