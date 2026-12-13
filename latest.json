@@ -1,11 +1,11 @@
 {
-  "version": "0.7.184",
-  "notes": "Shop floor: tap a part to open it\nOn Shop floor, a row that is one piece, like a part made in CNC zone, now opens that piece when you tap it: the same page its label opens, with Cut, Banded, Built and Loaded. Before, tapping the row did nothing.",
-  "pub_date": "2026-12-13T19:42:32.788Z",
+  "version": "0.7.185",
+  "notes": "Cut list: a CNC zone part is listed by its own name\nOn the cut list, every part made in CNC zone was headed Panel, with its real name in small print under it. Each is now listed by its own name: Plate, Gusset.",
+  "pub_date": "2026-12-13T20:45:46.017Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDU0MG10WHBkMXV1cEdkdzRiNGx5UWJielJ0ejJDRnIzYkthak5RUjJseW9kVjRueDI0dE5TV2drN1lkT1ZVL0FxL0ZteG5wT2pCL3JlbEdaUG5UVGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTkwOTUxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTg0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTg0CjY2V2kxYmFFZkFOOGlPR0JPZ21Tc1FmamtPamRvdEdQc0FveHI0a005V0tIVkpGZEJXaHkxcXo4bVdZYW9RTnozenkzM255MmthV0V4Qzd2YWZmUEF3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.184_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDg2SEx2RjYxZXdsT25NdnpHSGkrc3F0c0x2Y0t0cGsxTG1wR2kwcjgxYjZ6NWcrOU5VY3hMNzNYaUFqclNGRDZHcFBKL3c1NXpCUHNSeGI3Q3FLV1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTk0NzQ0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTg1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTg1CkVZcEZnTzkxSEtRc3E2ekZPaXRHS2NPamhHN0VHMXAvaEZuOVpVdERDRDlJVXFERzJGVXpneXNONUVSYU55Zi92b1JLUVJCTUdHbmU5T010TWJQakF3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.185_x64-setup.exe"
     }
   }
 }
