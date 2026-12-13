@@ -1,11 +1,11 @@
 {
-  "version": "0.7.173",
-  "notes": "The sheet picture shows each part's real shape\nOn the sheet picture, a part cut to a shape is drawn as that shape, with its blank dashed around it. Before, every part showed as a plain rectangle.\nOpenings cut right through a part (windows, round holes) show on the sheet picture too.",
-  "pub_date": "2026-12-13T00:42:32.322Z",
+  "version": "0.7.174",
+  "notes": "CNC zone: outlines that cross in a drawing are pointed out\nWhen two part outlines in a DXF drawing run across each other, the message under the buttons now says to check the drawing. Before, both came in with nothing said.",
+  "pub_date": "2026-12-13T01:39:41.148Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHd5SGRMVlYybHBFTzZuV0c3ZlRMOUk1Zm8vSlBJWlVMcTV6VkY4RGFSamcya2lxZ0kwQ1MvQ0VHdGJzYitZbE91Qnk4K1ZBalJMQTJwS1ppclh4MUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTIyNTUwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTczX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTczCmEvbDNxbWU4ejhQYTAwajNCOTQzeWZUZHlHWG9mZGo4Qi9qaGd6K2ZVRTQ4OTdaUDZnRFQ3SFhyRncyWllDdG9rVXdmMnpPcDJPTTlIZzJrSmxEbkRRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.173_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHp4bTZ5ZGJONUh4UjlUUGVlS1F3ZWc1ODdKVURaQ1N0MzRqcFFHbngwS2RaWUgwbHc0VUROeVVKTjY5UVVQSlkySTZJY2Vjdmx3MXhwZTMrclIzT3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTI1OTc5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTc0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTc0CmNMNnovQlBJaUJNaXVvNTh3eTZEMVhFb1lZenovR1lja1BWTllEQ054RlB5ak9OVGxRL0plcXBkUk5RcHBndjZsUHhtMzBXUFVzWWVBMHhpN0Z0c0RnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.174_x64-setup.exe"
     }
   }
 }
