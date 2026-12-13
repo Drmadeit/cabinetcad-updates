@@ -1,11 +1,11 @@
 {
-  "version": "0.7.178",
-  "notes": "Part labels show the openings cut through a part\nThe little picture on a part's label now draws each window and round hole cut right through it. A plate with openings printed the same picture as a plain board of the same size.",
-  "pub_date": "2026-12-13T06:39:44.567Z",
+  "version": "0.7.179",
+  "notes": "CNC zone: ovals and freeform curves in a drawing come in as parts\nA DXF drawing with an oval or a freeform curved edge now comes into CNC zone as a part, or as a cutout in a part. Before, that outline was left out.\nThe curve is cut as smooth arcs laid end to end, within 0.0004 inch of what was drawn. The message under the buttons says so.",
+  "pub_date": "2026-12-13T10:07:29.562Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDIra3JHaUY3SVdKWjYwblZCMDd5aVZ5VUhXZVdvVnQ4M3N2STNnSTErNVNiT29kQ2l1SU93dFZYelhDbHVNdDJTcnJvUzlaMzdtTWtNSUVSSVBxMkFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTQzOTgzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTc4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTc4CkIxcVJHelhkOUNjSWpweklFWkNpR014OEgxTmhDNzN1eWs0bUlYeDFJVDBEL2MvZUlPcXNsUTZGT2g4WXduQVlGT2MvU1BCZ283Y283U0dBaElhN0RnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.178_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJGZWYzTGFldUZ4Rjk0aUZXaDF2UGtJMFlLa1NEUk43bDBvUExXYUg2and4T3lsK0NFcWNFR1gwQWVqRHpzTk91Z3VLS3FnZ0ZlUGFhbThvOHFzRFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTU2NDQ4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTc5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTc5CkYzNnM0Ly9GbHhIajlPL2h1Z21oM0lYdE5UbHBvT3JGYVA2dHF3UkNvUUNVSktqRndDZDhxVnkrQVFydzNabWszbCtZV2t0Rm1iNXc1NlVST081cENRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.179_x64-setup.exe"
     }
   }
 }
