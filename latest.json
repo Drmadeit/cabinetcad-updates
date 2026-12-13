@@ -1,11 +1,11 @@
 {
-  "version": "0.7.181",
-  "notes": "CNC page on a phone: tapping a step opens its list\nOn a phone or tablet, tapping the Problems step on the CNC page took you to a list that was folded shut, the reasons hidden under it. Tapping a step now opens its list.",
-  "pub_date": "2026-12-13T12:40:40.887Z",
+  "version": "0.7.182",
+  "notes": "Sketchpad says when a drawing's curves came in as arcs\nBringing a drawing with an oval or a freeform curve into Sketchpad now says the curve came in as a run of arcs, and how close they keep to the drawn curve. CNC zone already said so.",
+  "pub_date": "2026-12-13T14:42:00.855Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVCNnJjVmp4K25JeVYxWHhoS2FxR2QweTdoejZFa1VMR2ZDajYxaDNTR0NSZHE4blBQT3A5a0ZxVDdEeFAvZ0tjWndLNXZjUTJGajR3Nm5uMDRxdVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTY1NjM5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTgxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTgxCm0xcXZtMGZRWDVZcENrMjRjTVNxUWVFUGEwWEhJMXhxRmlwTVIvTXAvUHdJRS96SnhRWk42L0haaUlkZzBueU5abm5jekFxQzE3S05xN3p3Z0htQkNRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.181_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVwWHBNUVJnRkVQaXV4MUpaaXFvL2kzb3RIcmV2VVk4SkduMm03U29rdGFvT09TYWVub0U3clJqa2tmNk9SdzlHS0lidWlZSU5kVzlHZi9Ob3MvZkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTcyOTE5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTgyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTgyCm9tTGpjSXBqQ3RIcEVVN25SUTN5a0pWMWxpNysyYTZLeUhrNk9rdlFvVlVZK3NVdVBPUXZPOUluTUd0ak1BaG9heFpJOEZuaGZyTFFBeDllYUs3eEFRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.182_x64-setup.exe"
     }
   }
 }
