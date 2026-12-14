@@ -1,11 +1,11 @@
 {
-  "version": "0.7.205",
-  "notes": "Room view: a tidier Trace a plan button\nThe icon and the words on Trace a plan no longer touch.",
-  "pub_date": "2026-12-14T22:38:29.230Z",
+  "version": "0.7.206",
+  "notes": "Drawings: type over the title block\nDrawings has a Title block section: type who drew it, the revision, the date and a line of your own, and switch the notes box or the customer's approval lines off.",
+  "pub_date": "2026-12-14T22:59:37.402Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDdxbTJGaTNoc2UxRmpNU2NIL2Y3RmpxSzFjS1FIV2g5UmdwamQ1STkyNDUvZXVrbHZCYlBTNlN3R0FLWjNwdWdUaU5yakN3dzlqMFVrOFBvZ0RYdmdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjg3OTA3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjA1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjA1Cm8vTE9za284L3NFMlpLQ3RnU2N4czhvUWlWQUFxN2kvTFU4T3B4RXRTQzlqditCMHhZellRanp5bWE0V3ZHUHlwYk1BRzhrWTRtWFZkRmRxdTFuWUNRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.205_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDMwcm9YRlo3NGdRUkZQL3lrc3Zhd2pMQklnWVVIQVJsNklJZG5HVFZZYXZqT0NwQ0x5dnZtV2ttcXF0bHovb0JwekZyZGZkVVRPOTlEVWt4Mkp1dEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjg5MTc1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjA2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjA2ClkvY2VUYmpWbVhGUDRmQ1NqVTloRHFsMVFKbzcwSENwS3ZSVFNMUENqQkVJWnNXTnFJZjJCV0x5QnVsT0J5SWFTRElaQkhSVmN0dE56Qk0vMG9xcURRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.206_x64-setup.exe"
     }
   }
 }
