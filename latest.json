@@ -1,11 +1,11 @@
 {
-  "version": "0.7.195",
-  "notes": "Phone: more of the screen for the room drawing\nOn a phone, the Room view has two rows over the drawing instead of three: Add a room, Job cut list and Job settings share one row, and Cabinet / Room / 3D is a slimmer strip.\nThe room's name sits on the drawing itself. With several rooms, the room picker sits there.\nThe drawing's own controls are one line along its top, and the drawing runs nearly the full width of the screen.",
-  "pub_date": "2026-12-14T14:53:51.356Z",
+  "version": "0.7.196",
+  "notes": "Phone: no arrow sitting on the cabinet's name\nOn a phone, a small arrow button sat on the corner of the cabinet's name box and of the cabinet list, and did nothing when tapped. It is gone on phones.\nThe cabinet's Remove button lines up with the buttons above it instead of sitting a little to the right.",
+  "pub_date": "2026-12-14T16:41:33.413Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhTUWxDRVF4N1FpQ3ZlR055bkhUSFA4ODZFK1pIVHBtUTljcUdoNmxtV0Jwc2RITC9GTWZsTStVbFljSVhxdHJHQ3FUay81SXB4WEVibk1aQ0FtN1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjYwMDI5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTk1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTk1ClFNQTZXTGFXbGlkZzE2WUdyRm1majlyRSthbFR5cDNCcThaQVYxVktIWXdQNzUvdzNYZFlVTGUzeVM1WTU2TzRIYjMxRlhIWjNWMCtndzlWRys5S0J3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.195_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDEwSjF3ZjN0K1oyWWRmTG1ZNEl5WWpIRDRFZHIyQmF5ZEhiUE5WUldiWmo4ZnpOTFJTSnpsZVlvOS9VUTR6WDdidHFCQk93NG80RHFqeFpTTElwVXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjY2NDkxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTk2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTk2CkNGT3llUEVlbC96WUJuWFI4b1YrY09KeVVzVWVGRm13K01BUGJpU1B2SVJpb0dQbTV2emQrOHRWQUN0OFNramNJOTkyR1JqWHRCQU5EK2YxbkwxVkJRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.196_x64-setup.exe"
     }
   }
 }
