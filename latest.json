@@ -1,11 +1,11 @@
 {
-  "version": "0.7.201",
-  "notes": "A cabinet tight to a wall asks about room for its doors\nPut a cabinet tight against a wall with no filler and it asks: make its doors and drawer fronts narrower so they have room to open? Yes leaves 1/2\" between the wall and the fronts. The box stays the same size, where it is.",
-  "pub_date": "2026-12-14T19:02:33.940Z",
+  "version": "0.7.202",
+  "notes": "Cut a wall, drag its end, and add a cabinet from the wall\nRight-click a wall › Cut wall here, or Cut wall after the last cabinet.\nRight-click a wall › Add a cabinet here: a box opens at the mouse, type what you want (B30, sink base 33, DB18) and it lands at that spot. Works overhead and looking at the wall straight on.\nA wall you typed in, or one from a ready-made room, has a round handle on its end: drag it to make the wall longer or shorter.",
+  "pub_date": "2026-12-14T19:19:51.164Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHd1d0swOGcxd2FHNkc1NXJJblBrWThDRzZnaDNZVkZnNklwKzZtVkZ4OW95ZFpSdFNYYVNwRjNUc1hISmlueWxYaWhlV3JXcWk1RTV6dGE0UHNCWndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjc0OTUyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjAxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjAxClVobkhLdEdQVkJMZWJaaFIxU0tOa05nYW5MS0ZES2F0REJDY284eG5HUkRDclJQWHdPMWJjc2c1RC8yZU5KS3JDWEszT1YwQzZRUmYrN0o4em9uMkN3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.201_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHozQm04K1ByYUZYY0J2bXVDTENKTXptczlMUVN0R1VLRkFoNEpGRDN6OTdQTmVrQmE4SDQvcUFxeUtxelVid2tGalFydlFSWmx0Sk5pdVgyc2NRdEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjc1OTg5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjAyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjAyCk5ERGhIMUplZDVlOVhlUHpVTDZVZU13eUplbEwwbFR5N2JGdk1NMHNWUEc4enBmRkJCZS81ODlEM0RRazF2TE1mT0pzNjdQd3RpVlB6VE00d0tuOEJRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.202_x64-setup.exe"
     }
   }
 }
