@@ -1,11 +1,11 @@
 {
-  "version": "0.7.204",
-  "notes": "Trace over a picture of the floor plan\nDesign › Room › Trace a plan lays a picture of the floor plan under the room. Click the two ends of one wall you know, type its real length, and the picture is to scale. Then draw the walls over it.",
-  "pub_date": "2026-12-14T20:43:37.831Z",
+  "version": "0.7.205",
+  "notes": "Room view: a tidier Trace a plan button\nThe icon and the words on Trace a plan no longer touch.",
+  "pub_date": "2026-12-14T22:38:29.230Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdSYmhYdXZaZFJlT2tkNGF2VE5aLzFhYVpsbzIxNVR0RXhldkRVYU1DaFp5VWtnSnZZdjR2UmVKcmRqczJrWitiZ01sQTNzN1ljZWtHd21LTnhRSWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjgxMDE2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjA0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjA0CnBCODAxbDdrdzR0eCtIVHlvcWNvaTg0bm55QStzTVJJTGt2ay80TGVqNldSRFo3TXdrcHNLcUtSd0tCZER5WWJ1OElyN3podnNrRVVJakR1WTNHN0R3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.204_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDdxbTJGaTNoc2UxRmpNU2NIL2Y3RmpxSzFjS1FIV2g5UmdwamQ1STkyNDUvZXVrbHZCYlBTNlN3R0FLWjNwdWdUaU5yakN3dzlqMFVrOFBvZ0RYdmdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjg3OTA3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjA1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjA1Cm8vTE9za284L3NFMlpLQ3RnU2N4czhvUWlWQUFxN2kvTFU4T3B4RXRTQzlqditCMHhZellRanp5bWE0V3ZHUHlwYk1BRzhrWTRtWFZkRmRxdTFuWUNRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.205_x64-setup.exe"
     }
   }
 }
