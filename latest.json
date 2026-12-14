@@ -1,11 +1,11 @@
 {
-  "version": "0.7.194",
-  "notes": "Drawings: the Sketch look switch shows\nOn the Drawings page, Sketch look (pencil) was bare words: no switch, and nothing to show whether it was on. It now has its switch, lit when the pencil look is on.",
-  "pub_date": "2026-12-14T09:39:51.133Z",
+  "version": "0.7.195",
+  "notes": "Phone: more of the screen for the room drawing\nOn a phone, the Room view has two rows over the drawing instead of three: Add a room, Job cut list and Job settings share one row, and Cabinet / Room / 3D is a slimmer strip.\nThe room's name sits on the drawing itself. With several rooms, the room picker sits there.\nThe drawing's own controls are one line along its top, and the drawing runs nearly the full width of the screen.",
+  "pub_date": "2026-12-14T14:53:51.356Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDdGZS9rc1o1OER6aGtMQnZRaGZTeEpMSkNUTmxQaDQ1YThEc2J4VnYyZVZucDhxSjl6OFUxL2tuRUpPK2RIR25ESThkUHZYdXdTVHZWTjFSTVVKclE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQxMTg5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTk0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTk0CnQrTzF5UFdEelJRTitHTys4L2J5aVJVMmhMZ2RMVnZJaWNSVmp0Z0g0ZkR3dE5vNHhLMUpTUXhVdko3REh4ZHV2VmlmWkRpY3d1Z3pUZ2lKRU16Q0JnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.194_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhTUWxDRVF4N1FpQ3ZlR055bkhUSFA4ODZFK1pIVHBtUTljcUdoNmxtV0Jwc2RITC9GTWZsTStVbFljSVhxdHJHQ3FUay81SXB4WEVibk1aQ0FtN1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjYwMDI5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTk1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTk1ClFNQTZXTGFXbGlkZzE2WUdyRm1majlyRSthbFR5cDNCcThaQVYxVktIWXdQNzUvdzNYZFlVTGUzeVM1WTU2TzRIYjMxRlhIWjNWMCtndzlWRys5S0J3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.195_x64-setup.exe"
     }
   }
 }
