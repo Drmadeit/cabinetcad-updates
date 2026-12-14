@@ -1,11 +1,11 @@
 {
-  "version": "0.7.206",
-  "notes": "Drawings: type over the title block\nDrawings has a Title block section: type who drew it, the revision, the date and a line of your own, and switch the notes box or the customer's approval lines off.",
-  "pub_date": "2026-12-14T22:59:37.402Z",
+  "version": "0.7.207",
+  "notes": "Drawings: put your logo where you want it\nRight-click a drawing page and pick Put the logo here. Then drag the logo to move it. No logo yet? The same menu has Add a logo here.",
+  "pub_date": "2026-12-14T23:45:17.440Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDMwcm9YRlo3NGdRUkZQL3lrc3Zhd2pMQklnWVVIQVJsNklJZG5HVFZZYXZqT0NwQ0x5dnZtV2ttcXF0bHovb0JwekZyZGZkVVRPOTlEVWt4Mkp1dEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjg5MTc1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjA2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjA2ClkvY2VUYmpWbVhGUDRmQ1NqVTloRHFsMVFKbzcwSENwS3ZSVFNMUENqQkVJWnNXTnFJZjJCV0x5QnVsT0J5SWFTRElaQkhSVmN0dE56Qk0vMG9xcURRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.206_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhwUjJXbk1JcWoyOUZxRkVnMk1hVGxnWDd0aElnTGZEZmlQRTFsQllNTWhjeWlKL1dvQzFXMEVSTFJvY1dURk9ZWmx5Z1Nxd3RNdENDWGJVZzdHOVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjkxOTE1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjA3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjA3Clp2aGU3Y1ZKTFBzalhzUGJEanpENjJwTFYxWEIzK2hKREU3R2VXNXcrcVpYRElhVnV1dWNMdUdaOC9CVTV3b3VwQUVVN29hWGNlcHdUakQyemliVUR3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.207_x64-setup.exe"
     }
   }
 }
