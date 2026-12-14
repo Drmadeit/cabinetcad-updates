@@ -1,11 +1,11 @@
 {
-  "version": "0.7.188",
-  "notes": "Hood builder: the Tab key stays on the page\nIn the hood builder, the Tab key could walk off the page onto the cabinet list hidden behind it, landing on buttons like + Base that you could not see. Nothing behind the page can be reached now.",
-  "pub_date": "2026-12-14T01:40:30.765Z",
+  "version": "0.7.189",
+  "notes": "Phone Sketchpad: the hidden notes button takes no keys\nOn a phone's Sketchpad, the job name line folds away after a moment. Its notes button was still there underneath the page tabs, where a keyboard or screen reader could land on it unseen. Folded away, it can no longer be reached.",
+  "pub_date": "2026-12-14T04:40:34.330Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVYQ3JZb2lEbmdpVkd6QmE2R0M3NXBqNUQ0cjFzKy82amlwd2FoZkN1Mm5TaVRGWVpKY2ltMk81Z0pLUXVjSkdHemFBa21uVXA4end6SlcyWmEwNlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjEyNDI5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTg4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTg4CmxlTVV5ZDByMndreHNpWVlhZW4zL2w1V0xFVjZTbUJtMkhsbk9XdE51UkRVVzFtbW94WXBBNU83ZnpPaWYwYkpVVWlib1JiVnljaForSDI1dmJUbUFnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.188_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhZL1BHRjFURzRsbzVldjl1M00vNVNyT3hBQ0ZWT09SZ3Z2VVVuWUhPZTlHY3BZUUxLVkxzVmZSRStaSTNZUlJ1Q0U1ZVJwY2t2Ukh3Lzk3aTEwQWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjIzMjMxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTg5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTg5CmRTa2VFVEhIY0hoNzl2Q1E4MkNMd2ZnbGNxK2dybXk5K2hVK3NHSmwwbXQ4cThmUDNnZzhocVBjWTJYUjVHNDlEQ3NFRjVFd0ZvR2xtNm1rVytQa0JRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.189_x64-setup.exe"
     }
   }
 }
