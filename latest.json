@@ -1,11 +1,11 @@
 {
-  "version": "0.7.192",
-  "notes": "Saw plan: a part that is the whole item is named once\nOn the saw plan, a loose part made on its own, such as a plate or a shelf, read \"Plate Panel\". It now reads \"Plate\", the same as the cut list, the CNC page and the Shop floor.",
-  "pub_date": "2026-12-14T07:38:03.542Z",
+  "version": "0.7.193",
+  "notes": "Shop floor: cabinets listed in the job's order\nThe Shop floor's list of cabinets came in the order their parts happened to be nested on the sheets, so it jumped around. It now follows the job's own order, the same as the cabinet list and the drawings.",
+  "pub_date": "2026-12-14T08:40:44.518Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDZ1bklIS0pJbW5RYWhrT3JLbFlYb2NVNDlVQzBTWHdBVDlIS0QzTXlCRU1kQVdyVDMvT3ZaNDFDSzkycjVTajV3UnVqdDU2bjFzZ0Jzak5NaWhnMUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjMzODgyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTkyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTkyCnIzT1hiODliWlhneHViSG9HT3NCMXNHR0ZteVFxRW5CV1YvL1ptZGk1Z3JTTkJ2eXlTRWsvbUpTUTJROWhVZjZWRUtHZGp1VjdqejZuUktsNSsvWEFRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.192_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdaTGladWNmdXhBL0NwWGNQOXgwOTkwOEE2a2NOTXhYUFRZOTlMYWowYUZUM0kzRnZ4blYvNXpjdEdkeDhzd2hwd0JGWDEwSEZ1aHBvdmd3ejJXWUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM3NjQzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTkzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTkzCml4V3ZtSVZLdHRqN3hPaHJIQVgzQjNqV3BGWTF5MUwwUTJoNkd1dXRIRnNJd0EvTi9EZWc1NXlIQ0dhSUNqakMvK2oreEYzbVBJQnpIM1h4S0ZVdkF3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.193_x64-setup.exe"
     }
   }
 }
