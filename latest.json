@@ -1,11 +1,11 @@
 {
-  "version": "0.7.190",
-  "notes": "Help sheets: the Tab key stays on the sheet\nWith the keyboard shortcuts sheet or a Coming from sheet open, the Tab key walked through the buttons of the dimmed screen behind it. Now the sheet takes the keyboard when it opens and Tab stays on it.",
-  "pub_date": "2026-12-14T05:41:10.759Z",
+  "version": "0.7.191",
+  "notes": "Four more windows keep the Tab key\nThe Change log, the New job box, the Sketchpad's Arrange tools and the Measure room page now take the keyboard when they open, and the Tab key stays on them instead of walking through the screen behind.",
+  "pub_date": "2026-12-14T06:40:02.444Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDZSNTRiVDVndHJZQjVIUkZDaTFNdks5MklEUVdhUXpLb0ZRYVo2RXhCampIcm9jMDZSNys2ak9kbm9WRWRCQlp5cER3RkJ2THVtVnJSN2lrQVhJWFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjI2ODY5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTkwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTkwCkUxbDBKY3lXbE5GMnVtem1NeVhQWHJHOTI1SmpKUzZveSt6WmRLRDYxRDZDM2h6UzhDWXRyRHFpZHd0UG50NWh6cytDa29DaTQ5OUNCTCtJZHFhakRRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.190_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDEzWE1HdTRJd3YwMEFnYVNJUW4wRDZoemZjRzEzUFFHWHp2c2puWVlJUlZRYmZac3F5bnVMMEZNaHh1NE9jeTNxa2Y5eWlnWXJxaHI4U1FVYVJqWlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjMwNDAwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTkxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTkxCkxSMGxxWC83R1JNdVl2KzZSN0FQWXdHTnB0b0ZWejlzNFloS00rVU9QQmVKbm50Rld1SEozb1RXaEY3bmNjbVhFeHlOZms2NGlYUkxoWGFVaEpyT0FnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.191_x64-setup.exe"
     }
   }
 }
