@@ -1,11 +1,11 @@
 {
-  "version": "0.7.187",
-  "notes": "CNC zone and the builders: the Tab key stays on the page\nIn CNC zone, the Tab key could walk off the page onto the cabinet screen hidden behind it, landing on buttons like Add a room that you could not see. Nothing behind the page can be reached now.",
-  "pub_date": "2026-12-14T00:40:59.195Z",
+  "version": "0.7.188",
+  "notes": "Hood builder: the Tab key stays on the page\nIn the hood builder, the Tab key could walk off the page onto the cabinet list hidden behind it, landing on buttons like + Base that you could not see. Nothing behind the page can be reached now.",
+  "pub_date": "2026-12-14T01:40:30.765Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhBRSsrMGRFNW5XVnY5QlBmQXpEK3l5bVhkUzYzS3Jxa0htZ0dHU29OSzR3RDArTU1sM0F4a3FXNjNsMkRMTWI1SElyenl1OVNWRjlTY1prNmJrSkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjA4ODU3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTg3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTg3CkhINDFnc3V0UjRTa3BEZG9PUlVuTStsa3lrUXpBUlFYYzBSMzkyR09aL0tDdkEyUnJJZFUzdDRsanpjT0x3MXlzYVVpRmNpN3FqU2dOd3BXWVVTZkRnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.187_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVYQ3JZb2lEbmdpVkd6QmE2R0M3NXBqNUQ0cjFzKy82amlwd2FoZkN1Mm5TaVRGWVpKY2ltMk81Z0pLUXVjSkdHemFBa21uVXA4end6SlcyWmEwNlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjEyNDI5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTg4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTg4CmxlTVV5ZDByMndreHNpWVlhZW4zL2w1V0xFVjZTbUJtMkhsbk9XdE51UkRVVzFtbW94WXBBNU83ZnpPaWYwYkpVVWlib1JiVnljaForSDI1dmJUbUFnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.188_x64-setup.exe"
     }
   }
 }
