@@ -1,11 +1,11 @@
 {
-  "version": "0.7.193",
-  "notes": "Shop floor: cabinets listed in the job's order\nThe Shop floor's list of cabinets came in the order their parts happened to be nested on the sheets, so it jumped around. It now follows the job's own order, the same as the cabinet list and the drawings.",
-  "pub_date": "2026-12-14T08:40:44.518Z",
+  "version": "0.7.194",
+  "notes": "Drawings: the Sketch look switch shows\nOn the Drawings page, Sketch look (pencil) was bare words: no switch, and nothing to show whether it was on. It now has its switch, lit when the pencil look is on.",
+  "pub_date": "2026-12-14T09:39:51.133Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdaTGladWNmdXhBL0NwWGNQOXgwOTkwOEE2a2NOTXhYUFRZOTlMYWowYUZUM0kzRnZ4blYvNXpjdEdkeDhzd2hwd0JGWDEwSEZ1aHBvdmd3ejJXWUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM3NjQzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTkzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTkzCml4V3ZtSVZLdHRqN3hPaHJIQVgzQjNqV3BGWTF5MUwwUTJoNkd1dXRIRnNJd0EvTi9EZWc1NXlIQ0dhSUNqakMvK2oreEYzbVBJQnpIM1h4S0ZVdkF3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.193_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDdGZS9rc1o1OER6aGtMQnZRaGZTeEpMSkNUTmxQaDQ1YThEc2J4VnYyZVZucDhxSjl6OFUxL2tuRUpPK2RIR25ESThkUHZYdXdTVHZWTjFSTVVKclE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQxMTg5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTk0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTk0CnQrTzF5UFdEelJRTitHTys4L2J5aVJVMmhMZ2RMVnZJaWNSVmp0Z0g0ZkR3dE5vNHhLMUpTUXhVdko3REh4ZHV2VmlmWkRpY3d1Z3pUZ2lKRU16Q0JnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.194_x64-setup.exe"
     }
   }
 }
