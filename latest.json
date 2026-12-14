@@ -1,11 +1,11 @@
 {
-  "version": "0.7.186",
-  "notes": "CNC zone: no Saw plan button on its cut list\nA CNC zone job is cut on the CNC, so its cut list no longer offers a Saw plan. Print and the CSV stay.",
-  "pub_date": "2026-12-13T22:39:15.995Z",
+  "version": "0.7.187",
+  "notes": "CNC zone and the builders: the Tab key stays on the page\nIn CNC zone, the Tab key could walk off the page onto the cabinet screen hidden behind it, landing on buttons like Add a room that you could not see. Nothing behind the page can be reached now.",
+  "pub_date": "2026-12-14T00:40:59.195Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRCVSt1SWEzdXJ1V3NmU1VTV2UzNUk4Z1k3TkJJS0VPZEtseXNuUFlzNFV4dmRzWW1aNmx5ZkdRMWk3UFJDN1FRWWtTUStkUW1JS2hEaDRoSlRqRkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjAxNTU0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTg2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTg2CnZWS3FTV1Z6N2N3Szd3ZnVSczgzMnMrOXNMa1V0bXVFM3VEWmFyeUdDYTZ3cTRILzVlQzlHdXdsVnE3MnBkNmVUS0EzbDRiMjdVd01ub2k2b0FMdUJ3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.186_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhBRSsrMGRFNW5XVnY5QlBmQXpEK3l5bVhkUzYzS3Jxa0htZ0dHU29OSzR3RDArTU1sM0F4a3FXNjNsMkRMTWI1SElyenl1OVNWRjlTY1prNmJrSkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjA4ODU3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMTg3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTg3CkhINDFnc3V0UjRTa3BEZG9PUlVuTStsa3lrUXpBUlFYYzBSMzkyR09aL0tDdkEyUnJJZFUzdDRsanpjT0x3MXlzYVVpRmNpN3FqU2dOd3BXWVVTZkRnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.187_x64-setup.exe"
     }
   }
 }
