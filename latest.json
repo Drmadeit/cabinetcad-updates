@@ -1,11 +1,11 @@
 {
-  "version": "0.7.196",
-  "notes": "Phone: no arrow sitting on the cabinet's name\nOn a phone, a small arrow button sat on the corner of the cabinet's name box and of the cabinet list, and did nothing when tapped. It is gone on phones.\nThe cabinet's Remove button lines up with the buttons above it instead of sitting a little to the right.",
-  "pub_date": "2026-12-14T16:41:33.413Z",
+  "version": "0.7.197",
+  "notes": "Phone: Drawings' Print button has space under it\nOn a phone's Drawings page, the blue Print button sat hard against Build sheets and Install packet under it. There is a little space between them now, the same as between those two.",
+  "pub_date": "2026-12-14T17:38:12.393Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDEwSjF3ZjN0K1oyWWRmTG1ZNEl5WWpIRDRFZHIyQmF5ZEhiUE5WUldiWmo4ZnpOTFJTSnpsZVlvOS9VUTR6WDdidHFCQk93NG80RHFqeFpTTElwVXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjY2NDkxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTk2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTk2CkNGT3llUEVlbC96WUJuWFI4b1YrY09KeVVzVWVGRm13K01BUGJpU1B2SVJpb0dQbTV2emQrOHRWQUN0OFNramNJOTkyR1JqWHRCQU5EK2YxbkwxVkJRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.196_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9WTUZyd3U3bkNlWHlDNmoxZkhha3Q4T0o1L3VybFRqaE90NFhXN3F2ZjVNWjlhY0FUYnRoRVY2eTdiRmp1QldwTGFsTDk5UUhJYmtnZnVhTkFmaFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjY5ODkxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMTk3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTk3CkxaUkpGaFczcXlNVGQwR3pGRmRzbHJNOVA1cUxFc1RxYWZNeUsrYnMzY2lzS0RZd0Jxa0JiYTRNRHIxa1VsR0lxS1lhUUlacS9TajZGM2lyNGFHY0RRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.197_x64-setup.exe"
     }
   }
 }
