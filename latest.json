@@ -1,11 +1,11 @@
 {
-  "version": "0.7.200",
-  "notes": "Start a peninsula from the end of a run\nType a corner cabinet (LS36, LS33, DCB36) at the end of a run where there's no corner, and it asks: are you starting a peninsula? Yes puts an invisible wall behind the peninsula, straight out from the run, and makes that cabinet the corner cabinet.\nThe next cabinets you type land on the peninsula, past the corner cabinet.",
-  "pub_date": "2026-12-14T18:50:11.046Z",
+  "version": "0.7.201",
+  "notes": "A cabinet tight to a wall asks about room for its doors\nPut a cabinet tight against a wall with no filler and it asks: make its doors and drawer fronts narrower so they have room to open? Yes leaves 1/2\" between the wall and the fronts. The box stays the same size, where it is.",
+  "pub_date": "2026-12-14T19:02:33.940Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHo2bHpaZHcvczhwOSthSjM5WFhTMXRmMEowR05vWUdveG5MV2NGUDJmdnQweUtHdmNJd25PeWlCNkFkQlJXNDI3Q2ozMnYrZVQxeVQ1cnJ1dHIxckE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjc0MjA5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjAwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjAwCkpBcXp4WWZOVVYzUy9tRmRTZFNuNlRiRW4yZ1E1ZmZpSjJ2cyt6YVluWTJhZHdxVmhlQkxKcmVadjNnUG9vbGpic1BZZllsY1NpTWh2V1N1TjhkakNBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.200_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHd1d0swOGcxd2FHNkc1NXJJblBrWThDRzZnaDNZVkZnNklwKzZtVkZ4OW95ZFpSdFNYYVNwRjNUc1hISmlueWxYaWhlV3JXcWk1RTV6dGE0UHNCWndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjc0OTUyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjAxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjAxClVobkhLdEdQVkJMZWJaaFIxU0tOa05nYW5MS0ZES2F0REJDY284eG5HUkRDclJQWHdPMWJjc2c1RC8yZU5KS3JDWEszT1YwQzZRUmYrN0o4em9uMkN3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.201_x64-setup.exe"
     }
   }
 }
