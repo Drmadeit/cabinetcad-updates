@@ -1,11 +1,11 @@
 {
-  "version": "0.7.212",
-  "notes": "Drawings: your dimensions show on a phone too\nA dimension you pulled on a drawing page now shows when the page is opened on a phone. Before, the phone left it off the page.",
-  "pub_date": "2026-12-15T04:41:59.785Z",
+  "version": "0.7.213",
+  "notes": "Drawings: dimensions come out plumb and clear\nA dimension you pull on a drawing page now comes out plumb or level: its second end goes to the corner straight across from, above or below the first.",
+  "pub_date": "2026-12-15T05:40:50.831Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDd6RHI5T3lqYzlGMHk5ZVR6WHREa0VyczU4Y1dPRWhXbmFEWkVWeld5Y0ErK1VLVjRGTkdtUTROT2lkSVJzZ0IwdXhOUmpNN2hwMDg1cUJJb3RUdFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzA5NzE3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjEyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjEyCmFJMGlHVTRpekpuYlhJcXV3QVlhTWYwZWo2em84L25pYVRwZzYyQW5kRmcrMDRNYUU4ekU4VEJraW8ra1ZBeTY5SEtHdmxBM2N6VzJsMExWZWJvNUNnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.212_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJFRG5RaVMyemMrZVBYL0dNM0RLbTZtYnVRNVcvVUhCWGV0elRzMktZcVp5Y1lDVXF4bHZwYVA2Nlc1UXV2dnNLUlZ5OTRyWmV3N1d4ZjFabmVRTlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzEzMjQ4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjEzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjEzCitUMVlvTFhIMjhGVTJRMitraUJUWDArVm1uclp6ek10a0srcTZyZ2MyNnFoeTVTZHhTaG5yR3cvdXhGTkw2WFVJazQxczJrbHhpNnRxdmVYelJNSkFBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.213_x64-setup.exe"
     }
   }
 }
