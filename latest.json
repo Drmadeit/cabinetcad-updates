@@ -1,11 +1,11 @@
 {
-  "version": "0.7.218",
-  "notes": "Draw walls: press, drag and let go\nDraw a wall in one move: press where it starts, drag, and let go where it ends. Drawing stops there; the next wall is its own press, drag and let go.\nA blue bar over the plan and a blue frame around it say when Draw walls is on, with a Done drawing button. Esc turns it off too.",
-  "pub_date": "2026-12-15T14:39:08.562Z",
+  "version": "0.7.219",
+  "notes": "Lazy susan draws right; a wall's end drags to the cabinet\nA lazy susan's drawing is fixed: the shaker panel of the door that stands sideways is drawn on that door. It used to float out in front of the other door.\nA lazy susan opens looking straight into its corner, so both doors show.\nDrag the left end of a wall toward its cabinets and it stops at the first one. The cabinets stay where they are.",
+  "pub_date": "2026-12-15T20:03:58.772Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDBsVHM4cTVkQ01hNkNrYytkQ0l6eWtHUmtiM0JBT1pEcG1zVG9IYmJIenlpa05wdGJuTGJOOGdsT2g5NUlMYzRjQkQ1bGRFODZnUk1WYngzKzRCY3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ1NTAxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjE4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjE4Cm9jenpLM2dQaHh6amlWZUI2TUlSV0RVUTNJNkZvZHJIQUdpemMrK3VUTEp1VFNNSk9ORHluQ3QyZzJ6bnpiUlIxcG5xVW1kOFMvclZZUTNLVEgvL0RRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.218_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNNNVM1MEtnTC9xZUM4RHJ5WG9haUc0dTZ4TGgwQ29DZDNFeEFHV2s3MlZ0M0RpYWRxVHFzcWYvVXJ4K3lUdk4zL1RxVVB2Y2M5U09CNE0yUStvR2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY0NDMwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjE5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjE5Ck1Cb00rdjVQaUFxNm4ybWhaNHlJN2xNTU5lanZ2WmZxcVR0d29xeEhBcXVaMzA1dVVCUG9JQnhQWE5BYVJOWjdIT2ZQK0NPdi85OTVaZnljakNCU0NnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.219_x64-setup.exe"
     }
   }
 }
