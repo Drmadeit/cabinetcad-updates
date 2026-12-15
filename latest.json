@@ -1,11 +1,11 @@
 {
-  "version": "0.7.217",
-  "notes": "Drawings: Page setup lists what you can do on a page\nPage setup on the Drawings screen now lists everything you can do right on a page: notes, dimensions, the logo and changing a cabinet.",
-  "pub_date": "2026-12-15T10:45:33.753Z",
+  "version": "0.7.218",
+  "notes": "Draw walls: press, drag and let go\nDraw a wall in one move: press where it starts, drag, and let go where it ends. Drawing stops there; the next wall is its own press, drag and let go.\nA blue bar over the plan and a blue frame around it say when Draw walls is on, with a Done drawing button. Esc turns it off too.",
+  "pub_date": "2026-12-15T14:39:08.562Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDAydWk3Ui8xbnI2bXpuS3Jnbklnd2hnaW9sVGlmRzZrRnV6UDJ5Qm5LVjdyOWdOeXRLd2FVdGswakZLTFFDeGZZSzFPSjlkV09YNHh1d09wOVZpRmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzMxNTMxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjE3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjE3CitleUg3UzByQ3Jsc09wT0dRT0M5cjZ3TFh4dHYzT2M0U1FPTDdRKzFBY0lDRFl6WGIxbjd3ZldMV3lkZ0haMHIzUUtUYzljRFZKN0hPUjUxSVJqS0FRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.217_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDBsVHM4cTVkQ01hNkNrYytkQ0l6eWtHUmtiM0JBT1pEcG1zVG9IYmJIenlpa05wdGJuTGJOOGdsT2g5NUlMYzRjQkQ1bGRFODZnUk1WYngzKzRCY3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ1NTAxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjE4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjE4Cm9jenpLM2dQaHh6amlWZUI2TUlSV0RVUTNJNkZvZHJIQUdpemMrK3VUTEp1VFNNSk9ORHluQ3QyZzJ6bnpiUlIxcG5xVW1kOFMvclZZUTNLVEgvL0RRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.218_x64-setup.exe"
     }
   }
 }
