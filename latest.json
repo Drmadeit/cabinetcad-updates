@@ -1,11 +1,11 @@
 {
-  "version": "0.7.209",
-  "notes": "Drawings: a Page setup section\nDrawings has a Page setup section: put the title block on the left or right of the page, and choose where the logo prints and how wide.",
-  "pub_date": "2026-12-15T01:41:12.121Z",
+  "version": "0.7.210",
+  "notes": "Drawings: pull your own dimensions\nOn a plan or wall page, right-click one end and pick Dimension from here, then click the other end. Each end lands on the nearest corner of the drawing.",
+  "pub_date": "2026-12-15T02:43:00.292Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtDd0JGNlRBeHgyTitsa2wzWVdUNGhlaFJhSGQ3TGpmdUlWTll2Nlc4MHF2T3JkNmkrT2dhM2JVeDhoaVY0UmVCQ2JwSzZkOEwvQmxIeTZBMVp3OHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjk4ODY5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjA5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjA5ClFoL0VtUTBrU3BJdGgrNC96d0xxRjRYckJISTFIdEtHQXFsbW5SUCs5SnI2dEw2NTJ6eFNJZ3lacGJOdUx0WXMwMjlIU3NzOThpMTljbjgzblpCV0FBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.209_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDBEREpWYy9KK2Z4ZmpZeklWOGt6bGpUSWlLbWJsUmo5Ri9tZ3lzaVEyNHRKUDMxbFcrOEF5dEJwUSs2cCtLMVpHSUs2V2FDZXBScWlWNFFhbnlqSVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzAyNTc3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjEwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjEwCmd2alNvM0x5RmhUbzExbVZ4bmdKZERYNFhoR1VNdnI2K21qZVBHVlVoS2hsdGZWWE1ZWkJyNkp2dGdUTHEvdFgwMDBwT081WUhTWnJrWng5T1RhMkNBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.210_x64-setup.exe"
     }
   }
 }
