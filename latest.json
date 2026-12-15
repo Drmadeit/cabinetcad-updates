@@ -1,11 +1,11 @@
 {
-  "version": "0.7.211",
-  "notes": "Drawings: change a cabinet from its page\nClick a cabinet on a plan or wall page, pick Width, Height or Depth and type the new size. The page redraws, with no trip back to Design.",
-  "pub_date": "2026-12-15T03:40:26.423Z",
+  "version": "0.7.212",
+  "notes": "Drawings: your dimensions show on a phone too\nA dimension you pulled on a drawing page now shows when the page is opened on a phone. Before, the phone left it off the page.",
+  "pub_date": "2026-12-15T04:41:59.785Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdRckZBSExFckowNzF6eWpjdVBKYlJIbXJYRkhXU0hQNGJHVWZVbVJ0V3YwUFQycHBWZWVpSHFoK3F4SHhBZXRDZkRjUUorNjZBaE9UV1EvNVUrQlF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzA2MDI0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjExX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjExCmhGRE45NGR6a1lZeFlPaVhGdEJ3YlpTVXJNbjJoVHQ3VXZlVVplQ1l4Y0F0TVUveVJROVVqcUF1MGdNUXV6bEd4ZFpNbW5YbFIxS3BPcTNpQnhBakRBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.211_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDd6RHI5T3lqYzlGMHk5ZVR6WHREa0VyczU4Y1dPRWhXbmFEWkVWeld5Y0ErK1VLVjRGTkdtUTROT2lkSVJzZ0IwdXhOUmpNN2hwMDg1cUJJb3RUdFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzA5NzE3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjEyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjEyCmFJMGlHVTRpekpuYlhJcXV3QVlhTWYwZWo2em84L25pYVRwZzYyQW5kRmcrMDRNYUU4ekU4VEJraW8ra1ZBeTY5SEtHdmxBM2N6VzJsMExWZWJvNUNnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.212_x64-setup.exe"
     }
   }
 }
