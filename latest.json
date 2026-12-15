@@ -1,11 +1,11 @@
 {
-  "version": "0.7.213",
-  "notes": "Drawings: dimensions come out plumb and clear\nA dimension you pull on a drawing page now comes out plumb or level: its second end goes to the corner straight across from, above or below the first.",
-  "pub_date": "2026-12-15T05:40:50.831Z",
+  "version": "0.7.214",
+  "notes": "Drawings: your dimensions print a little heavier\nA dimension you pulled on a drawing page now prints with slightly larger lettering and heavier lines, so it reads beside the page's own dimensions.",
+  "pub_date": "2026-12-15T06:40:52.177Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJFRG5RaVMyemMrZVBYL0dNM0RLbTZtYnVRNVcvVUhCWGV0elRzMktZcVp5Y1lDVXF4bHZwYVA2Nlc1UXV2dnNLUlZ5OTRyWmV3N1d4ZjFabmVRTlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzEzMjQ4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjEzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjEzCitUMVlvTFhIMjhGVTJRMitraUJUWDArVm1uclp6ek10a0srcTZyZ2MyNnFoeTVTZHhTaG5yR3cvdXhGTkw2WFVJazQxczJrbHhpNnRxdmVYelJNSkFBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.213_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDZrUUNLa3hsODJqbXFrSjhYRDN0bDBUdVFTNkpORUhCZG5zNDg0Znp3RmFYcldEQkE2ZjBUV0FjVlVjUVc3RGxSTDF4Z0hENDJrMTRFUTBEUWQ2MlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzE2ODUwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjE0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjE0Cnd4Qno3Tm0vMStoTWViNGRWbE9hV3huRDd2VDRFa3lrSldsTThjK2VTU3p5SXNLaUwvSXVyS2EycE9nUVJrcUxqY0tzWTlzS1ZJbWsyMnZvTERxbUFBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.214_x64-setup.exe"
     }
   }
 }
