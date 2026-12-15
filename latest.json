@@ -1,11 +1,11 @@
 {
-  "version": "0.7.207",
-  "notes": "Drawings: put your logo where you want it\nRight-click a drawing page and pick Put the logo here. Then drag the logo to move it. No logo yet? The same menu has Add a logo here.",
-  "pub_date": "2026-12-14T23:45:17.440Z",
+  "version": "0.7.208",
+  "notes": "Drawings: write a note on the page\nRight-click a drawing page on the spot a note is about and pick Write a note here. The words land beside it with an arrow pointing at the spot.",
+  "pub_date": "2026-12-15T00:41:06.163Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhwUjJXbk1JcWoyOUZxRkVnMk1hVGxnWDd0aElnTGZEZmlQRTFsQllNTWhjeWlKL1dvQzFXMEVSTFJvY1dURk9ZWmx5Z1Nxd3RNdENDWGJVZzdHOVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjkxOTE1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjA3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjA3Clp2aGU3Y1ZKTFBzalhzUGJEanpENjJwTFYxWEIzK2hKREU3R2VXNXcrcVpYRElhVnV1dWNMdUdaOC9CVTV3b3VwQUVVN29hWGNlcHdUakQyemliVUR3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.207_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlORHcxMXU4YmdSbkp6Q0dPenJDOTJ4c3FIYlRQdkxzb09vZTdBRU9sQzV3VFhhRTh6TFBYWFNvWXYyZzlvTDkxU29mdmZrZUhNZFFJMVRkdlVPdndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjk1MjY0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjA4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjA4CktCZUpVdzhkS0Z0S21WZ3dyMmh3VkNVQ3BNSVJac0IyU3pJcW5GM0JtMzBGYVdpR0lnRjR4dTc5cm0rUTVzQXM3eWw0QlNIT0hXN2kyRnVSelp1YURnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.208_x64-setup.exe"
     }
   }
 }
