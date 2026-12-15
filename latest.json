@@ -1,11 +1,11 @@
 {
-  "version": "0.7.219",
-  "notes": "Lazy susan draws right; a wall's end drags to the cabinet\nA lazy susan's drawing is fixed: the shaker panel of the door that stands sideways is drawn on that door. It used to float out in front of the other door.\nA lazy susan opens looking straight into its corner, so both doors show.\nDrag the left end of a wall toward its cabinets and it stops at the first one. The cabinets stay where they are.",
-  "pub_date": "2026-12-15T20:03:58.772Z",
+  "version": "0.7.220",
+  "notes": "Room for doors at a wall, always in sight\nA cabinet tight against a wall with no filler now shows a Make room for the doors button under In the room. It makes the doors and drawer fronts narrower on the wall side; the box stays the same.\nTwo new boxes there, Doors in from left side and Doors in from right side, show how far the fronts are held in. Type any amount; 0 is as built.",
+  "pub_date": "2026-12-15T20:18:16.307Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNNNVM1MEtnTC9xZUM4RHJ5WG9haUc0dTZ4TGgwQ29DZDNFeEFHV2s3MlZ0M0RpYWRxVHFzcWYvVXJ4K3lUdk4zL1RxVVB2Y2M5U09CNE0yUStvR2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY0NDMwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjE5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjE5Ck1Cb00rdjVQaUFxNm4ybWhaNHlJN2xNTU5lanZ2WmZxcVR0d29xeEhBcXVaMzA1dVVCUG9JQnhQWE5BYVJOWjdIT2ZQK0NPdi85OTVaZnljakNCU0NnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.219_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDN1WTQvMDB6bVhBbldJMUlqTnNkRUdjbkwrTnBRbnBQT09ueGljU2tydnZpcSsrZlZYVTdOaS8vejBYdjh0NUk5UTlBdyt1T2FIRTVHN2dWMlQ0WFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY1ODk0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjIwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjIwClF5cUN5WHJRMzNPZCthTUw5MHJqS2VSTGRzcUR1M0tidnoxZWg0UzZJejNNSm5SUXA5Q2VCc01VVWtwSktxcW1KK2FGOWZEMC9hY2VDdlJBL2ZKRER3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.220_x64-setup.exe"
     }
   }
 }
