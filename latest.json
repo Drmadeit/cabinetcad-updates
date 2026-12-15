@@ -1,11 +1,11 @@
 {
-  "version": "0.7.208",
-  "notes": "Drawings: write a note on the page\nRight-click a drawing page on the spot a note is about and pick Write a note here. The words land beside it with an arrow pointing at the spot.",
-  "pub_date": "2026-12-15T00:41:06.163Z",
+  "version": "0.7.209",
+  "notes": "Drawings: a Page setup section\nDrawings has a Page setup section: put the title block on the left or right of the page, and choose where the logo prints and how wide.",
+  "pub_date": "2026-12-15T01:41:12.121Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlORHcxMXU4YmdSbkp6Q0dPenJDOTJ4c3FIYlRQdkxzb09vZTdBRU9sQzV3VFhhRTh6TFBYWFNvWXYyZzlvTDkxU29mdmZrZUhNZFFJMVRkdlVPdndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjk1MjY0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjA4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjA4CktCZUpVdzhkS0Z0S21WZ3dyMmh3VkNVQ3BNSVJac0IyU3pJcW5GM0JtMzBGYVdpR0lnRjR4dTc5cm0rUTVzQXM3eWw0QlNIT0hXN2kyRnVSelp1YURnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.208_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtDd0JGNlRBeHgyTitsa2wzWVdUNGhlaFJhSGQ3TGpmdUlWTll2Nlc4MHF2T3JkNmkrT2dhM2JVeDhoaVY0UmVCQ2JwSzZkOEwvQmxIeTZBMVp3OHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjk4ODY5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjA5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjA5ClFoL0VtUTBrU3BJdGgrNC96d0xxRjRYckJISTFIdEtHQXFsbW5SUCs5SnI2dEw2NTJ6eFNJZ3lacGJOdUx0WXMwMjlIU3NzOThpMTljbjgzblpCV0FBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.209_x64-setup.exe"
     }
   }
 }
