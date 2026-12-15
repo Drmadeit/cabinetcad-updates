@@ -1,11 +1,11 @@
 {
-  "version": "0.7.220",
-  "notes": "Room for doors at a wall, always in sight\nA cabinet tight against a wall with no filler now shows a Make room for the doors button under In the room. It makes the doors and drawer fronts narrower on the wall side; the box stays the same.\nTwo new boxes there, Doors in from left side and Doors in from right side, show how far the fronts are held in. Type any amount; 0 is as built.",
-  "pub_date": "2026-12-15T20:18:16.307Z",
+  "version": "0.7.221",
+  "notes": "Cabinet 3D view: shaker doors show their panel\nIn a cabinet's 3D view, one-piece shaker doors and drawer fronts now show the pocketed panel, cut to its real depth. They used to show as plain slabs.",
+  "pub_date": "2026-12-15T23:48:04.968Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDN1WTQvMDB6bVhBbldJMUlqTnNkRUdjbkwrTnBRbnBQT09ueGljU2tydnZpcSsrZlZYVTdOaS8vejBYdjh0NUk5UTlBdyt1T2FIRTVHN2dWMlQ0WFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY1ODk0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjIwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjIwClF5cUN5WHJRMzNPZCthTUw5MHJqS2VSTGRzcUR1M0tidnoxZWg0UzZJejNNSm5SUXA5Q2VCc01VVWtwSktxcW1KK2FGOWZEMC9hY2VDdlJBL2ZKRER3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.220_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhFc2tIUVVYR0ZQbkJsOXZSc05ZTnNGcTRQd3FaaDZ0K0pSTHhHQ2NocnlEeG52b1lSd2Q5Wi9GaXdGT2FjVE8rNmkvNkU2YTVvU2R0a0prMEVyYUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc4NDgzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjIxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjIxCk5BVXpUZkNJbEtId1h3ZDNLN1lzVnNhU25EaURyam9xaXFaZ2pUcGFweUdxQlZqM3E3SGN4S0dJb0dyVzFrSzdkdGZ1dGJPcjc3cnNwWW1vYWlCWkJBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.221_x64-setup.exe"
     }
   }
 }
