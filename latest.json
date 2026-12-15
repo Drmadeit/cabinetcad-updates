@@ -1,11 +1,11 @@
 {
-  "version": "0.7.215",
-  "notes": "Drawings: point a note's arrow where you want\nDrag the tip of a note's arrow on a drawing page to point it at something else.",
-  "pub_date": "2026-12-15T07:40:05.103Z",
+  "version": "0.7.216",
+  "notes": "Drawings: see the dimension before you click\nWhile you pull a dimension on a drawing page, a dashed line shows which corner the click will take and what it will read, before you click.",
+  "pub_date": "2026-12-15T09:39:58.065Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHpkTFRXK3RNTmEzZmE3S1kwQ0R2OVUraGsyOVoyTEEyMnJtZTl6NnhKanpNTTY5SHRxU1MybERNUjltK3pueFhqWlhVNG4wTlBYeWVNY2dPVGg0bFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzIwNDAzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjE1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjE1Cll0ZVpFdDlPUlVXNzJONFFsR2MyNWJtcm53ZlJGOGdzbzNINDMxZUliSitzczROcm9XYXM3Q1djSFQxaVIrb1k0ZkhEZnJsRVpZakxLNjl5czVHRUNRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.215_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9uRWxmTk5xdVlNWUVobzVlWVRmTU1nZUhoRXlxWjR2N0tuQWgyMXdpVFBrZ05sK0VZbDd4dnZab2gxTzFzbDlZNFRLRlMwemxSWkhZWUpYVjQvZ3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzI3NTk2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjE2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjE2Cms0M0tFNWJkMWNoNEtSbmVJcjFUbTZXRXF3MFRocUJ5aE9OYllFSnkyVUxlNDZqQTBVaFd1aUovSzQxaGRWcXpZSUhubU9iQWhtZUFPMENuTE5uS0FRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.216_x64-setup.exe"
     }
   }
 }
