@@ -1,11 +1,11 @@
 {
-  "version": "0.7.210",
-  "notes": "Drawings: pull your own dimensions\nOn a plan or wall page, right-click one end and pick Dimension from here, then click the other end. Each end lands on the nearest corner of the drawing.",
-  "pub_date": "2026-12-15T02:43:00.292Z",
+  "version": "0.7.211",
+  "notes": "Drawings: change a cabinet from its page\nClick a cabinet on a plan or wall page, pick Width, Height or Depth and type the new size. The page redraws, with no trip back to Design.",
+  "pub_date": "2026-12-15T03:40:26.423Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDBEREpWYy9KK2Z4ZmpZeklWOGt6bGpUSWlLbWJsUmo5Ri9tZ3lzaVEyNHRKUDMxbFcrOEF5dEJwUSs2cCtLMVpHSUs2V2FDZXBScWlWNFFhbnlqSVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzAyNTc3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjEwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjEwCmd2alNvM0x5RmhUbzExbVZ4bmdKZERYNFhoR1VNdnI2K21qZVBHVlVoS2hsdGZWWE1ZWkJyNkp2dGdUTHEvdFgwMDBwT081WUhTWnJrWng5T1RhMkNBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.210_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdRckZBSExFckowNzF6eWpjdVBKYlJIbXJYRkhXU0hQNGJHVWZVbVJ0V3YwUFQycHBWZWVpSHFoK3F4SHhBZXRDZkRjUUorNjZBaE9UV1EvNVUrQlF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzA2MDI0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjExX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjExCmhGRE45NGR6a1lZeFlPaVhGdEJ3YlpTVXJNbjJoVHQ3VXZlVVplQ1l4Y0F0TVUveVJROVVqcUF1MGdNUXV6bEd4ZFpNbW5YbFIxS3BPcTNpQnhBakRBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.211_x64-setup.exe"
     }
   }
 }
