@@ -1,11 +1,11 @@
 {
-  "version": "0.7.233",
-  "notes": "Trace a plan: straighten one photographed at a slant\nStraighten the plan, a new button on the plan bar: click two points along a wall that should run straight across or straight up, and the picture swings until it does.",
-  "pub_date": "2026-12-16T14:40:57.996Z",
+  "version": "0.7.234",
+  "notes": "Trace a plan: clicks land on the lines of a straightened plan\nLand on its lines now works on a plan you have straightened: walls you draw over it land on the plan's own lines, the same as on a plan that was square to begin with.",
+  "pub_date": "2026-12-16T15:43:22.679Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDlnaEkrbjJNZkVySFd0cTZEbjM1a1d5Lzg4OXIrSjB0VDhkenRMOUFydW8wS25yY3g4U0w3VDMwTWRZMHRDS085N29jSVFxdzVMNnArSHBtbVltVVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDMyMDU2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjMzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjMzCjIrVFkzc1E3SVE5SXJJWkluTytoakZyLytPYzZtZHVpV0d2SktiVjhjb1ZBa3hnOEJDVy9FcjBXOVhuMkt3OUxSR3RSNjdJbjY2ZC9la0Y0YytIL0NRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.233_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVaYzBaaGdUVVh4a1d0dkp0RnlEclN1NU1hSHhXY0tQZnJwV2lEZGpDNUc4WHhPRWRaWEFZc1ZjMkM2MFhXL3ZXeFZrU3RoclB2MnQ1ckVHOGEyMFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDM1ODAxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjM0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjM0Cnowc21XUEhKNEZYT3V6TW9KVFlsbUJmMUsxQXRBZHcyZ1JySzI1REt1TzExUGd0ck1uaTZTU3hvMUk1OFVPM0U2RDRVS0UxajV3NUswVEZ5YnVMckNnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.234_x64-setup.exe"
     }
   }
 }
