@@ -1,11 +1,11 @@
 {
-  "version": "0.7.221",
-  "notes": "Cabinet 3D view: shaker doors show their panel\nIn a cabinet's 3D view, one-piece shaker doors and drawer fronts now show the pocketed panel, cut to its real depth. They used to show as plain slabs.",
-  "pub_date": "2026-12-15T23:48:04.968Z",
+  "version": "0.7.222",
+  "notes": "Room 3D view: shaker doors show their panel\nIn the whole-room 3D view, one-piece shaker doors and drawer fronts now show the pocketed panel at its real depth. They used to show as plain slabs.",
+  "pub_date": "2026-12-16T00:43:15.383Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhFc2tIUVVYR0ZQbkJsOXZSc05ZTnNGcTRQd3FaaDZ0K0pSTHhHQ2NocnlEeG52b1lSd2Q5Wi9GaXdGT2FjVE8rNmkvNkU2YTVvU2R0a0prMEVyYUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc4NDgzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjIxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjIxCk5BVXpUZkNJbEtId1h3ZDNLN1lzVnNhU25EaURyam9xaXFaZ2pUcGFweUdxQlZqM3E3SGN4S0dJb0dyVzFrSzdkdGZ1dGJPcjc3cnNwWW1vYWlCWkJBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.221_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9LaGMyRmk5SU9xVGxnVGhBVmdQQWVsUmR0M211VkttSnZUdm9SYnk1VUY3bHVYMlhxT0tFbzNjcTh2Q0o1bVN0cUJPSEJza2VKOGlzVFRnZmV1dFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzgxNzkzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjIyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjIyCnB3YUNZMVFobXZVdFRiOVowS3VLUFd2N2o4Q0Q4N2lUR1JVVFVLYXNRa1ZXU3BIdkUveG00RnpOTmZyWlo0bWZVa3NHSHNtb0ViOFhCZmJRUXJpTUFnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.222_x64-setup.exe"
     }
   }
 }
