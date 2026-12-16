@@ -1,11 +1,11 @@
 {
-  "version": "0.7.227",
-  "notes": "Wall elevations: a routed-profile door shows its groove\nOn a wall's elevation, a slab door or drawer front with a routed profile now shows the groove. It used to look like a plain slab there.",
-  "pub_date": "2026-12-16T06:44:26.901Z",
+  "version": "0.7.228",
+  "notes": "3D views: a glass door shows its opening\nA glass door (cut-out frame) now shows its opening cut right through in the cabinet's 3D view and the room's 3D view, so you see the shelves behind it. It used to look like a solid slab.",
+  "pub_date": "2026-12-16T07:41:17.197Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFqbjcvSW16eEt3Vkh6aDViODUzcExiZ01CMkJZNFYvaThhYmsrTXJKbTlMYmx1UDI0WTlKK2Q2aVlrYU4vdDVQd09kaDl3UW9zNGxWMFhvbU1HcVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDAzNDY1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjI3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjI3CjQyTHdkMVpmRTVhdEpFUldQK29WNzhHQXJTNTcvcHdBdXE1ejhIck9tQXdWU29QOXN4cFpaOEcxaGlMZ29DU25uSFN3dzN1ZUlGSDF4Y0FQMHJlb0N3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.227_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9tbjVJMzJYNW9LZnBmMWJsSFJqZDBQcldaT1dQc2V4dDJPUS9yUTZnUjdLOW9NRTYyT2ExbUVuWWJZU3cvc3JWN2hjWjRJTzNVZm5LSHUrSjFzTFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDA2ODc1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjI4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjI4CkliYURGT0ZzRVkzNXVoOSt0UDBTNVZEUHNSSVdJN3BtWnJJejVJTnNpK3IzMzM2NVE4T3MzdnpuL3JEMVNrWUR5SElzdHArVlc2ZHlWVnZuNG5yRURBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.228_x64-setup.exe"
     }
   }
 }
