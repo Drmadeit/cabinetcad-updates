@@ -1,11 +1,11 @@
 {
-  "version": "0.7.226",
-  "notes": "Trace a plan: line it up with the room\nA traced floor plan can now be lined up with walls you've already drawn. Click Move the plan, click a spot on the plan (a corner works best), then click where that spot belongs in the room.",
-  "pub_date": "2026-12-16T05:40:31.630Z",
+  "version": "0.7.227",
+  "notes": "Wall elevations: a routed-profile door shows its groove\nOn a wall's elevation, a slab door or drawer front with a routed profile now shows the groove. It used to look like a plain slab there.",
+  "pub_date": "2026-12-16T06:44:26.901Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFOVDF1RCtBQXZJLzFSRDlxMHBVQ1RqUzlBbnVsU2VCL2h1SEdWQlJlSWtMeHM3Uk1CTStabDFYYUNGZ0lPWWVTTXJOY05MTDNBTmcrT3RpdVM3VHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzk5NjI5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjI2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjI2Cm1VYnM5blljeE11bmFSem0vQzY4aHFIWUJ2ZUsxM21iS0w5K3pKTm9Fd1VKR05zOWo1WTNOdFBpQjRxMEUzKzhEL0pEV3ZTdkJXbE0rZHlOUkJzVkFBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.226_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFqbjcvSW16eEt3Vkh6aDViODUzcExiZ01CMkJZNFYvaThhYmsrTXJKbTlMYmx1UDI0WTlKK2Q2aVlrYU4vdDVQd09kaDl3UW9zNGxWMFhvbU1HcVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDAzNDY1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjI3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjI3CjQyTHdkMVpmRTVhdEpFUldQK29WNzhHQXJTNTcvcHdBdXE1ejhIck9tQXdWU29QOXN4cFpaOEcxaGlMZ29DU25uSFN3dzN1ZUlGSDF4Y0FQMHJlb0N3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.227_x64-setup.exe"
     }
   }
 }
