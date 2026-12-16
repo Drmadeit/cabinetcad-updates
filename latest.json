@@ -1,11 +1,11 @@
 {
-  "version": "0.7.231",
-  "notes": "Trace a plan: clicks land on the plan's lines\nDrawing walls over a traced plan, a click near one of the plan's lines now lands on the line, and a click near a corner lands on the corner. The walls come out where the plan drew them.\nIt's a tick box on the plan bar, Land on its lines, on as it starts. Untick it and clicks stay exactly where you click.",
-  "pub_date": "2026-12-16T11:50:24.633Z",
+  "version": "0.7.232",
+  "notes": "Trace a plan: lines found on dim photos and light pencil\nLand on its lines now tells a plan's lines from its paper by how bright the paper itself is. A phone photo taken in poor light, where the paper comes out gray, and a plan drawn in light pencil both work.",
+  "pub_date": "2026-12-16T12:44:59.891Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhsQWtzN3N1aTBteTNSbFEzT1hPU2lLUkRJRFJTS2szOHRwL1Q5bjlha1VsOVVpQlo0N3BXb2dGK3MyQnZ4VmlwQVQ4VXBtMThQUjRTZ2wrcTQxWFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDIxODIzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjMxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjMxCmJSMUV3S0ZuQWt2ZnlHSDV2bFdxNHZQSzFZcEY3ZEI1OGpIRkFnUzhHUWZ4MDVLZnFKY2hIcjFwcEMzYTR1aFVXSWNvU1lscmt3RDQzVEphdmRXV0FnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.231_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRLM2dtMHNBL0pNWUFZMWlxOVpSaldPZVNPZTlNc3BIMkVjR00yNEFqM08zaWkzd09wOGszUGxheloxOWhhTkQ0THUwNCs2ZE5KbWowSy9GZ2Vqd0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI1MDk4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjMyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjMyClFQNHNkNEowdEpnZTQ2Y1hlQ0g3cE14dEJNMEVERmdUWGdsZWlDU09rUlMvZTN1d0pCcEcwR1cyRldsbU9JU3hqcnlkTjNnUWIxMlhWRklBY29KNUR3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.232_x64-setup.exe"
     }
   }
 }
