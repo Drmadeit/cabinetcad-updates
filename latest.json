@@ -1,11 +1,11 @@
 {
-  "version": "0.7.237",
-  "notes": "Room drawing: drag a cabinet from one wall to another\nOn the overhead room drawing you can now drag a cabinet off its wall and over to another wall. It jumps to that wall while you hold it, so you see where it will land, and letting go puts it there.",
-  "pub_date": "2026-12-16T20:44:03.146Z",
+  "version": "0.7.238",
+  "notes": "Phone and tablet: undo messages stop naming keyboard keys\nOn a phone or tablet, the message after an undo now reads \"Redo puts it back\" instead of naming a keyboard key you don't have.",
+  "pub_date": "2026-12-16T21:41:54.721Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFlaVQ1QUNqVVlrcUlMSWd2amxHbytZL0VraTJlMDVvQUVYdnBDNU1uWmxrMGgrMXRQTGFCZk5yL2JnNHh3d3FUSGVOTWUxcHBzRVIvQkFqbC9qZ2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDUzODQxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjM3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjM3Ck53aEJVOTBkZG50WjVWajV5Y1d0RmtsaVhvdGI5aHBOUEJFT0dzYmlxNGl0bGlxbDRCYWNXb3dZb3JGR29xSEw2OVpjSWg0OU51V2JpMTFnVWdWbEFRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.237_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhWQUZjSFozd2Zwd3JiOUFycU9jYXF0TXExM0g1MjJNaGhicmZUZjdCckNyRnF5bm9wSTl0NzUxRjc4UzNCOWpCWVpJRE8raDFyQy82WElTRmVEZGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDU3MzEzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjM4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjM4CjlpditWNk1ZZUlSUlZMTzRLSHBzcytMVktqNWRKR0RRL3JmWEdIZkR6eWxnNGg0UWZiR2daNnJnay8xNGl1Z2tEN1lmbXoxOStMYTJSQXRpc1E1YkF3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.238_x64-setup.exe"
     }
   }
 }
