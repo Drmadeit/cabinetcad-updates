@@ -1,11 +1,11 @@
 {
-  "version": "0.7.224",
-  "notes": "3D views: a routed-profile door shows its groove\nA slab door or drawer front with a routed profile now shows the groove in the cabinet's 3D view and the whole-room 3D view. They used to show as plain slabs.",
-  "pub_date": "2026-12-16T02:41:11.805Z",
+  "version": "0.7.225",
+  "notes": "Trace a plan: turn a sideways picture\nA floor plan photographed sideways can now be turned. In Design › Room, with a plan under the room, Turn the plan gives it a quarter turn clockwise each click.",
+  "pub_date": "2026-12-16T04:41:00.968Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtQbVh2T2gzTFdLSEtveGNNc0hSNWFkSGZUaTBrK0pJLy9aQVlBTXJrVGdybnhEMzVraW1hNjdlMFd5allJNkhkVlkvNGV1WGd1UXFJZmR0elRudEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzg4ODcwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjI0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjI0CmZvTWc0aGNkWGtoUlhTVEwyUE5Qd0cvU29wN3B1WVRXOGVYaWhhVUZXRCtmSndhdWlmS1dsT0wyMGc4MUIrczY5VjNNU2V0TUVzUHJoVjlrM1NSU0FRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.224_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHpWdWdraFNqK3hWTVFZeHp6YlpNcW1kbEtYYmJMbVg5cWpiVTBYU09PZUxBeGxwbFZISE9JOVRMNHh2U1R2aXRZN0lxSDUvd01PUEl2dERXWGNTVWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzk2MDU5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjI1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjI1Cnd5ZWtNc2lPVEZZN3A4YXRYZHVPalRXaDlKWVA1dEFacnVjM1REajhhU3d3ZFV4Z01OVlozb0hQbHBpNDlkU3A2bDN6WEFidG5TOVZuL2N1MlJXMkJnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.225_x64-setup.exe"
     }
   }
 }
