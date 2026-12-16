@@ -1,11 +1,11 @@
 {
-  "version": "0.7.225",
-  "notes": "Trace a plan: turn a sideways picture\nA floor plan photographed sideways can now be turned. In Design › Room, with a plan under the room, Turn the plan gives it a quarter turn clockwise each click.",
-  "pub_date": "2026-12-16T04:41:00.968Z",
+  "version": "0.7.226",
+  "notes": "Trace a plan: line it up with the room\nA traced floor plan can now be lined up with walls you've already drawn. Click Move the plan, click a spot on the plan (a corner works best), then click where that spot belongs in the room.",
+  "pub_date": "2026-12-16T05:40:31.630Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHpWdWdraFNqK3hWTVFZeHp6YlpNcW1kbEtYYmJMbVg5cWpiVTBYU09PZUxBeGxwbFZISE9JOVRMNHh2U1R2aXRZN0lxSDUvd01PUEl2dERXWGNTVWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzk2MDU5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjI1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjI1Cnd5ZWtNc2lPVEZZN3A4YXRYZHVPalRXaDlKWVA1dEFacnVjM1REajhhU3d3ZFV4Z01OVlozb0hQbHBpNDlkU3A2bDN6WEFidG5TOVZuL2N1MlJXMkJnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.225_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFOVDF1RCtBQXZJLzFSRDlxMHBVQ1RqUzlBbnVsU2VCL2h1SEdWQlJlSWtMeHM3Uk1CTStabDFYYUNGZ0lPWWVTTXJOY05MTDNBTmcrT3RpdVM3VHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzk5NjI5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjI2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjI2Cm1VYnM5blljeE11bmFSem0vQzY4aHFIWUJ2ZUsxM21iS0w5K3pKTm9Fd1VKR05zOWo1WTNOdFBpQjRxMEUzKzhEL0pEV3ZTdkJXbE0rZHlOUkJzVkFBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.226_x64-setup.exe"
     }
   }
 }
