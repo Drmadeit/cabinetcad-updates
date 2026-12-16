@@ -1,11 +1,11 @@
 {
-  "version": "0.7.232",
-  "notes": "Trace a plan: lines found on dim photos and light pencil\nLand on its lines now tells a plan's lines from its paper by how bright the paper itself is. A phone photo taken in poor light, where the paper comes out gray, and a plan drawn in light pencil both work.",
-  "pub_date": "2026-12-16T12:44:59.891Z",
+  "version": "0.7.233",
+  "notes": "Trace a plan: straighten one photographed at a slant\nStraighten the plan, a new button on the plan bar: click two points along a wall that should run straight across or straight up, and the picture swings until it does.",
+  "pub_date": "2026-12-16T14:40:57.996Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRLM2dtMHNBL0pNWUFZMWlxOVpSaldPZVNPZTlNc3BIMkVjR00yNEFqM08zaWkzd09wOGszUGxheloxOWhhTkQ0THUwNCs2ZE5KbWowSy9GZ2Vqd0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI1MDk4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjMyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjMyClFQNHNkNEowdEpnZTQ2Y1hlQ0g3cE14dEJNMEVERmdUWGdsZWlDU09rUlMvZTN1d0pCcEcwR1cyRldsbU9JU3hqcnlkTjNnUWIxMlhWRklBY29KNUR3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.232_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDlnaEkrbjJNZkVySFd0cTZEbjM1a1d5Lzg4OXIrSjB0VDhkenRMOUFydW8wS25yY3g4U0w3VDMwTWRZMHRDS085N29jSVFxdzVMNnArSHBtbVltVVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDMyMDU2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjMzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjMzCjIrVFkzc1E3SVE5SXJJWkluTytoakZyLytPYzZtZHVpV0d2SktiVjhjb1ZBa3hnOEJDVy9FcjBXOVhuMkt3OUxSR3RSNjdJbjY2ZC9la0Y0YytIL0NRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.233_x64-setup.exe"
     }
   }
 }
