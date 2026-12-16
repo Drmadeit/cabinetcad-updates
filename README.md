@@ -1,11 +1,11 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.7.236 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.236_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.7.237 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.237_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.7.236: Wall views: a lazy susan is a real cabinet on both walls of its corner
+What's new in 0.7.237: Room drawing: drag a cabinet from one wall to another
 
-- A lazy susan no longer shows as a dashed ghost on the second wall of its corner. Both wall views draw it as the cabinet it is, with its face frame and its door, and a click on it picks it from either wall.
+- On the overhead room drawing you can now drag a cabinet off its wall and over to another wall. It jumps to that wall while you hold it, so you see where it will land, and letting go puts it there.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.

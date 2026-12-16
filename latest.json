@@ -1,11 +1,11 @@
 {
-  "version": "0.7.236",
-  "notes": "Wall views: a lazy susan is a real cabinet on both walls of its corner\nA lazy susan no longer shows as a dashed ghost on the second wall of its corner. Both wall views draw it as the cabinet it is, with its face frame and its door, and a click on it picks it from either wall.",
-  "pub_date": "2026-12-16T20:22:55.198Z",
+  "version": "0.7.237",
+  "notes": "Room drawing: drag a cabinet from one wall to another\nOn the overhead room drawing you can now drag a cabinet off its wall and over to another wall. It jumps to that wall while you hold it, so you see where it will land, and letting go puts it there.",
+  "pub_date": "2026-12-16T20:44:03.146Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRwa2ZUV2ljV2pvY01PdzZqM1J6TFIrN2V3RmJCaE4wekNMVGtUYnNNMmVhNWtsYlZ0dFlMVTdMNjhRWGFMclZBZzE5S21QdHhzRktRZXdsa2NtdXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDUyNTcxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjM2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjM2CmFCckdvbFJMdXgvcnN5WElaUmdjbTVPMzRUZDU5SUZjNmlrOXp5R1UveGZzWGlIRVpuL0NWWk1nODRLK2tiMUlJRDFscnVxTk9xVitKWnBUS0czZkJRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.236_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFlaVQ1QUNqVVlrcUlMSWd2amxHbytZL0VraTJlMDVvQUVYdnBDNU1uWmxrMGgrMXRQTGFCZk5yL2JnNHh3d3FUSGVOTWUxcHBzRVIvQkFqbC9qZ2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDUzODQxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjM3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjM3Ck53aEJVOTBkZG50WjVWajV5Y1d0RmtsaVhvdGI5aHBOUEJFT0dzYmlxNGl0bGlxbDRCYWNXb3dZb3JGR29xSEw2OVpjSWg0OU51V2JpMTFnVWdWbEFRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.237_x64-setup.exe"
     }
   }
 }
