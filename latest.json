@@ -1,11 +1,11 @@
 {
-  "version": "0.7.229",
-  "notes": "Cabinet 3D view: the size boxes stay readable on a laptop\nOn a short screen, such as a 1366 x 768 laptop, the cabinet's 3D picture no longer runs over the Width, Height and Depth labels under it. The picture gets a little shorter so everything fits.",
-  "pub_date": "2026-12-16T08:40:11.248Z",
+  "version": "0.7.230",
+  "notes": "Add a hood: the shapes close when you go to another page\nWith the hood shapes showing, going to another page from the keyboard (Tab to a page button, or the search box) now closes them. They used to stay sitting over the Drawer builder, the Sketchpad and the other pages.",
+  "pub_date": "2026-12-16T09:43:16.422Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhkWThSVWQ5b0ZORVNJTDgzK00vUmNlak52SElJaVBTNjRFTHJobE4xOE9KUnRycGI4Y1VSLzRTUlRpbmppdmIxZUlaUkZlZDZjT2J6RE5EQ3E0andvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDEwNDA5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjI5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjI5CmRHTHBUeGdMc216QW1OYWRNNmQzOWIyZ3B3VDJEcWRQWVAyR2xGRTVVZHZDS0h3ajZLL2VlcWs3QXQrZXpZcDJtQnE0WWdpWmNmeXgrNFlqY21TeERnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.229_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDdTUnlkSDBKOEN4R1duOGFMSGpWQkxCYkFoVC9CbkpVeG9EVGk5cHphOXJDNTltblVtU0pUazBoNHdsblBEeHdlNEN5VnhvbFRhY1JSaTJjRkRtbmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE0MTk0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjMwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjMwCjB5c1ppR1pmNGFWRU1MeGUyVnRNSnE5Q3FmSi8vRTI1aWdqa0ltNFVZVlZTU3NsZGcwL3BiamhVQjgzTHhwMlo3bWx6Sm5HVWhDb0Qvb0loTnpmSkNBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.230_x64-setup.exe"
     }
   }
 }
