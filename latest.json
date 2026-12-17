@@ -1,11 +1,11 @@
 {
-  "version": "0.7.239",
-  "notes": "Wall view: drag a cabinet round the corner to the next wall\nLooking at a wall straight on, drag a cabinet past the end of the wall and let go: it moves to the wall around that corner, and the view follows it there.",
-  "pub_date": "2026-12-17T00:41:59.754Z",
+  "version": "0.7.240",
+  "notes": "Wall view: the note for moving a cabinet round the corner is easier to read\nWhen you hold a cabinet past the end of a wall, the blue note that says which wall it will move to is bigger, so you can read it on a phone.",
+  "pub_date": "2026-12-17T01:38:13.799Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtSNmViSERuWEJCdm9Oa25EaVZVQytMSGlBdWVVYkVDOURBemFFdGRKL3g4b1YyWWFLQkNZbkhEWWtVSlgvbDc0dWprOVZsZU5GUnBWRStwZTArWkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDY4MTE3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjM5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjM5Ck10eEwvWUpTK3orRkRsZStRcjBVVXpjWTlOVTdTQTl0ZnI1VXlwV2FlZU5waEJmNUNOMHdURTl4akVSNmNBajAzaGUrOERqb1pRY0pCcExkcmJsTUFnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.239_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC8rZkVJRGxmS3Q5Z2drS0txZmRvK2kwZUtDdjI5bng4K2tEYWRUSWVKK3J3QXRPWm9qSXVleFE4bmw0REVQdmJBNDZKT2ZhcmUvdGhoWUZtZ1VDbFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDcxNDkyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjQwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjQwCkRyZC8yZXNTZXFkSTh2RzBINWk2TkFzS2N1VzE5TnpOV0d2UE5ZM3R6K1J6ZnRMZzd3LytWMUtLcGJtU1MxVDE5dkZTSmFNcG5FemlqN3I2MytWTEJBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.240_x64-setup.exe"
     }
   }
 }
