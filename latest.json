@@ -1,11 +1,11 @@
 {
-  "version": "0.7.244",
-  "notes": "Phone and tablet: Search stops showing keyboard keys\nOn a phone or tablet, the lines in Search no longer show keyboard keys beside them.",
-  "pub_date": "2026-12-17T07:39:42.234Z",
+  "version": "0.7.245",
+  "notes": "Phone and tablet: the words say tap, not click\nOn a phone or tablet the help words say \"tap\" where a computer says \"click\".",
+  "pub_date": "2026-12-17T08:43:51.714Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHkzRGRkaW5uYXRxdUVnU004VUZQVVEzemRqTklsd3RPQ2Z1U2s0SjhOK1NWWGVhTkQ2RHc5WERVaUdjV2ZRbWN4T2wxQXVPWEtsVXlCZTBzSUFmQXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDkzMTgwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjQ0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjQ0ClVBRXRzT1BXMVh2cDk2b0lqZ0pWMGxqVWRPM20ra3FYMENGQnFwbCtJdUU5V1BGVUdzaDRudkNHbngyVzE3c2lEcTFXN3ZONGtrRUlXUlMvNFlsWEN3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.244_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDZ3aDd5Wk5EaDN5azVyNXVIV093SjQvWGFqV0hmcEpaRU1OY3F1eXJ6ZkRUNnBOR3BKVXZWUEFsUG1xVDBiYXQxR3ZTNkt0N1NORlRFZHV0Z3VXYndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk3MDI5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjQ1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjQ1CkNFNE9oWERocHZvTSs1ZjJ3SG9RMlViR3N3QTlOOTV6TWhweENFNjNEVnI2Uk0rdjhWNEIvZ04yUzRCeDEySVJVY0hyZUE0T2dYSC9pTmVvN3FOckNnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.245_x64-setup.exe"
     }
   }
 }
