@@ -1,11 +1,11 @@
 {
-  "version": "0.7.248",
-  "notes": "Phone and tablet: Sketchpad cards say tap\nOn a phone or tablet, the Sketchpad's tool cards say \"tap\" where a computer says \"click\".",
-  "pub_date": "2026-12-17T11:40:11.635Z",
+  "version": "0.7.249",
+  "notes": "Phone and tablet: Sketchpad cards say key in\nOn a phone or tablet, the Sketchpad's tool cards say \"key in\" a size where a computer says \"type\", the same as the hint line beside your finger.",
+  "pub_date": "2026-12-17T12:40:15.943Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9SNXF1SXRuVmloRG5GSlN2Q3dNOC84V0YvSGY0OEtVWUNBRit0S09CcWN1bTZVTGFYWUJPVjhaVkRwOUZNOXk1dmhBQ3NFTlRzSEcvRVR5aGt6ZWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTA3NjA5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjQ4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjQ4CnpIT0w3TENxZy9zWk9uV1kzNzNEYXh1c3VDSklZWXRRblZtK1lrZDBJNldSOWxFQi9MVW9hK2p5eTVtcXpnem5SZjRxTTc0aXVRS3BhUTBvZkJibkFBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.248_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCt4Y29qVTRTdVJ0QnlURGpIeGk3alNza2N4VnV3b3R2OGF3cWUwY1BsQkFJZG5SWDlROUJIbk10ckF1OWgvUkd2YnVXaG8zMHlET2xIeGhUVEFHU0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTExMjEzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjQ5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjQ5CnlOcEYveml3OE5LeitBOG1CZUJwMXFkekgvdkhmKzlIM3REQnpXbUJMTFN1TWF1MUp4MzIxS1dzOWkzdStnbUdrSFB1Zkx3Si9zcjRkcGFobUtsbkFRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.249_x64-setup.exe"
     }
   }
 }
