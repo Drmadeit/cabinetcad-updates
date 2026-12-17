@@ -1,11 +1,11 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.7.238 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.238_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.7.239 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.239_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.7.238: Phone and tablet: undo messages stop naming keyboard keys
+What's new in 0.7.239: Wall view: drag a cabinet round the corner to the next wall
 
-- On a phone or tablet, the message after an undo now reads "Redo puts it back" instead of naming a keyboard key you don't have.
+- Looking at a wall straight on, drag a cabinet past the end of the wall and let go: it moves to the wall around that corner, and the view follows it there.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
