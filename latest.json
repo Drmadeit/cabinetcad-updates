@@ -1,11 +1,11 @@
 {
-  "version": "0.7.249",
-  "notes": "Phone and tablet: Sketchpad cards say key in\nOn a phone or tablet, the Sketchpad's tool cards say \"key in\" a size where a computer says \"type\", the same as the hint line beside your finger.",
-  "pub_date": "2026-12-17T12:40:15.943Z",
+  "version": "0.7.250",
+  "notes": "Sketchpad: Go inside the group, on the group's menu\nA group's menu in the Sketchpad has a new line, Go inside the group. Its pieces then pick one by one, the same as a double-click on the group.",
+  "pub_date": "2026-12-17T13:41:25.218Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCt4Y29qVTRTdVJ0QnlURGpIeGk3alNza2N4VnV3b3R2OGF3cWUwY1BsQkFJZG5SWDlROUJIbk10ckF1OWgvUkd2YnVXaG8zMHlET2xIeGhUVEFHU0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTExMjEzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjQ5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjQ5CnlOcEYveml3OE5LeitBOG1CZUJwMXFkekgvdkhmKzlIM3REQnpXbUJMTFN1TWF1MUp4MzIxS1dzOWkzdStnbUdrSFB1Zkx3Si9zcjRkcGFobUtsbkFRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.249_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRncGdqTE55MW5rdWg3dlh4UE9tbWZZOEFTVEowbEY2NHgyNFFxY0FZbEVmaVNKNTkvV1dSWUYyY2lva3Rua3lqcTVrb2wrd3dGS0JGMk96Q2ZPelFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTE0ODgzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjUwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjUwCkVUZDlvaElaNEpxVmg0MVhzM1U0c2d0ZkNzc2gxWHczOEswZGtZK3ZEL1FNV2t4a3pBRWgxcVc1WThaR2luWXc0ZTJpMUNkK2s3L3BldjZ4bFZUS0NnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.250_x64-setup.exe"
     }
   }
 }
