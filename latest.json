@@ -1,11 +1,11 @@
 {
-  "version": "0.7.241",
-  "notes": "Search: move the picked cabinet to another wall by typing it\nWith a cabinet picked, open Search and type move: there is now a line for each other wall of the room, such as \"Move W2736 to Wall 2\". Press Enter and it goes there.",
-  "pub_date": "2026-12-17T03:42:32.040Z",
+  "version": "0.7.242",
+  "notes": "Cabinet menu: Move to another wall\nRight-click a cabinet in a room (press and hold on a touch screen): Move to another wall lists the room's other walls. Pick one and the cabinet goes there.",
+  "pub_date": "2026-12-17T05:38:49.027Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRFRno2bmhOMFl0SWg2WWZSaVVEMzZjZkNvRng4UlExOHRpalFudExRMkZlUzA2b1plSXJQOGx1WHNwSlJFZ0VVenA1QVpsbzEvblJNenA4b2JGZFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDc4OTQ5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjQxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjQxCjlFNjRuQUZUQms0cUwrQ1ZIMEhtQjZRQTh6WUNUbWlmTVBkVmVnSm9pYlR6dUFaekFFTUNIaGJzOFlPUDJNSzV3akRnTks3eHBMdWVIS2pEa1FEaER3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.241_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhESE04Y0szdjBWQ1dSSmd0V2NrOUlCeVEvVUVac29aUUhHRU9iRm51bUkzV1R3cjNsT01xUXJ0V3pRaUtoVGUvMktudjBVdHhHR0hvUzNBSGg5amdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg1OTI3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjQyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjQyCmJlajZvRUk3TmNPS0RpSWE5V2c1U05BU0dyQWE1M2JkR3M1S1krb28rZXFDZFZZVWRTQ3c4RkpJak9GbzJjcGFZVHBQeHlKek1RdktjQ2hMSTVkU0J3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.242_x64-setup.exe"
     }
   }
 }
