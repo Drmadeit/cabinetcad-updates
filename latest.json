@@ -1,11 +1,11 @@
 {
-  "version": "0.7.252",
-  "notes": "Phone and tablet: the CNC materials step says tap\nOn a phone or tablet, the CNC page's materials step reads: If it matches, tap \"That's right\". It was the last line there still saying click.",
-  "pub_date": "2026-12-17T16:40:18.844Z",
+  "version": "0.7.253",
+  "notes": "Opening a pop-up no longer shoves the screen down\nPressing Machine setup (or any pop-up that takes a moment to load) no longer pushes the whole screen down and back. The \"Opening…\" note now floats in the middle of the screen until the pop-up is there.",
+  "pub_date": "2026-12-17T17:42:21.080Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRjQVVJUzhPWFZXSE00akVJNFpFYSt4TG5ETTUzQXBmMFFRVjkzOHlaeSs3d1U0ZzNCQzgzeGxVMjFFdEEwSS9OOU1UU1hnNXFsQXZEODRxQzkzSmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTI1NjE2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjUyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjUyClBpOGlHV1dnWWFRd3BpSGd6MkwvbmIvdlplNlhLUndoZ1pCZmtVTE9HS0IrZDlNaVAwUExQUFNDejVab0VIOWl0bUI5RnNBcUkxQVh4c1BJZGRGTUJRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.252_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDQ4WTNuNnppeGNCN05SaHNTWVFGRHVlKytTWExzNGIvbGZybS8rZUhRbHdlWDVWclQwV3lIUkVmbzlaYzZTL2JKMzBJWUplT2dGOWhGUmxTdHhjT1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTI5MzM4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjUzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjUzCmw2NW1KamVVckQ1cEJWdkk5M3dBTWZTV0hJVlBZNHRlc2xLNTZKUnlRTEUzMEs5TVExSmdPbytrdkdKOW0vVXlreWV0QXlNa0V2alY2b21Nb2IreUFBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.253_x64-setup.exe"
     }
   }
 }
