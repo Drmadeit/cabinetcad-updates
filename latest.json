@@ -1,11 +1,11 @@
 {
-  "version": "0.7.250",
-  "notes": "Sketchpad: Go inside the group, on the group's menu\nA group's menu in the Sketchpad has a new line, Go inside the group. Its pieces then pick one by one, the same as a double-click on the group.",
-  "pub_date": "2026-12-17T13:41:25.218Z",
+  "version": "0.7.251",
+  "notes": "Phone and tablet: the side table walkthrough drops keyboard letters\nOn a phone or tablet, the Sketchpad's side table walkthrough says \"Pick Box\" in place of \"Pick Box (B)\". There's no keyboard under a finger.",
+  "pub_date": "2026-12-17T15:41:10.007Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRncGdqTE55MW5rdWg3dlh4UE9tbWZZOEFTVEowbEY2NHgyNFFxY0FZbEVmaVNKNTkvV1dSWUYyY2lva3Rua3lqcTVrb2wrd3dGS0JGMk96Q2ZPelFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTE0ODgzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjUwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjUwCkVUZDlvaElaNEpxVmg0MVhzM1U0c2d0ZkNzc2gxWHczOEswZGtZK3ZEL1FNV2t4a3pBRWgxcVc1WThaR2luWXc0ZTJpMUNkK2s3L3BldjZ4bFZUS0NnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.250_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVpeC9MZzNpeW5UemtUaUhpSkdNZDFmdDVpazhpSFAreTdMZ3hyTzZCc3lCU2x2c0NaOUtSTTFsVk1SQXA5VFYzUHVvQUZDTE1PNTY1dmxRSFRRVEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTIyMDY3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjUxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjUxCkJlVllSSnZEQ0lxYVJEUmFoOVhEZHVYb2FCZElsakZWZFIxWXp4VkZoMGJQc1ZSVmgvWVh6VkZzSHRhWDBOTnlYQzR5OE5rY2VQZXRTaHB0c1ZtcUN3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.251_x64-setup.exe"
     }
   }
 }
