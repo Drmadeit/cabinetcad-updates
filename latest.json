@@ -1,11 +1,11 @@
 {
-  "version": "0.7.251",
-  "notes": "Phone and tablet: the side table walkthrough drops keyboard letters\nOn a phone or tablet, the Sketchpad's side table walkthrough says \"Pick Box\" in place of \"Pick Box (B)\". There's no keyboard under a finger.",
-  "pub_date": "2026-12-17T15:41:10.007Z",
+  "version": "0.7.252",
+  "notes": "Phone and tablet: the CNC materials step says tap\nOn a phone or tablet, the CNC page's materials step reads: If it matches, tap \"That's right\". It was the last line there still saying click.",
+  "pub_date": "2026-12-17T16:40:18.844Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVpeC9MZzNpeW5UemtUaUhpSkdNZDFmdDVpazhpSFAreTdMZ3hyTzZCc3lCU2x2c0NaOUtSTTFsVk1SQXA5VFYzUHVvQUZDTE1PNTY1dmxRSFRRVEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTIyMDY3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjUxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjUxCkJlVllSSnZEQ0lxYVJEUmFoOVhEZHVYb2FCZElsakZWZFIxWXp4VkZoMGJQc1ZSVmgvWVh6VkZzSHRhWDBOTnlYQzR5OE5rY2VQZXRTaHB0c1ZtcUN3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.251_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRjQVVJUzhPWFZXSE00akVJNFpFYSt4TG5ETTUzQXBmMFFRVjkzOHlaeSs3d1U0ZzNCQzgzeGxVMjFFdEEwSS9OOU1UU1hnNXFsQXZEODRxQzkzSmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTI1NjE2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjUyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjUyClBpOGlHV1dnWWFRd3BpSGd6MkwvbmIvdlplNlhLUndoZ1pCZmtVTE9HS0IrZDlNaVAwUExQUFNDejVab0VIOWl0bUI5RnNBcUkxQVh4c1BJZGRGTUJRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.252_x64-setup.exe"
     }
   }
 }
