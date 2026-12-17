@@ -1,11 +1,11 @@
 {
-  "version": "0.7.245",
-  "notes": "Phone and tablet: the words say tap, not click\nOn a phone or tablet the help words say \"tap\" where a computer says \"click\".",
-  "pub_date": "2026-12-17T08:43:51.714Z",
+  "version": "0.7.246",
+  "notes": "Phone and tablet: more help lines say tap and press and hold\nOn a phone or tablet, more of the help lines say \"tap\" and \"press and hold\" in place of \"click\" and \"right-click\".",
+  "pub_date": "2026-12-17T09:41:54.622Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDZ3aDd5Wk5EaDN5azVyNXVIV093SjQvWGFqV0hmcEpaRU1OY3F1eXJ6ZkRUNnBOR3BKVXZWUEFsUG1xVDBiYXQxR3ZTNkt0N1NORlRFZHV0Z3VXYndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk3MDI5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjQ1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjQ1CkNFNE9oWERocHZvTSs1ZjJ3SG9RMlViR3N3QTlOOTV6TWhweENFNjNEVnI2Uk0rdjhWNEIvZ04yUzRCeDEySVJVY0hyZUE0T2dYSC9pTmVvN3FOckNnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.245_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC82ZVpuWSttbnhITjRpVVZVTWFvS09iMW9MMnp1U1ZIZWMxbmVwWW4vMmhaclMxOTVOUVFBN21aTC9OR1RaMkV6UGxuWEVmZy8xNjNKZjlZbVhSMndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTAwNDc2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjQ2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjQ2ClVkczQ0SzdoM1BpN3FUYzAwM0F2QjIxaFEzWkxwWkJndU1yV1NFNm1WU2hQSUR0ZlpwS2V2cUxvR2lEWmprL2VIWmNzK2hZSW96MExvZkQ4NVBVN0JnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.246_x64-setup.exe"
     }
   }
 }
