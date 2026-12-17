@@ -1,11 +1,11 @@
 {
-  "version": "0.7.255",
-  "notes": "Phone: Machine setup shows each bit's whole name\nOn a phone, Machine setup's Tool holders and My bits now show each bit's whole name.",
-  "pub_date": "2026-12-17T19:39:42.115Z",
+  "version": "0.7.256",
+  "notes": "Phone: Job settings keep each setting's name readable\nOn a phone, a job setting with a long pick list no longer squeezes its name down to one letter per line.",
+  "pub_date": "2026-12-17T20:42:58.113Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHg5OHptOXNZS0Z3OWVQcHh2VTROZ2VzQW5WNHovU2xUNkpTVlFteHdUdXRrSVdXRE13bkE5T1RZS0dvRHpqekNFbmpCWFFSY1ZVZENua2s0TmtQN2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM2MzgwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjU1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjU1CjMvSTJkbUxVUVBodDMraG1idjZFbGw2ZnNjRFhCTnJtcThFc3YvVDBHZnViWElXWHdOVkJVTUNmVTAybFZsdGdubzlLeW1HN3lDOXMwejhObFdRckJBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.255_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDB2Smp3c2dEQWExSnlkUVJjRWpkdlRVdWVERHc5NE0ycmh0N0NNdXJ4ODkrU1pqS2x4L1lWOW0wQUhhSVFhUklzeU5ucndvbmZPWWpCNnBjUzFRdmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQwMTc2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjU2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjU2CldBdWhNVWFJbEV1Mm5sYS9EN25PVzhpUGRVK0tLVlFwdWlsZFF1ZGpnZXlSeEwxcE00cmRPZ3JtRkc4SUFFSTdjL2h1ekFMWmZqclVxU1RDUWtBbERRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.256_x64-setup.exe"
     }
   }
 }
