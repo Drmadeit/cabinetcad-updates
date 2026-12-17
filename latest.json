@@ -1,11 +1,11 @@
 {
-  "version": "0.7.243",
-  "notes": "Phone and tablet: press-and-hold menus stop showing keyboard keys\nOn a phone or tablet, the menu you get by pressing and holding no longer shows keyboard keys beside Copy and Remove.",
-  "pub_date": "2026-12-17T06:39:43.014Z",
+  "version": "0.7.244",
+  "notes": "Phone and tablet: Search stops showing keyboard keys\nOn a phone or tablet, the lines in Search no longer show keyboard keys beside them.",
+  "pub_date": "2026-12-17T07:39:42.234Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNyZENUNkNHUEY1bW1QdXB4QTVRbXdGWnFHdDE2VWFaZmV6RG1YZExORHJ4WHk0MjNlVjJKT081a0NFUkV6SWkxWTBRdm9rZ1U2RjVtWG00ejZPdEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg5NTgxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjQzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjQzCkV2ZHFkUmMxODNHamR4NVF5NHczMWlvNk1PVnhOdEhOOG8zM2J3bkhybUpkamRYZ2JLcjdZbDZObzY5Sm41OUpDVGp2RW90WXVSaCtNSXM2Wk9Mb0RBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.243_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHkzRGRkaW5uYXRxdUVnU004VUZQVVEzemRqTklsd3RPQ2Z1U2s0SjhOK1NWWGVhTkQ2RHc5WERVaUdjV2ZRbWN4T2wxQXVPWEtsVXlCZTBzSUFmQXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDkzMTgwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjQ0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjQ0ClVBRXRzT1BXMVh2cDk2b0lqZ0pWMGxqVWRPM20ra3FYMENGQnFwbCtJdUU5V1BGVUdzaDRudkNHbngyVzE3c2lEcTFXN3ZONGtrRUlXUlMvNFlsWEN3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.244_x64-setup.exe"
     }
   }
 }
