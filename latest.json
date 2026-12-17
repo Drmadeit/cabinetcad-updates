@@ -1,11 +1,11 @@
 {
-  "version": "0.7.253",
-  "notes": "Opening a pop-up no longer shoves the screen down\nPressing Machine setup (or any pop-up that takes a moment to load) no longer pushes the whole screen down and back. The \"Opening…\" note now floats in the middle of the screen until the pop-up is there.",
-  "pub_date": "2026-12-17T17:42:21.080Z",
+  "version": "0.7.254",
+  "notes": "Phone: the Bit catalog fits the screen\nOn a phone, Machine setup's Bit catalog now fits the screen: the bit, its size, its starting feed and a whole Add button. The table used to run off the side with the button cut off.",
+  "pub_date": "2026-12-17T18:41:44.301Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDQ4WTNuNnppeGNCN05SaHNTWVFGRHVlKytTWExzNGIvbGZybS8rZUhRbHdlWDVWclQwV3lIUkVmbzlaYzZTL2JKMzBJWUplT2dGOWhGUmxTdHhjT1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTI5MzM4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjUzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjUzCmw2NW1KamVVckQ1cEJWdkk5M3dBTWZTV0hJVlBZNHRlc2xLNTZKUnlRTEUzMEs5TVExSmdPbytrdkdKOW0vVXlreWV0QXlNa0V2alY2b21Nb2IreUFBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.253_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDkxczBQMFY1aTBQK2syVFBhMlozRmFYTnM3QTMxTTd1V0syZEJ6YllJeXB5elYxOVVhemszN0dOamFNWVhrTkFnczBWRGpMVWUyR3VWRkoxOTlpR3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTMyOTAyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjU0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjU0ClFxaHZldGxDbXVBdXppZU9kcWtLSk5MYkVsL0NKQjBncW9KWDk4NHFzNHk1citMdHRQNE1GY1cxT2g4djU1TFhYQlE0Mlh3NWZteEFpYlRnVjNhUkRnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.254_x64-setup.exe"
     }
   }
 }
