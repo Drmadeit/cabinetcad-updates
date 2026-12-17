@@ -1,11 +1,11 @@
 {
-  "version": "0.7.256",
-  "notes": "Phone: Job settings keep each setting's name readable\nOn a phone, a job setting with a long pick list no longer squeezes its name down to one letter per line.",
-  "pub_date": "2026-12-17T20:42:58.113Z",
+  "version": "0.7.257",
+  "notes": "Search: typing add before a cabinet finds it\nIn search, \"add fridge\" or \"add a sink base 33\" now offers the cabinet, the same as typing \"fridge\" or \"sink base 33\".",
+  "pub_date": "2026-12-17T23:39:07.631Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDB2Smp3c2dEQWExSnlkUVJjRWpkdlRVdWVERHc5NE0ycmh0N0NNdXJ4ODkrU1pqS2x4L1lWOW0wQUhhSVFhUklzeU5ucndvbmZPWWpCNnBjUzFRdmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQwMTc2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjU2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjU2CldBdWhNVWFJbEV1Mm5sYS9EN25PVzhpUGRVK0tLVlFwdWlsZFF1ZGpnZXlSeEwxcE00cmRPZ3JtRkc4SUFFSTdjL2h1ekFMWmZqclVxU1RDUWtBbERRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.256_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDkyazhMZlc5dkx3bHRGL1FqSDc5NFA0TjNJV0w1V2lTUHJoeFZwNGdmTXdiajBrcVBWQlFVbFBWUmNSZVVLOEhCK1ppeXBhNWdVNUkvQ01WWHpzZ1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTUwNzQ1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjU3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjU3CkpRTjBWNjYyVjNVWGNCR1BQa1NReEFNMjFaMmQzb0l0ekwvaEpGelpaV3FlRk9WbVN0akVGZ3ZRa2NUK2JGdmt4ZDlOSFE3NEIvL1pUdElnMjBqZUFBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.257_x64-setup.exe"
     }
   }
 }
