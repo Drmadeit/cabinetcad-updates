@@ -1,11 +1,11 @@
 {
-  "version": "0.7.246",
-  "notes": "Phone and tablet: more help lines say tap and press and hold\nOn a phone or tablet, more of the help lines say \"tap\" and \"press and hold\" in place of \"click\" and \"right-click\".",
-  "pub_date": "2026-12-17T09:41:54.622Z",
+  "version": "0.7.247",
+  "notes": "Phone and tablet: the CNC page says tap\nOn a phone or tablet, the CNC page's help lines say \"tap\" and \"press and hold\" in place of \"click\" and \"right-click\".",
+  "pub_date": "2026-12-17T10:43:23.966Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC82ZVpuWSttbnhITjRpVVZVTWFvS09iMW9MMnp1U1ZIZWMxbmVwWW4vMmhaclMxOTVOUVFBN21aTC9OR1RaMkV6UGxuWEVmZy8xNjNKZjlZbVhSMndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTAwNDc2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjQ2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjQ2ClVkczQ0SzdoM1BpN3FUYzAwM0F2QjIxaFEzWkxwWkJndU1yV1NFNm1WU2hQSUR0ZlpwS2V2cUxvR2lEWmprL2VIWmNzK2hZSW96MExvZkQ4NVBVN0JnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.246_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDBuamJYc290amRHWEVQM05vZUhwY0tQNFFadVlRYk85T0Z5MnJCaW5LNWEyaW50Z3dMcG1yWDFYd3JGRWZFeElmQi9rR2V5SFB2WStJUGRxNm1oUmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTA0MjAyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjQ3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjQ3ClpJcE1hajF3c1FvdG1YMERpT1BGMHQyL24zM21VNldYaCtoQjUzYU01N0MyVWw2Rms2RHV5NnVCRE41MnB3WjBxaFFZQkxTYUFVV0dWRGJ3aEVqZkRnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.247_x64-setup.exe"
     }
   }
 }
