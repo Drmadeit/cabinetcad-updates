@@ -1,11 +1,11 @@
 {
-  "version": "0.7.262",
-  "notes": "Closing right after a change no longer loses it\nChange something and close the program within a couple of seconds, and the change is there next time. It could come back without it.",
-  "pub_date": "2026-12-18T17:39:31.589Z",
+  "version": "0.7.263",
+  "notes": "Search: left hand, right hand and backsplash lead somewhere\nWith a one-door cabinet picked, typing \"left hand\", \"right hand\", \"flip door\" or \"hinge\" in search offers to hinge its door on the other side.",
+  "pub_date": "2026-12-18T18:41:23.984Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDYrM3NKMmo3M3BuczJYeDllUVd4eHVGVENKaWh5WjhGOUpsZFJ5VnE2eTZ2MGdDcDNHY05NR1hwd0ZXbUZMaWJ6ZkNETjFrRklMSkR0UW9nbldpWEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjE1NTY5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjYyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjYyCmZicFZKMDlRMFhCWkgrbmhZYzYzcFZxaDRQVUlVOVF5SldvT3JnODM4NWZOeXR1b0dZaU9uenNlai9BZUFzQUNiZlJuZU1zd0FBbXBmcGh0RzZBckF3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.262_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDljTmJQWHlLbW5iVzJEMGptMFVsQ0lITkg2bFFOdmM2OGZSS1Q2SDlpRzJrZXk3SkNKQktrTWpzZy80bllrdXN5VlpuUnplSlltZFZtSnlKNkpPNXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjE5MjgyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjYzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjYzCkw3YzBHUUJwM3MrTFNKck1UcytSVXdncUpiZkYvQzgxSHB5STBTMS9WUkErUUxnKzVxSXRRY0lqYis3YXNndEJGMWpGUHFseWY5NktwLys2MnBKbEJRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.263_x64-setup.exe"
     }
   }
 }
