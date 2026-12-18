@@ -1,11 +1,11 @@
 {
-  "version": "0.7.261",
-  "notes": "Sketchpad: the size tag by the mouse stays on the screen\nDrawing near the right side of Sketchpad, the size tag beside the mouse now sits to the left of the pointer instead of running off the screen.",
-  "pub_date": "2026-12-18T16:14:25.958Z",
+  "version": "0.7.262",
+  "notes": "Closing right after a change no longer loses it\nChange something and close the program within a couple of seconds, and the change is there next time. It could come back without it.",
+  "pub_date": "2026-12-18T17:39:31.589Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHpvSlpGUURtYjA5YmdXR0k1ZkNPT2s0NWZYYjB2QUo3dUd0UTVFSDFIcWprc3NUeW9JcmJjWDNQenVBZ1ZOWEl0UFNMNnh1eVVLb1JQaUc2M0JZNGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjEwNDYzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjYxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjYxCmZZZ1dHVGlYcXBPTUU5d3B4LzBaSkdRRGNFNHN0MUNpdVRJazFIcEVhTHgxV1M4aFpOdUQwSGpJSCtPYm9DbGpncUtrQkM1a0JXci9lRHVEY2YrYkNBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.261_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDYrM3NKMmo3M3BuczJYeDllUVd4eHVGVENKaWh5WjhGOUpsZFJ5VnE2eTZ2MGdDcDNHY05NR1hwd0ZXbUZMaWJ6ZkNETjFrRklMSkR0UW9nbldpWEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjE1NTY5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjYyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjYyCmZicFZKMDlRMFhCWkgrbmhZYzYzcFZxaDRQVUlVOVF5SldvT3JnODM4NWZOeXR1b0dZaU9uenNlai9BZUFzQUNiZlJuZU1zd0FBbXBmcGh0RzZBckF3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.262_x64-setup.exe"
     }
   }
 }
