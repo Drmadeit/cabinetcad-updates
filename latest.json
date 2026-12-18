@@ -1,11 +1,11 @@
 {
-  "version": "0.7.263",
-  "notes": "Search: left hand, right hand and backsplash lead somewhere\nWith a one-door cabinet picked, typing \"left hand\", \"right hand\", \"flip door\" or \"hinge\" in search offers to hinge its door on the other side.",
-  "pub_date": "2026-12-18T18:41:23.984Z",
+  "version": "0.7.264",
+  "notes": "Search: \"pattern\" finds a shaped piece's full-size pattern\nOn a computer, typing \"pattern\" or \"template\" in search offers the full-size paper pattern of each shaped piece in the room.",
+  "pub_date": "2026-12-18T23:40:09.473Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDljTmJQWHlLbW5iVzJEMGptMFVsQ0lITkg2bFFOdmM2OGZSS1Q2SDlpRzJrZXk3SkNKQktrTWpzZy80bllrdXN5VlpuUnplSlltZFZtSnlKNkpPNXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjE5MjgyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjYzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjYzCkw3YzBHUUJwM3MrTFNKck1UcytSVXdncUpiZkYvQzgxSHB5STBTMS9WUkErUUxnKzVxSXRRY0lqYis3YXNndEJGMWpGUHFseWY5NktwLys2MnBKbEJRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.263_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDdEZERmbEszRnZha3dIeE1IWVBmYUpBeTVPOWpBSWgxT2VqRXlBa1RObktqNGVOdkxjdEY4a0dvRHNwN05qdnlueXlma1pTSjd4Vlo4M3A4akpXMEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjM3MjA4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjY0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjY0Clc4M1lFVzhtUWtDTXR4N2VJOUNpNFppOHp0Wi9LRzE3d1pKNmc2Qk1zSk5DNHM3YmxsblBHblBFclpVZUFTamk1cW5iRFFhTlBpWnNFYTBSYWdkR0NBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.264_x64-setup.exe"
     }
   }
 }

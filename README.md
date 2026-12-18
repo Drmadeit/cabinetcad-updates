@@ -1,11 +1,11 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.7.263 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.263_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.7.264 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.264_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.7.263: Search: left hand, right hand and backsplash lead somewhere
+What's new in 0.7.264: Search: "pattern" finds a shaped piece's full-size pattern
 
-- With a one-door cabinet picked, typing "left hand", "right hand", "flip door" or "hinge" in search offers to hinge its door on the other side.
+- On a computer, typing "pattern" or "template" in search offers the full-size paper pattern of each shaped piece in the room.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
