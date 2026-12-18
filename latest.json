@@ -1,11 +1,11 @@
 {
-  "version": "0.7.258",
-  "notes": "Search: more everyday phrases lead somewhere\nSearch now answers a few more things people type: \"swap material\", \"how many sheets\", \"email quote\", \"add hood\", \"add accessory\" and \"add window\".",
-  "pub_date": "2026-12-18T00:40:07.119Z",
+  "version": "0.7.259",
+  "notes": "Phone: notes point to the ⋯ menu, not File or Help\nOn a phone, a note that used to say \"File › Job details\" or \"Help › Report a problem\" now says \"⋯ › Job details\", since a phone has no File or Help menu.",
+  "pub_date": "2026-12-18T01:40:35.038Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJqUkwrNmNvTFVxUGkraGVLOXc0dWpLMzJLdzdhVnd6em9SdVRSaURTZjBBOEJteDdNWVZ4eXJrUVVKQWNGWk1CWmdYMGl4VDZqVW0wb0FENlB3WndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTU0NDA1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjU4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjU4CnNodUwvOVNzYXpsK3labTBxT29jbFRSSk1HVGYwYytrRklGUFFVY0lhbGpuc1NwT3FIVzNEMGFJVy9VbGs1OWZoL0diTmd4bmYwcndnZ0ZBQmpkMUNBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.258_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhQTUhVdlllRDRqTy9qNVBFaytneERIa0JUUVZaMFpibzZYa2tMb21BMzc4TGVZYzQwYlY4d2JzcjRlWHEwcE1NUUxUMHlsUFRUeWlkRFhmbGk3VlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTU4MDMzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjU5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjU5Ck81L1Z5OXJLWjRVenB4T1VUbEg5ejRXVHJjMVJFTTlMOE96OGUrOGRjdStTSTl2bUs1eGowNXp0ZnJUajh2cFFEQkU4Z0J2dWdiOStZMzdqM0xjYkJ3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.259_x64-setup.exe"
     }
   }
 }
