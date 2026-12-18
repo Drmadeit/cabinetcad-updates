@@ -1,11 +1,11 @@
 {
-  "version": "0.7.259",
-  "notes": "Phone: notes point to the ⋯ menu, not File or Help\nOn a phone, a note that used to say \"File › Job details\" or \"Help › Report a problem\" now says \"⋯ › Job details\", since a phone has no File or Help menu.",
-  "pub_date": "2026-12-18T01:40:35.038Z",
+  "version": "0.7.260",
+  "notes": "The not-saved-yet note names a menu line that is there\nReopening a job that was never saved now says \"File › Save saves it\". It used to say \"Save as\", a line the web version and tablets don't have.",
+  "pub_date": "2026-12-18T02:37:56.580Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhQTUhVdlllRDRqTy9qNVBFaytneERIa0JUUVZaMFpibzZYa2tMb21BMzc4TGVZYzQwYlY4d2JzcjRlWHEwcE1NUUxUMHlsUFRUeWlkRFhmbGk3VlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTU4MDMzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjU5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjU5Ck81L1Z5OXJLWjRVenB4T1VUbEg5ejRXVHJjMVJFTTlMOE96OGUrOGRjdStTSTl2bUs1eGowNXp0ZnJUajh2cFFEQkU4Z0J2dWdiOStZMzdqM0xjYkJ3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.259_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDYzeWpBTW9hamZYK0pvb0hEMExLdnFISkVSb0I0bmZmakZQVXAvU0RreEtUcUNaT2xON1BGK2c4L2tYQWFlZXJRZmd3WDRMamlySmhtVkxxM0NmS2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTYxNDc1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjYwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjYwCkR4dUtoMitvSGpXRUo2aTd5M2pTT0tTV1JBamRibnc4U0dLWU1keWhwb0lKRzlSSVhIY2hPODN5d0pIeTl1T05QdHR3SkxnNHQ1U3dlczB5a3ZOV0FnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.260_x64-setup.exe"
     }
   }
 }
