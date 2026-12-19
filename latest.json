@@ -1,11 +1,11 @@
 {
-  "version": "0.7.272",
-  "notes": "Search finds the Drawer box builder and the Hood builder by everyday words\nTyping \"drawer boxes\", \"just drawers\" or \"make a drawer\" in search leads with the Drawer box builder. \"Vent hood\" and \"exhaust\" find the Hood builder.",
-  "pub_date": "2026-12-19T10:39:37.215Z",
+  "version": "0.7.273",
+  "notes": "Search finds Sketchpad by what you want to make\nTyping \"furniture\", \"table\", \"shelf unit\", \"custom\" or \"freehand\" in search now offers Sketchpad.",
+  "pub_date": "2026-12-19T11:38:40.627Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHp3eGNCSXprQmVmQnlTbS9saU4vNmc4Tk9Mend3QTY4TlVjbDlpbmpnNnJWRU9GK2lSM1A3dXd0YnlGWnlDU2Y0NE9iNDdIbVduZy9VSy9hbHN1V2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njc2Nzc1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjcyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjcyCjdkL2NmbFB3OW05T1Yxc0ZxcmlDemNxMFltdjA2cXZnR0htNGt1MXAraE1Yby94eEFpbC95WHIyYUI0V1RxTFlVL0RKYlpaVy9DR0lVOGQ0bVI5bUJRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.272_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDd3eDBDdGs3ZE80bnppN0NsUGNQN0RQKzhTODdKNTlIRFhIVUVNTFV1amsyY0YyZHdUbDRQWnVVQlFzTGUwVVJlcG1jMHNMaWQvMUVFeCtadWQyaXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjgwMzE5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjczX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjczClA5Y2hoU05aYkRtRTFmaTNKT2VsR0lNbThFMmtkdDZ2NDdGNmVYNS9YWkE1SXJnNVZUSlRUQVkxWnY3Z0lKTkhXUEpDQUdlSVdpTHc4Vmk3eDhjMUNRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.273_x64-setup.exe"
     }
   }
 }
