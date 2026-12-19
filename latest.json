@@ -1,11 +1,11 @@
 {
-  "version": "0.7.282",
-  "notes": "Valances: the board between two wall cabinets, over a window\nNew: a straight valance between two wall cabinets with a gap between them. It is a real part: as long as the gap, on the cut list as Valance, and drawn in 3D and on the wall drawing where it hangs.\nFour ways to add one: the wall's card under Trim, right-click the wall, right-click either cabinet, or type valance in search. One Undo takes it back.\nIf a cabinet beside it moves, a warning says the space no longer matches, with a Fit it to the gap button.\nEvery number is a starting guess to confirm in Job settings, Room, Valances: 4 inches tall, flush with the cabinet faces, top level with the cabinet tops, cut from the door material.",
-  "pub_date": "2026-12-19T22:58:23.051Z",
+  "version": "0.7.283",
+  "notes": "The cabinet list's hover text is in plain words\nIn the cabinet list, holding the mouse on the small line under a toe ladder, filler, appliance or valance showed the program's own code word for it. It now shows the plain name: Toe kick ladders, Valances and so on.",
+  "pub_date": "2026-12-19T23:40:25.972Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDk1T1NHdU5TaXUwN0N2ZTh1dHozV3JQN2M4TVZ5L3l5SzZSandRaWI0bXQyOG9rRGFBSlFmcWdkVmo3Z2J4NWhVZlFZU3c0dStRYTRGUldScUFJNUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzIxMTAxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjgyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjgyCllweDBIb25YbENMYnBpNm5xNk1nY3hhT0l2Y25Ja25RTkRaTUdXYnB3VFRaV3dmSW1LOXdNaCsvczRsTHlJc2xXMWxKQzh1QStGZndnMzBBLzBMakF3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.282_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDF4U1dYa0xSZ3N0NXFVRXhYTURKK1NQTXRUVjFyVXBUNmx4RUYxL05EejFiWDVwWGFiL3orT214Ykk5Qk5rVTBDckFFdDMrMTJtdjdWN1RiQWV4c2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzIzNjI0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjgzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjgzCnZja2pnU1FWOWVZdndoU0xuYTRjS0d1VWFSSlRXWkZqZDYwUWJZSFVqL3pwUE5Ub1JSaENvOXRKVnZuZ05SRklxYWgxZWFvUmVSRjMrcHNVaGREN0RBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.283_x64-setup.exe"
     }
   }
 }
