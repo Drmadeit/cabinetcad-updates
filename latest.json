@@ -1,11 +1,11 @@
 {
-  "version": "0.7.279",
-  "notes": "Jobs kept in CabinetCAD say so in plain words\nOn Home, holding the mouse over a job kept in CabinetCAD now says \"Kept in CabinetCAD on this device\" instead of a line of the program's own code.\nThe saved note at the top of the window now points at File, Save as for putting a job in a file, to match how Save works since 0.7.277.",
-  "pub_date": "2026-12-19T18:39:12.354Z",
+  "version": "0.7.280",
+  "notes": "The nest check reads right for a sheet with one part\nOn the CNC page, a sheet holding a single part said \"1 parts, at least 6.35 mm apart\". It now says \"1 part, by itself on the sheet.\" The check itself is the same; only its words changed.",
+  "pub_date": "2026-12-19T19:45:11.468Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9LQ0l6d0g4NGlJS3JBNThhUmFWRWFVSWFFRG04YU0rWkFFODc0VG1vcWJIOFdDRy9xRm85V2MrNm51eVIvZUdzUjlRL0JvTmc4NGE2MEJkVDQ5QWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA1NTUwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjc5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjc5Cm9jSm5tQjFLQ3E5R2RDWHNkR3pWZU51a1YxM25tWWZ6MlBXYVRWcDg0M0FKUmd0VXdMREZtVVlsRXlvbUlVUWZrYnVrdWlESytySGRTMEFLRTdOTERRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.279_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlyWkVQVkNxTmNuVU4vUDNaY2llMDYrTnhFZEIrMWw1aDlvRmRnUUk1TGNESUVoRkdUd291a09ROTdpcTJNMGV2NXBkWTVrR3dKRENWZmp2ZlY5S1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA5NTA5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjgwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjgwClI0NlhjL3R6RXdTU0RGUitJMEE1dlNQcVlVT1VSMDNSOFhJTWdTdnBlOTBzZnE4NWpnZjc1ckQzMDV2aUU5bmpHcW9NVm9Hb3AxWGMySGdrWGM2eURBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.280_x64-setup.exe"
     }
   }
 }
