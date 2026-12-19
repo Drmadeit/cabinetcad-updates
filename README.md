@@ -1,11 +1,13 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.7.283 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.283_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.7.284 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.284_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.7.283: The cabinet list's hover text is in plain words
+What's new in 0.7.284: Valances: on the floor plan, a fitting allowance, and the doors' color in 3D
 
-- In the cabinet list, holding the mouse on the small line under a toe ladder, filler, appliance or valance showed the program's own code word for it. It now shows the plain name: Toe kick ladders, Valances and so on.
+- A valance now shows on the Room floor plan as a thin board at the front of the wall cabinets.
+- New setting: cut the valance shorter than the gap, so it slips in. It starts at 0 (a guess until your shop sets it).
+- In 3D the valance takes the doors' color, the way it gets finished.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.

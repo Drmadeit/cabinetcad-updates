@@ -1,11 +1,11 @@
 {
-  "version": "0.7.283",
-  "notes": "The cabinet list's hover text is in plain words\nIn the cabinet list, holding the mouse on the small line under a toe ladder, filler, appliance or valance showed the program's own code word for it. It now shows the plain name: Toe kick ladders, Valances and so on.",
-  "pub_date": "2026-12-19T23:40:25.972Z",
+  "version": "0.7.284",
+  "notes": "Valances: on the floor plan, a fitting allowance, and the doors' color in 3D\nA valance now shows on the Room floor plan as a thin board at the front of the wall cabinets.\nNew setting: cut the valance shorter than the gap, so it slips in. It starts at 0 (a guess until your shop sets it).\nIn 3D the valance takes the doors' color, the way it gets finished.",
+  "pub_date": "2026-12-19T23:53:07.944Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDF4U1dYa0xSZ3N0NXFVRXhYTURKK1NQTXRUVjFyVXBUNmx4RUYxL05EejFiWDVwWGFiL3orT214Ykk5Qk5rVTBDckFFdDMrMTJtdjdWN1RiQWV4c2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzIzNjI0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjgzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjgzCnZja2pnU1FWOWVZdndoU0xuYTRjS0d1VWFSSlRXWkZqZDYwUWJZSFVqL3pwUE5Ub1JSaENvOXRKVnZuZ05SRklxYWgxZWFvUmVSRjMrcHNVaGREN0RBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.283_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHg3RW0yTFY5QzlQTUZrMTVOb09Za1dRREEwaG00UVVZZ2FUczlYOTd4WU5LMkM1Sk54MEtlbEtqL2NwaEE2TWFNVy9jclVzTW80Yktyb2ZCRS9IREFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzI0Mzg2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjg0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjg0Cmk4T0NNTzlmR0RpUVFtNDY3MUFYM0l5S0lrckF0b1VsQ3luakZuTzlsaVFZcDNPMnJWMjJleG83T0JYckdqbzlFS0Z2bjRkelE4bGFka1FlajFOVENBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.284_x64-setup.exe"
     }
   }
 }
