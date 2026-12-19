@@ -1,11 +1,11 @@
 {
-  "version": "0.7.275",
-  "notes": "Search helps you start from an empty Home screen\nWith no job open, typing \"template\" or \"l-shape\" in search offers the ready-made kitchens. Picking one puts it in a new job and shows the room.",
-  "pub_date": "2026-12-19T13:39:58.153Z",
+  "version": "0.7.276",
+  "notes": "Search answers to more everyday words\nTyping blank, fresh or start over in search finds New job.\nTyping preferences, options or setup finds Job settings.\nTyping contact, support or broken finds Report a problem or suggest a feature.",
+  "pub_date": "2026-12-19T14:40:45.076Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhCYXpjT3dHd2MrUzJVK2xnWE45RmtuZURMRlphaW5SUXNpWmZvVGJsbHluMkd0RFF6OGdzWitZamgzdW9xYU9WRjB1QlFRQ012MEJwRFVvRTVVOHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njg3NTk2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjc1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjc1CmJxUk12dnRxZ0FiSUs2SWNnUnpRVHoyWnJsMXF6MVRDVmx3aG1CcjVJejVjTXVkV3JTUnNpN0ZndUlyVk1sakhzVGpSRk83dzg1K0ZibGRIcFM1cUNBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.275_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRmMjlHYkFuTmhnUEFDci9KMk1OcUk4cXViazhMeTMrNlZTSmJRYU81T2FkZkRTYjZ3S1RJSDg0WXpqTVY4WDdYQlVLRGw2OWtDOXcrZzRmc1hhaWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjkxMTgzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjc2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjc2CkErdmpmeTh5TXRGYW5Ick94TEpGWmZTcUIycGNuZDdWdVA3M3AvZWNEakNSdkZ1Tjg4MlJZYTRIS3VNTHhiRWdWaC9KNWVEZmNJeDQ4QWVaZTBHZ0FRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.276_x64-setup.exe"
     }
   }
 }
