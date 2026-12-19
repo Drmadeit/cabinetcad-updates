@@ -1,11 +1,11 @@
 {
-  "version": "0.7.280",
-  "notes": "The nest check reads right for a sheet with one part\nOn the CNC page, a sheet holding a single part said \"1 parts, at least 6.35 mm apart\". It now says \"1 part, by itself on the sheet.\" The check itself is the same; only its words changed.",
-  "pub_date": "2026-12-19T19:45:11.468Z",
+  "version": "0.7.281",
+  "notes": "Every setting's wording checked for typing slips\nAll 869 settings were read for typing slips: doubled spaces, doubled words, stray spaces. One turned up, a stray space in front of the hinge price's note, and it is fixed.",
+  "pub_date": "2026-12-19T21:38:31.629Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlyWkVQVkNxTmNuVU4vUDNaY2llMDYrTnhFZEIrMWw1aDlvRmRnUUk1TGNESUVoRkdUd291a09ROTdpcTJNMGV2NXBkWTVrR3dKRENWZmp2ZlY5S1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA5NTA5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjgwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjgwClI0NlhjL3R6RXdTU0RGUitJMEE1dlNQcVlVT1VSMDNSOFhJTWdTdnBlOTBzZnE4NWpnZjc1ckQzMDV2aUU5bmpHcW9NVm9Hb3AxWGMySGdrWGM2eURBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.280_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDZ6K05OMDhDRTV5NnBNandNbGNjdVlaemhPM0d0MDFOS21VYnRMbHJmY3BrcU1lYXJNZTJDamhKTDN4ckVpZXFwZjBPK3RyREpuYVkySUNHNm5lWVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzE2MzA5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjgxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjgxCmZ5YTlIN0ZBQXZJeGRYS204bW13ZmVCSWxNMyt3ZTVZb0hYSWRueE5IQlBna2k0d3hMUDBUNmxBbm0xOVVKOERWSk93MHh2M2pIbkZnZmtxazhuYUR3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.281_x64-setup.exe"
     }
   }
 }
