@@ -1,11 +1,11 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.7.273 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.273_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.7.274 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.274_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.7.273: Search finds Sketchpad by what you want to make
+What's new in 0.7.274: Ready-made kitchens can be added from search
 
-- Typing "furniture", "table", "shelf unit", "custom" or "freehand" in search now offers Sketchpad.
+- Type "template", "layout" or a room's name ("l-shape", "galley") in search and press Enter: the ready-made kitchen goes into the job.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
