@@ -1,11 +1,11 @@
 {
-  "version": "0.7.277",
-  "notes": "Save stops asking where to put a job you already named\nIn the Windows program, a job you named in New job is kept inside CabinetCAD. Save used to open the file box on it every time. Now Save just saves it and tells you it is on Home, under Your jobs.\nSave as is still how you put a job in a file of its own. A job with a file saves to that file, as before.",
-  "pub_date": "2026-12-19T15:39:50.919Z",
+  "version": "0.7.278",
+  "notes": "Job settings uses a big monitor\nOn a wide monitor, Job settings shows its folders in two columns instead of one narrow strip down the middle, so there is less scrolling.\nLaptops, tablets and phones look the same as before.",
+  "pub_date": "2026-12-19T16:39:09.366Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9acGQ2Wmx3bktSTCs4ajFyZi9BMFl2ajNmSmZ1S1dlbFNqbUxpSWg1RTFtMys5RGwyd1ZJK2pHaDNLS0VzNEVST3YxenRTaXByU0ZuWUExOGdxR1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njk0Nzg5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjc3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjc3Cjd0ZDRiOEQyTC8yTjJLaHF4ZUREZG40blY4bVhzK09LL1VwYzVNOXFJRVhnci9NdE11ZERhci92VldqK3Z5RDVqMkp0czZESmpScUV4SE81cU9YRkFnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.277_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVWM1M1b0srZEM0VVcrRW5oUkh2QWpUTTdTTGpOQUpjOEpzRnlKdVlMWEJwNWRUcTRrcktFYytvcVN6M05ZSzRhK0NhRmpiUmUzb0tKK1ZKU3FpV0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njk4MzQ3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjc4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjc4CnM0bTFYK0xrSGRTc092QnFEM0tNZFNsR2c3bXhVd3pqZm9ORm9JWkk3YngyTWlIRlJmcXBCSG1HMUhDWHpZbG5BZERxQk9Gend4blovS2F3cDVCNER3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.278_x64-setup.exe"
     }
   }
 }
