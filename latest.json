@@ -1,11 +1,11 @@
 {
-  "version": "0.7.274",
-  "notes": "Ready-made kitchens can be added from search\nType \"template\", \"layout\" or a room's name (\"l-shape\", \"galley\") in search and press Enter: the ready-made kitchen goes into the job.",
-  "pub_date": "2026-12-19T12:40:38.500Z",
+  "version": "0.7.275",
+  "notes": "Search helps you start from an empty Home screen\nWith no job open, typing \"template\" or \"l-shape\" in search offers the ready-made kitchens. Picking one puts it in a new job and shows the room.",
+  "pub_date": "2026-12-19T13:39:58.153Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDdCTm4vV0NYVEdVTTkvZWxRNisvMWNpSmdYMk9jbmg1dEhXOXo3bzgwYW9Ra0NmMnVaSWFyc1hXeTJFaEsrMUQyanhWOGRaSUZsL3RrWVJKemNqYXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njg0MDM3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjc0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjc0CnFYSEV3dWRzV1J6YW11cEwyMnhucDFZUkdrT3prbkJIL2wxTlNuTmdnZitERmFqK1lXK2VrdWFvSFdaZUVBd0ZkT0g1Z3F0REt6a3BMaHFGMHhpS0JRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.274_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhCYXpjT3dHd2MrUzJVK2xnWE45RmtuZURMRlphaW5SUXNpWmZvVGJsbHluMkd0RFF6OGdzWitZamgzdW9xYU9WRjB1QlFRQ012MEJwRFVvRTVVOHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njg3NTk2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjc1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjc1CmJxUk12dnRxZ0FiSUs2SWNnUnpRVHoyWnJsMXF6MVRDVmx3aG1CcjVJejVjTXVkV3JTUnNpN0ZndUlyVk1sakhzVGpSRk83dzg1K0ZibGRIcFM1cUNBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.275_x64-setup.exe"
     }
   }
 }
