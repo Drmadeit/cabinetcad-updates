@@ -1,11 +1,11 @@
 {
-  "version": "0.7.267",
-  "notes": "5-piece doors and drawer fronts get their pulls\nA 5-piece door or drawer front now gets its pull or knob: on the wall drawings and on the hardware list. Before, a kitchen of 5-piece fronts listed no pulls at all.",
-  "pub_date": "2026-12-19T03:39:38.527Z",
+  "version": "0.7.268",
+  "notes": "5-piece fronts say when their pull holes are drilled by hand\nWith pulls set to be drilled on the CNC, a cabinet with 5-piece fronts now has a note saying those fronts are drilled by hand.",
+  "pub_date": "2026-12-19T04:39:46.843Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9YMlFjMHJHT0o5Z2FJR0hKQ2VsWklIS0QrWUF5RUZUTTNlZjdzMkVuM2NjV2hCeXZ5YTdwbFFNa3R2cmtQeTgyZ3Uva3VhMDRBamd3MDViL0ZhaUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjUxNTc3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjY3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjY3CnZaUkJxajUrbzNjOWtoSExWTlNVZnc2ek1LYzVGdnlBbVhiUnExU3pDMGs4MnpPemxoc0RlYkl4N1B4NXJWdjRhVmlXZWN5c2NVaDFjanpBRW9KakJRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.267_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhBTE5yclYrRVZ3NWE2K1J2aHhpZWJBbnE4OEVrUFd1b2hieldoNEZpQlZyakRod0E2eWthZkRUdmVXckNCWlFEOFZuYXZnNFE4UG5yOXVXTDAxNEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjU1MTg1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjY4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjY4Cjk5OUFuSXlrdzRWTU4xQTExNUNEbnZON2JiaGZVUE9nOUloSm84UmNOY1JKb3M3bmNPY003bnFiZlJMbktwdzZ2VVY1NERoSTdOTTlGUHFPWXRZVEJBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.268_x64-setup.exe"
     }
   }
 }
