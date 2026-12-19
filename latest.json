@@ -1,11 +1,11 @@
 {
-  "version": "0.7.278",
-  "notes": "Job settings uses a big monitor\nOn a wide monitor, Job settings shows its folders in two columns instead of one narrow strip down the middle, so there is less scrolling.\nLaptops, tablets and phones look the same as before.",
-  "pub_date": "2026-12-19T16:39:09.366Z",
+  "version": "0.7.279",
+  "notes": "Jobs kept in CabinetCAD say so in plain words\nOn Home, holding the mouse over a job kept in CabinetCAD now says \"Kept in CabinetCAD on this device\" instead of a line of the program's own code.\nThe saved note at the top of the window now points at File, Save as for putting a job in a file, to match how Save works since 0.7.277.",
+  "pub_date": "2026-12-19T18:39:12.354Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVWM1M1b0srZEM0VVcrRW5oUkh2QWpUTTdTTGpOQUpjOEpzRnlKdVlMWEJwNWRUcTRrcktFYytvcVN6M05ZSzRhK0NhRmpiUmUzb0tKK1ZKU3FpV0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njk4MzQ3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjc4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjc4CnM0bTFYK0xrSGRTc092QnFEM0tNZFNsR2c3bXhVd3pqZm9ORm9JWkk3YngyTWlIRlJmcXBCSG1HMUhDWHpZbG5BZERxQk9Gend4blovS2F3cDVCNER3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.278_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9LQ0l6d0g4NGlJS3JBNThhUmFWRWFVSWFFRG04YU0rWkFFODc0VG1vcWJIOFdDRy9xRm85V2MrNm51eVIvZUdzUjlRL0JvTmc4NGE2MEJkVDQ5QWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA1NTUwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjc5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjc5Cm9jSm5tQjFLQ3E5R2RDWHNkR3pWZU51a1YxM25tWWZ6MlBXYVRWcDg0M0FKUmd0VXdMREZtVVlsRXlvbUlVUWZrYnVrdWlESytySGRTMEFLRTdOTERRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.279_x64-setup.exe"
     }
   }
 }
