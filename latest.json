@@ -1,11 +1,11 @@
 {
-  "version": "0.7.269",
-  "notes": "Hood builder: the look button lines up with Reset view\nIn the Hood builder, the look button (the little cube) no longer rides up over the bottom edge of the picture.",
-  "pub_date": "2026-12-19T05:42:18.097Z",
+  "version": "0.7.270",
+  "notes": "Tablet held sideways: a cabinet's cards open beside the drawing\nOn a tablet held sideways, the Cabinet view's parts list and Cabinet parameters open beside the drawing, level with its top.",
+  "pub_date": "2026-12-19T06:40:07.107Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVVNkFOZ1VjVmcwa29qN2s5RFp4OEtXazkwVlJUc0oxWXdhaDZucEdwQU5VYmpZNUF2RGF2Ry9CTC9EVnYxV0Y3Q2I3eldHaWxwMldqUWdmaFkzUlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjU4OTM2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjY5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjY5ClNRODlITnFXL0laaEdFc2xSSEtlVWlyTFRjbk5EcWluMDFoZ3lLNVU3KzAxMk1EeDRFbE9sMkZyNFJyb2ZBMkdwUXFLb0NCTkFiTWF4OVMrQ1U1V0FRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.269_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVSWWVIN2pOcEZqODZQd0dmbGk5UHc4TlRRMWNFeGFOYnMwd1Z4b3k4dEc5Z3BHS2xtQUxZVmRSR3RHSEM3VWJ2YThoRjZ0OFpuSkF2dnlzaCtlNWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjYyNDA1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjcwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjcwCis5WjlUbnZtbjJvbFptM3VpbjJaNVQrTU1UNk9laVBZWXM1elVxV0k3YTUyT084MVlRdWFkSkxGOFBHTHdMVVZEdldSck95UmxHS2Y5dC9DMzcycUJ3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.270_x64-setup.exe"
     }
   }
 }
