@@ -1,11 +1,11 @@
 {
-  "version": "0.7.270",
-  "notes": "Tablet held sideways: a cabinet's cards open beside the drawing\nOn a tablet held sideways, the Cabinet view's parts list and Cabinet parameters open beside the drawing, level with its top.",
-  "pub_date": "2026-12-19T06:40:07.107Z",
+  "version": "0.7.271",
+  "notes": "The top bar's warning can be read with the mouse on it\nThe yellow warning in the top bar stays yellow under the mouse. It used to go dark, with dark words nobody could read.",
+  "pub_date": "2026-12-19T07:40:40.390Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVSWWVIN2pOcEZqODZQd0dmbGk5UHc4TlRRMWNFeGFOYnMwd1Z4b3k4dEc5Z3BHS2xtQUxZVmRSR3RHSEM3VWJ2YThoRjZ0OFpuSkF2dnlzaCtlNWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjYyNDA1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjcwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjcwCis5WjlUbnZtbjJvbFptM3VpbjJaNVQrTU1UNk9laVBZWXM1elVxV0k3YTUyT084MVlRdWFkSkxGOFBHTHdMVVZEdldSck95UmxHS2Y5dC9DMzcycUJ3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.270_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRMZUE3M2R3dy81VmtxeTB1ZkVPSmhEYWdUQ1JTZ3E5ZXhnQkRHbzZmTzd3MGluM3N0d2RhYWpGdlJIMyttdW1qV0phcmsyUm1lbG13Nk5QWVJ0d1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjY2MDM5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjcxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjcxCjA4SkIrSWJ3ZHpHQUgyRStxdWdTRnNMS09sV0ZqRmN3WjF2ZlRXVm5mY0U0SHpYb28rWVRsMEViRUtkM2NEU05LUDBFR0JZMWxLUVBVM1NVV2lwU0NBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.271_x64-setup.exe"
     }
   }
 }
