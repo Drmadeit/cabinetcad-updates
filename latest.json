@@ -1,11 +1,11 @@
 {
-  "version": "0.7.264",
-  "notes": "Search: \"pattern\" finds a shaped piece's full-size pattern\nOn a computer, typing \"pattern\" or \"template\" in search offers the full-size paper pattern of each shaped piece in the room.",
-  "pub_date": "2026-12-18T23:40:09.473Z",
+  "version": "0.7.265",
+  "notes": "A traced plan can go on the printed plan page\nTrace a plan has a new tick box, Show on printed pages. Ticked, the Drawings plan page prints the customer's plan under your cabinets.",
+  "pub_date": "2026-12-19T01:41:09.593Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDdEZERmbEszRnZha3dIeE1IWVBmYUpBeTVPOWpBSWgxT2VqRXlBa1RObktqNGVOdkxjdEY4a0dvRHNwN05qdnlueXlma1pTSjd4Vlo4M3A4akpXMEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjM3MjA4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjY0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjY0Clc4M1lFVzhtUWtDTXR4N2VJOUNpNFppOHp0Wi9LRzE3d1pKNmc2Qk1zSk5DNHM3YmxsblBHblBFclpVZUFTamk1cW5iRFFhTlBpWnNFYTBSYWdkR0NBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.264_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNRUVRhSFNqOXpPMWZTM2VGcDR5NWQ4eW04bFM2TWxmamIvMjdtVk81UXYvaFYzOVZob2VkTW5pajdCY2FqaXZaTXBCZlgyWDBCRWdrOTJjd1NWZWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjQ0NDY4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjY1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjY1CkdZTlFFRmVYSGp3VjRsd1Jsb3pFY0dHMkFIeUNaL016dWJKd0VrYmJMb1JCajhGdm9vUVRPcHlVdlNlME9yb2E0c2RwL016UHhVeUoxa2pxQ2pmb0FnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.265_x64-setup.exe"
     }
   }
 }
