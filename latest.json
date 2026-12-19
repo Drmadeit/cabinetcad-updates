@@ -1,11 +1,11 @@
 {
-  "version": "0.7.266",
-  "notes": "5-piece doors are drawn piece by piece\nA 5-piece door or drawer front now shows its two stiles, two rails and its panel in 3D and in the cabinet drawing. Before, it was drawn as one flat slab.",
-  "pub_date": "2026-12-19T02:42:53.982Z",
+  "version": "0.7.267",
+  "notes": "5-piece doors and drawer fronts get their pulls\nA 5-piece door or drawer front now gets its pull or knob: on the wall drawings and on the hardware list. Before, a kitchen of 5-piece fronts listed no pulls at all.",
+  "pub_date": "2026-12-19T03:39:38.527Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDR3VEVQVjJVUXU1aW1BZVVUclhaRE5wZjhMYXpXNHJJbThsRTc5YURFaGZYeE9LSC9JOE01Zzlla0pLQnBTT1RlTkYyTzJXNmVhTGxTMmVmb0JqT2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjQ4MTcxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjY2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjY2CmhCMXN3eWFhSTQ3K24wKzBVeGpyc3Bhd1FWeG4rc1BwcVdsVGJrUzZxOGwxd2lqSE13YW04L1Nsc3Y3RTd1OFNmNXhHT1JGQ2dFTnp6WUlHODU5UER3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.266_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9YMlFjMHJHT0o5Z2FJR0hKQ2VsWklIS0QrWUF5RUZUTTNlZjdzMkVuM2NjV2hCeXZ5YTdwbFFNa3R2cmtQeTgyZ3Uva3VhMDRBamd3MDViL0ZhaUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjUxNTc3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjY3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjY3CnZaUkJxajUrbzNjOWtoSExWTlNVZnc2ek1LYzVGdnlBbVhiUnExU3pDMGs4MnpPemxoc0RlYkl4N1B4NXJWdjRhVmlXZWN5c2NVaDFjanpBRW9KakJRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.267_x64-setup.exe"
     }
   }
 }
