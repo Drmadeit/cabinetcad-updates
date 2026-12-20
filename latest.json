@@ -1,11 +1,11 @@
 {
-  "version": "0.7.307",
-  "notes": "Leftover shelf: the buttons no longer all say R-1\nOn the CNC page, each leftover's button now reads Save to the shelf. Before, every one read \"as R-1\", which looked like one label for all of them.",
-  "pub_date": "2026-12-20T15:39:20.442Z",
+  "version": "0.7.308",
+  "notes": "Corbels under an island's end overhang\nA countertop that reaches past the end of an island's cabinets can have corbels under that end: against the end of the last cabinet, sticking out along the run, tight under the top.",
+  "pub_date": "2026-12-20T16:53:07.216Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhPL0podklGL0ZQWHFnb0xjUFVEVmR4dGJXQVNzbTJaTmdtTXF6Vm9sR01VSVovRFZHOXJPemM0dUtNNkdUSUNhOFBnTVRpY252ejlyeGNWWVVxb0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzgxMTU4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzA3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzA3CjhIbTkxSEVVYjMwVS9xQWxuRFE0Y1NjSXNxTk5tY1hBaFBoMzNDK0ZQWjlrM2c5WkNCMlo3SU8xOXNnV2o4bEFIcWJ2T1V6ZzBNeVVMSGRjblo5TkF3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.307_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDI3UkVZTUp6b3VCY3ZGN1RxMUNUN1Rkam5SSmJzWmpPSG14WmRWNXh3cmtRUHl6Q1UzaGV4Skswa2dEV0NhMUhvU1RwUktmL3dCeEs4NWdBTm1sdndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg1NTg1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzA4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzA4CkU4VkNGR2l4U1U3YVdEQVNGVGlucjBqbGMwWjh5dmR6U0lxOWZxbnRENXdvRldSQUtIMDJ1UlRJaTdpQVlxdmYwMnRwQlBLbkUvaUZBbWd5VVg0dkFRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.308_x64-setup.exe"
     }
   }
 }
