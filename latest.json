@@ -1,11 +1,11 @@
 {
-  "version": "0.7.302",
-  "notes": "CNC page: no more \"1 problem\" with nothing in the list\nOn a computer where making programs isn't unlocked yet, the CNC page said \"Problems 1: fix each one in the list below\" over an empty list. It now says there is nothing to fix and points to the note that explains the hold.",
-  "pub_date": "2026-12-20T11:41:18.653Z",
+  "version": "0.7.303",
+  "notes": "A new island keeps its walkway from another island's end overhang\nWhen you add an island near one whose countertop overhangs at an end, the walkway is now measured to that countertop's edge, not to the end of its cabinets.",
+  "pub_date": "2026-12-20T12:37:59.140Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDA0SFFsMzNsRlU5b2RoZnA4a1Q4SjFGaGtLbW9QUVNJekY1NEtnakEvWVJDRWo4dDF5RnFpN2tINEZVY2VCbHVvY3M4MGFUVng5b0tWaUQwMm9IZWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzY2ODc2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzAyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzAyClRuejBtYk8yNk16MWhnVld5ZU04d21Da2plYVRvcTEwQVNGcmNkakJlR0dHY2tZemx1eXVzS2thTlJrYWxvY0E0S21idmFvZ09QYUZBWThMdnlTL0NRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.302_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDZiclcxVE1GZ05QUjRpZFZDbzhLODVHUlR6c1lUbmNvWVVSM2NSd2R3MXUrcTVRSEk5ZG9keUhhbkpLWTJXOVdTU21MRDNBMys2MEVGa3BuTXovamd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzcwMjc3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzAzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzAzCm5xQzkyZFpRYS91dWRjdGRCb0U3eDBXczUyRmVsdGZjNmZaa2pUdEppeUs1Wk1ob0hKZ3ZQellCdFlNSjRqYXVQNGNSMFNoRE40RHN6L0xza2txaEN3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.303_x64-setup.exe"
     }
   }
 }
