@@ -1,11 +1,11 @@
 {
-  "version": "0.7.291",
-  "notes": "Corbels under an island's countertop overhang\nA set of corbels under an island or peninsula countertop overhang, spaced evenly along the back, from one command.\nA new job setting for how far an island's top overhangs at the back. It starts at 0, so no existing job changes.",
-  "pub_date": "2026-12-20T04:55:04.486Z",
+  "version": "0.7.292",
+  "notes": "Each island gets its own countertop overhang, drawn on the floor plan\nAn island or peninsula can have its own countertop overhang at the back, so a seating island and a plain island can differ in one job.\nThe floor plan draws the overhang as a dashed line past the cabinet backs, so corbels visibly sit under the top.",
+  "pub_date": "2026-12-20T05:51:14.117Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhqTnpPb1dDVGU3QzVHYWdrc1BCSTh0dWNmN0hFTExGMjk2VTh6WWMzeG9jS2pxVUplbEpldXRZNFh2TmFvQk1rNnVYaTZBK0lQcktuZmJQU2xmbEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQyNTAyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjkxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjkxCkpZV2hidmgxWkJtajlqK0ljeGI3Ujk4S20yb3M5KzQ2QVdIeVlsNGxEd0hVcmw5dEFUTXlmQzRWNFJkT0NrL3VPWEhiNUtjN2JheGJrSE5YQkZOdkJnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.291_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJxZjdWWWYzNTBrSUZQc3dlaTE4ei9MdkJHcGNUY3BaZ0ZXR3lqelBWVlBtdjBjTEo2T1pEK2phY3JmbzZJNnplK29qb0oxYzNWMXNJS1BFUU16d3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQ1ODcyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjkyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjkyCjczaVZYdmhlcThQYUxZV0NGeXp2THZBQlozS05HajU2OWpoMlhxcjJLZkpOVXgrTGdxZkVQSFVUdGZoNlZLSVYrVjViK29iclVydDJIeERORmY2UkF3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.292_x64-setup.exe"
     }
   }
 }
