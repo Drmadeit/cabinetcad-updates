@@ -1,11 +1,11 @@
 {
-  "version": "0.7.311",
-  "notes": "Right-click a corbel on the island's front drawing\nRight-click a corbel under an island's end overhang on the straight-on drawing: its own menu opens, the same one as on the plan. Buy it or cut it from sheet, change its size, remove it.",
-  "pub_date": "2026-12-20T20:00:06.603Z",
+  "version": "0.7.312",
+  "notes": "A corbel's card no longer offers settings that did nothing\nA placed corbel's own card no longer lists the starting values for a new corbel (bought or cut, how tall, how far out, how wide). Changing one there changed nothing about that corbel.",
+  "pub_date": "2026-12-20T20:42:13.929Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtTQUF5b1pVZjdkMjNqbDdTZjRTTmQwdkhGcGMxTXBYUkVrVjlVazcrN1QrTlpPL29VaFpteTYwVEs1UDQxL3pZWmtuR3RlcytaNmV6aE5pVzlpZVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzk2ODA0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzExX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzExCnV1SWp3SjdVb29yNjhsWG9Ma0ptRFZYcVdaYVMrY0tCUTRaWDJNSFRLSHJuNkxBV2ZwR1hDYlNqVk9rZWJiRkRSbmNGbm9lUXdsNGc5b2JXSWtOY0F3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.311_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhTRm9vUUhDT0JyQm1kWUZIdzdwWXd1dGFqbkxiTlplZStHY1hWLzQxd0dXRUswRzFFTTRoR2FpMHdLZkdJU3Vyb1hNdk5JcXZhZnh2ZXZWYzlQemdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzk5MzMyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzEyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzEyCkxjY2s0d2cvODJNSDBMb0V3MCtxVUVNVGc3TllMT0JnalJva0NiUVNnM3d2YjZKTU9PZm44NFU5czBzTDFTRStEdlJSbTl1T24rZElQRFZ6bDF1Y0JBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.312_x64-setup.exe"
     }
   }
 }
