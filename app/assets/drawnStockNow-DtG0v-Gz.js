@@ -1,0 +1,1 @@
+import{n as e}from"./drawn-stock-CZ-LgTsJ.js";import{i as t}from"./book-Db4O0CuX.js";import{a as n,i as r}from"./price-Dy9fXzRS.js";import{r as i}from"./purchasing-Cvpa4Bpn.js";import{n as a}from"./priceBookStore-D5ODH6h0.js";function o(o,s,c){let l=r(t(o,a()));return{lines:e(c,s.materials,i(o,s,l.percent)),waste:n(l)}}export{o as drawnStockNow};
