@@ -1,11 +1,11 @@
 {
-  "version": "0.7.303",
-  "notes": "A new island keeps its walkway from another island's end overhang\nWhen you add an island near one whose countertop overhangs at an end, the walkway is now measured to that countertop's edge, not to the end of its cabinets.",
-  "pub_date": "2026-12-20T12:37:59.140Z",
+  "version": "0.7.304",
+  "notes": "An island's card says when a walkway is too tight\nPick an island or peninsula in the room: if its countertop is closer to a wall, another countertop or a tall cabinet than your shop keeps, its card says so, with the walkway as it is and the walkway you keep.",
+  "pub_date": "2026-12-20T13:45:28.450Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDZiclcxVE1GZ05QUjRpZFZDbzhLODVHUlR6c1lUbmNvWVVSM2NSd2R3MXUrcTVRSEk5ZG9keUhhbkpLWTJXOVdTU21MRDNBMys2MEVGa3BuTXovamd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzcwMjc3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzAzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzAzCm5xQzkyZFpRYS91dWRjdGRCb0U3eDBXczUyRmVsdGZjNmZaa2pUdEppeUs1Wk1ob0hKZ3ZQellCdFlNSjRqYXVQNGNSMFNoRE40RHN6L0xza2txaEN3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.303_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdwQ0V3SXlqQVpMT2FZSzc4b1A4NCtINEFnait2MlBXanJMVHZCUGozTXZDRHZDNlFvYVZ4Vm5HWjBUZjJ0MmRBUWZEVWNFUGR0ZktaWmNXbTZWVVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzc0MzI2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzA0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzA0CkNCa0lXOElVYjRVSVRrTi8xTlREUnovWDFTci81Qm83VE9jcElEVExCeVM0eXZnVHNuWmNQaUw1VDNpNWxZK1dnOW9sVE55bERSZmlzdS84NXkvVkF3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.304_x64-setup.exe"
     }
   }
 }
