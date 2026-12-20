@@ -1,11 +1,11 @@
 {
-  "version": "0.7.304",
-  "notes": "An island's card says when a walkway is too tight\nPick an island or peninsula in the room: if its countertop is closer to a wall, another countertop or a tall cabinet than your shop keeps, its card says so, with the walkway as it is and the walkway you keep.",
-  "pub_date": "2026-12-20T13:45:28.450Z",
+  "version": "0.7.305",
+  "notes": "Home opens a little sooner on a phone\nA phone now fetches less before Home shows. The Sketchpad's, the drawing set's and the site measure's steps come in a moment after, with the rest of the program.",
+  "pub_date": "2026-12-20T13:57:50.163Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdwQ0V3SXlqQVpMT2FZSzc4b1A4NCtINEFnait2MlBXanJMVHZCUGozTXZDRHZDNlFvYVZ4Vm5HWjBUZjJ0MmRBUWZEVWNFUGR0ZktaWmNXbTZWVVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzc0MzI2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzA0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzA0CkNCa0lXOElVYjRVSVRrTi8xTlREUnovWDFTci81Qm83VE9jcElEVExCeVM0eXZnVHNuWmNQaUw1VDNpNWxZK1dnOW9sVE55bERSZmlzdS84NXkvVkF3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.304_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJ5cVZScDNFZ3R4alFpZ21zY2RzbFdrdVJnZmRyK2NyaVArQ09BVWQwbnBFbjk4ZHBHeHRQNDVwbEhoODBKSHZjMzkreE0zUVA5MVBWYUZhbmdFUWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzc1MDY4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzA1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzA1CngzWWJDakdHSEx5OTBsSFpyWHZ5L09DOXplL1dJM0FyazYrVy84MzJZR0FPUlNkVWNXZFdwaktNVDBpZmR5bEV2ZUNqYXNRdFFQaFhtZ1c0MjdPZUNBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.305_x64-setup.exe"
     }
   }
 }
