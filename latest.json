@@ -1,11 +1,11 @@
 {
-  "version": "0.7.313",
-  "notes": "Right-click a piece on the island's from-the-back drawing\nOn an island's from-the-back drawing, right-click a cabinet back, a panel or a corbel: its menu opens, the same one as on the plan and the front drawing.",
-  "pub_date": "2026-12-20T21:42:03.066Z",
+  "version": "0.7.314",
+  "notes": "A pop-up note no longer covers a right-click menu\nWhile a right-click menu is open, a pop-up note steps out of the way. On a phone it used to sit over the menu's last lines for a few seconds after a job was reopened.",
+  "pub_date": "2026-12-20T22:41:41.891Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDE4SmJqY2wxeUZ0YktwOHBDVlNRcjhxSXl1NFArZGpIOUVGZTNGR0Zua2RhWmJ1OWVQS255Z2Z1RG40VFRCL1NkcEg2TUw4VkoyQlR0S1ZvMURVekFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODAyOTIxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzEzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzEzCkNnVDNWSUVLUDdsWFViVDdlTnhXa0xRU3RveUlVS2NxN3ZNazhjZStGdkM4MXVFbTByVDlrMVVSQWFVMkRNeCt5blBEVXBrYzlPOEZVbWtMblBhTUJ3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.313_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHgxckVUZkU4REVlZXZTU29sSmhpT28ralc3aWtKcFFBVXd5RDVUVjBsSDgxaDJrYnpMemJKbU9la2czQWJ3RWJhSTEvbHB4dllyUmhpTUk2NWxFSmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODA2NTAwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzE0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzE0CmtnQ01uN1A5UmhtZDVsbFBWMXVqcGR5ajJOdGU2bytwd2N0amZtOFJjNzRHTDFmWGJaR0RhOFlWTWNFS2JyaVo5bis5aThwNXJOTDBlNTJsODE0Z0RnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.314_x64-setup.exe"
     }
   }
 }
