@@ -1,11 +1,11 @@
 {
-  "version": "0.7.308",
-  "notes": "Corbels under an island's end overhang\nA countertop that reaches past the end of an island's cabinets can have corbels under that end: against the end of the last cabinet, sticking out along the run, tight under the top.",
-  "pub_date": "2026-12-20T16:53:07.216Z",
+  "version": "0.7.309",
+  "notes": "End corbels show on an island's straight-on drawings\nLook at an island straight on, or from the back: corbels under an end overhang now show in profile past the end of the cabinets, drawn from their real pieces.",
+  "pub_date": "2026-12-20T17:40:06.177Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDI3UkVZTUp6b3VCY3ZGN1RxMUNUN1Rkam5SSmJzWmpPSG14WmRWNXh3cmtRUHl6Q1UzaGV4Skswa2dEV0NhMUhvU1RwUktmL3dCeEs4NWdBTm1sdndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg1NTg1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzA4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzA4CkU4VkNGR2l4U1U3YVdEQVNGVGlucjBqbGMwWjh5dmR6U0lxOWZxbnRENXdvRldSQUtIMDJ1UlRJaTdpQVlxdmYwMnRwQlBLbkUvaUZBbWd5VVg0dkFRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.308_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDdqemoraTlieGVuaCtoSXY1U21VYkxzbFFXV1dCRXdFUnpkKzl6MmxmZ3g0UUpQenpWMFhOalFyM1YvUnRPZUFta2lLdzdqQXpGelFaM2k1Z21lS0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg4NDA0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzA5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzA5CmhGRk5wak42Rm9GMzdLcy9LcVV4ZG1VK25MVjhlQTRYMEJ5cDhMU05DNWowZlQrMER0R3c0aXYvVGZhZWZqYUY3NjFwb0c3Wi9jdDN4QWE5RCt4d0RnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.309_x64-setup.exe"
     }
   }
 }
