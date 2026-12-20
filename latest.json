@@ -1,11 +1,11 @@
 {
-  "version": "0.7.292",
-  "notes": "Each island gets its own countertop overhang, drawn on the floor plan\nAn island or peninsula can have its own countertop overhang at the back, so a seating island and a plain island can differ in one job.\nThe floor plan draws the overhang as a dashed line past the cabinet backs, so corbels visibly sit under the top.",
-  "pub_date": "2026-12-20T05:51:14.117Z",
+  "version": "0.7.293",
+  "notes": "An island's name no longer sits on its overhang line\nOn the floor plan and the printed plan page, an island's name is written past the countertop's dashed overhang line instead of on top of it.",
+  "pub_date": "2026-12-20T06:41:19.208Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJxZjdWWWYzNTBrSUZQc3dlaTE4ei9MdkJHcGNUY3BaZ0ZXR3lqelBWVlBtdjBjTEo2T1pEK2phY3JmbzZJNnplK29qb0oxYzNWMXNJS1BFUU16d3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQ1ODcyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjkyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjkyCjczaVZYdmhlcThQYUxZV0NGeXp2THZBQlozS05HajU2OWpoMlhxcjJLZkpOVXgrTGdxZkVQSFVUdGZoNlZLSVYrVjViK29iclVydDJIeERORmY2UkF3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.292_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhOMXR5TXJob3I2dmZ1clhDek0wVUlVR2lSWWVKTXh2YmxYMURFaVFHNVlFeFBzRjFyaU9OUk0zY1hiZTFiMlhYSnMrcktuQjMzcUQ0OHlsTW85Q1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQ4ODc3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjkzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjkzCmthZzgyQVpBbGw1TVhUUnZRS3hKVVR5clc1SWczVmhSVVRGNGRzdmN3SHBmaFgrN1lnVlV3SDRhb3RlYTU5MUl5ZEJHMk1DUWNXWTBwSUM1SDZOYUJRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.293_x64-setup.exe"
     }
   }
 }
