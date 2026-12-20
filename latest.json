@@ -1,11 +1,11 @@
 {
-  "version": "0.7.310",
-  "notes": "A cut corbel shows its real curve on the island drawings\nOn an island's straight-on and from-the-back drawings, a corbel cut from sheet now shows its real underside: the hollow curve, or the steps, with the board left at the tip and the foot.",
-  "pub_date": "2026-12-20T18:44:28.287Z",
+  "version": "0.7.311",
+  "notes": "Right-click a corbel on the island's front drawing\nRight-click a corbel under an island's end overhang on the straight-on drawing: its own menu opens, the same one as on the plan. Buy it or cut it from sheet, change its size, remove it.",
+  "pub_date": "2026-12-20T20:00:06.603Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdVKzdqN1JLVS9zVEdFZlVpWmpYZzM0M3RBaXFOKzJpS1ZMWGVNQWNiZjN3RzJUTi93a3E0SUgyOGJJcjRDTEJ5TTY4Wlo4bCs5R2w3WVhKeHVjUmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzkyMjY2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzEwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzEwCkw5Tnp6ZXQ2a1NSK3cvdml5YW0zQjBMVUxjNXRCRFhMRFVFNzQ4bG41Ym84amMwRExaR2NJOTBjQ3luZmU4QjlDaXMzaUdtSEs0QlU4TnRzcUM2VURRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.310_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtTQUF5b1pVZjdkMjNqbDdTZjRTTmQwdkhGcGMxTXBYUkVrVjlVazcrN1QrTlpPL29VaFpteTYwVEs1UDQxL3pZWmtuR3RlcytaNmV6aE5pVzlpZVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzk2ODA0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzExX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzExCnV1SWp3SjdVb29yNjhsWG9Ma0ptRFZYcVdaYVMrY0tCUTRaWDJNSFRLSHJuNkxBV2ZwR1hDYlNqVk9rZWJiRkRSbmNGbm9lUXdsNGc5b2JXSWtOY0F3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.311_x64-setup.exe"
     }
   }
 }
