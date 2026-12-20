@@ -1,11 +1,11 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.7.301 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.301_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.7.302 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.302_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.7.301: Drawer builder: quantity on each line, and Add starts from the box you're on
+What's new in 0.7.302: CNC page: no more "1 problem" with nothing in the list
 
-- Each drawer box in the list has its quantity right on the line, like a cart: minus, the number, plus. "Add another box" now starts the same as the box you're on.
+- On a computer where making programs isn't unlocked yet, the CNC page said "Problems 1: fix each one in the list below" over an empty list. It now says there is nothing to fix and points to the note that explains the hold.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
