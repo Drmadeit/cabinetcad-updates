@@ -1,11 +1,11 @@
 {
-  "version": "0.7.309",
-  "notes": "End corbels show on an island's straight-on drawings\nLook at an island straight on, or from the back: corbels under an end overhang now show in profile past the end of the cabinets, drawn from their real pieces.",
-  "pub_date": "2026-12-20T17:40:06.177Z",
+  "version": "0.7.310",
+  "notes": "A cut corbel shows its real curve on the island drawings\nOn an island's straight-on and from-the-back drawings, a corbel cut from sheet now shows its real underside: the hollow curve, or the steps, with the board left at the tip and the foot.",
+  "pub_date": "2026-12-20T18:44:28.287Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDdqemoraTlieGVuaCtoSXY1U21VYkxzbFFXV1dCRXdFUnpkKzl6MmxmZ3g0UUpQenpWMFhOalFyM1YvUnRPZUFta2lLdzdqQXpGelFaM2k1Z21lS0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg4NDA0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzA5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzA5CmhGRk5wak42Rm9GMzdLcy9LcVV4ZG1VK25MVjhlQTRYMEJ5cDhMU05DNWowZlQrMER0R3c0aXYvVGZhZWZqYUY3NjFwb0c3Wi9jdDN4QWE5RCt4d0RnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.309_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdVKzdqN1JLVS9zVEdFZlVpWmpYZzM0M3RBaXFOKzJpS1ZMWGVNQWNiZjN3RzJUTi93a3E0SUgyOGJJcjRDTEJ5TTY4Wlo4bCs5R2w3WVhKeHVjUmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzkyMjY2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzEwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzEwCkw5Tnp6ZXQ2a1NSK3cvdml5YW0zQjBMVUxjNXRCRFhMRFVFNzQ4bG41Ym84amMwRExaR2NJOTBjQ3luZmU4QjlDaXMzaUdtSEs0QlU4TnRzcUM2VURRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.310_x64-setup.exe"
     }
   }
 }
