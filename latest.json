@@ -1,11 +1,11 @@
 {
-  "version": "0.7.300",
-  "notes": "An island's countertop can overhang at its ends\nEach island or peninsula can carry its own countertop overhang at the left end and the right end, not only at the back.",
-  "pub_date": "2026-12-20T10:42:14.875Z",
+  "version": "0.7.301",
+  "notes": "Drawer builder: quantity on each line, and Add starts from the box you're on\nEach drawer box in the list has its quantity right on the line, like a cart: minus, the number, plus. \"Add another box\" now starts the same as the box you're on.",
+  "pub_date": "2026-12-20T11:03:02.855Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlwNnMxSDFXZWJzanlQbUVYaU9pbWpnbEdheWxHNTJoZFE2ZERJWHd1WmlneUJOd1Z4UDBxWkNkUzJCS2VxTnJYV3k1aG4rai8zVGxLTm4rMmhPNEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzYzMzMzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzAwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzAwCnE0OVVDdis5MnFPMExKSDVDbEJCSWNJQXpldmwxMGsvSnRmTVZRdHRDVkE5Zkp4b2U5anp2YUd3Q3FWYTdmV0VlZmdXcWtZZUw0RTl4Z0RGMUZMdkNnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.300_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDZCL3pXMm16aCtjKzVUVHJtZGVaMUM4aEpaSThvOTFIQTlVMElxdHltbERvdHdlbWE2eHJqZDdjQVBpaE4rcmpCamg5NkxzNEFWdHRDUk85ZWRmTkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzY0NTgxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzAxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzAxCkkvTHk2enhMU05wM0hCOWd3Y2JyeHBsOEtoQ3owdVFnQXR0dTZxV1RvdXFCVGp6WmFFMG9SQXV4cXpValg5YzU4ZkRzZXVieHZmdHhQb0VBdkx1VERRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.301_x64-setup.exe"
     }
   }
 }
