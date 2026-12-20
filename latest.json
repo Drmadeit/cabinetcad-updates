@@ -1,11 +1,11 @@
 {
-  "version": "0.7.294",
-  "notes": "Look at an island from the back\nAn island or peninsula can be drawn from the back: the cabinet backs or back panel, the corbels under the overhang, and the countertop's back edge, with sizes.\nThe printed drawing set adds the back page on its own when an island has corbels behind it or a panel on its back.",
-  "pub_date": "2026-12-20T06:51:58.441Z",
+  "version": "0.7.295",
+  "notes": "Island back view on a phone: See the front is no longer covered\nOn a phone, the words above an island's back drawing sat under the room picker. Now only See the front shows there, at the right, clear of it.",
+  "pub_date": "2026-12-20T07:40:40.012Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJWcHNVR3JLYWM5emZNR3YzZlo3dWJDa2E4NU5TWkFPYWVYTkFRRXlLNHgzWkx4NTl6eFFibnRQTUFBN1AxbnFUMTA4SXhkRVR2WFFFL0dDOHpnS1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQ5NTE2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjk0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjk0CnN0SEVWVkhrSHgvSmVpb0RQOVZvZk9HMGpDOXlGZVZCSG5hK2hmTDIyQjF0RXlUNVhRQjgvMW1wWVNGYXVmaHNjZm1ybnpWZDBEUmlkVWNzNzZtVUJRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.294_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdiV2RVL3liV1BsYjljcWd0Zk1DR1FhRFZLeXJNYW1KYXV6SjlpUTJVSm5YTnY4ZUJNcDh4Y3BPUkF3VjhMSnRzY1MwelVOL2o5Qm5JMzRuS0wxR2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzUyNDM4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjk1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjk1CjdzRXFVcmdBWnVmVVdOV3plUjlUQVZoWk1KdUFOWUhEWHUvYVdVVGdQVnc1SElXUjdmMlB4YUlSOVNMSU5KbXZialV4RmRJdjd3eXc0NmcvVGdQTEJnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.295_x64-setup.exe"
     }
   }
 }
