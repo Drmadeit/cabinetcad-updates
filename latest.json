@@ -1,11 +1,11 @@
 {
-  "version": "0.7.298",
-  "notes": "Opens quicker on a phone\nThe first screen has less to load on a phone. Nothing looks or works differently.",
-  "pub_date": "2026-12-20T08:55:13.052Z",
+  "version": "0.7.299",
+  "notes": "5-piece doors: you choose where the panel sits in the frame\nA new setting for 5-piece doors: the panel centered in the frame, flush with the back, or a set distance back from the face.",
+  "pub_date": "2026-12-20T09:41:54.896Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDlKeUx0WC9scTJ6dkY0K0lBblBCOElCQVdtSnJJZ29lRmordG15eUxZRnNlYzZTUWY4aVl2UWxuRlVZV1l2VURqbUNjNmg3cWNkQjZBSkhxclRHYUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzU2OTExCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjk4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjk4Cml4anRSRUZuWldlelV5bFUrU0tQS2lteGlsL01RbDFvNlMvVFF4MElYTklSMkZEQlQ4RndFMXJRMkRGQ0NoYUtMaUVKRFBOR05YbWNuRTg2dGtGM0JBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.298_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDd1Y2hpUEdrUFVremJwSDlveU5lM0JXRkRDSnpsNHRuS2tIRkY1SHpYQlZBSmwxTWZBUU5GU2ZlbnZ1MVd2QXdWc04xL0x5cGtDcGlzWGE4N085QmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzU5NzEzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjk5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjk5Ck53U29zVWNQa2JnYjhobDhyNTNZSnlYWTBVSVVpWE1FSFNQVGYybDgrVzBydlNPNm4vOFBxZVFtcTBkaHExUmVRSkVnLy9oSHBmWEt0b2Q0TkZYbkJ3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.299_x64-setup.exe"
     }
   }
 }
