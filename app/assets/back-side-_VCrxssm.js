@@ -1,1 +1,0 @@
-import{b as e,w as t}from"./engine-BFyskbWc.js";var n=e=>Object.entries(e.settings).some(([e,t])=>e.endsWith(`.behind`)&&t===!0),r=e=>(e.accessories??[]).some(e=>e.kind.endsWith(`-back`));function i(i,a,o){let s=e(i,a,o);return!s||!t(s)?!1:i.cabinets.some(e=>e.at?.roomId===a&&e.at.wallId===o&&(n(e)||r(e)))}export{n,i as t};
