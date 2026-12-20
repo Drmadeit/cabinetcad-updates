@@ -1,11 +1,11 @@
 {
-  "version": "0.7.314",
-  "notes": "A pop-up note no longer covers a right-click menu\nWhile a right-click menu is open, a pop-up note steps out of the way. On a phone it used to sit over the menu's last lines for a few seconds after a job was reopened.",
-  "pub_date": "2026-12-20T22:41:41.891Z",
+  "version": "0.7.315",
+  "notes": "Home opens sooner on a phone\nHome shows sooner on a phone: what it downloads before the first screen is about a twelfth smaller. The rest of CabinetCAD comes in right after, as before.",
+  "pub_date": "2026-12-20T23:54:05.241Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHgxckVUZkU4REVlZXZTU29sSmhpT28ralc3aWtKcFFBVXd5RDVUVjBsSDgxaDJrYnpMemJKbU9la2czQWJ3RWJhSTEvbHB4dllyUmhpTUk2NWxFSmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODA2NTAwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzE0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzE0CmtnQ01uN1A5UmhtZDVsbFBWMXVqcGR5ajJOdGU2bytwd2N0amZtOFJjNzRHTDFmWGJaR0RhOFlWTWNFS2JyaVo5bis5aThwNXJOTDBlNTJsODE0Z0RnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.314_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDUvWlVGaTkzSEpkbnhveXZLK1E5YitWVTFtK1FFTGZ5NDUrZXgzR1k2WTh5aFExMTA4U0lrTHNoMVYwTHI4Z3hnUjN3aWJMVTk0TG95cmkvT2gzSGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODEwODQzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzE1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzE1CmozOVdCV3VReHlhazRFSTA2ZHU3RVlrQ0hreGFxQnVSVGZkc2NScXovRWxUc0pYNnVKb1pUWDVMZGtPZzJ0c0FtSENndlpoYXJHQVVPZHp5dGF6OEJ3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.315_x64-setup.exe"
     }
   }
 }
