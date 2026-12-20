@@ -1,11 +1,11 @@
 {
-  "version": "0.7.287",
-  "notes": "Decorative end and back panels wear the doors' color in 3D\nA decorative end panel or island back panel now shows in 3D in the doors' color, not as raw board.\nWhen the doors are painted, these panels are counted for paint with them.",
-  "pub_date": "2026-12-20T01:45:27.963Z",
+  "version": "0.7.288",
+  "notes": "Crown at a valance: across it, or stopped at the cabinets\nNew setting: crown runs across a valance in one piece, or stops at the cabinet each side of it with a return.\nIt starts as running across (a guess until your shop sets it). Find it in Job settings, under Room, in the Valances folder.",
+  "pub_date": "2026-12-20T02:46:02.329Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC82RWhDRFFxUHlvYTRKZkdhZlQzQzFSWC8ySjlVUTdTb1ViOGh1c2VKVEZuK0JYaXlUQnZBKzVtZC94UGVQQzN5b29XVHFFcE54RTllTmI4WkFoN1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzMxMTI2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjg3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjg3ClN0cXVzQndneGtyOE4xc1ZESWg0WU50RVBOZUhuTDZCNDBUNkhaTUt4YTBndWJqdXp0M2x6SEI0Wkh1b1VvdUF2VDhmdElsTlM4eXFrNWs1RGJrK0RBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.287_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDBtdEpsb1Y0TjJwYnJhU2d4UHp1UEpFRmVWZ1RienJzWTlmRStrdmNPMmVob0lSR1JOaU10MmZrcGk5S2owK0xLOTZvR2tTd01ZYXRWSzhRZzVhdFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzM0NzYwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjg4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjg4CnMxOU5rb3VMckszR2lVU21STGFqSjdPaVVRZ3VmV3p4SXFDVHZQRUtMZnV3WWVWRlBmUlhidEtVSDRPZlhzOUY3djZuT1R1RnRzSTFKcXhhbnJ0L0F3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.288_x64-setup.exe"
     }
   }
 }
