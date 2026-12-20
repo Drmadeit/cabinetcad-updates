@@ -1,11 +1,11 @@
 {
-  "version": "0.7.289",
-  "notes": "Shop drawings show a shaped board as one board; build sheets and shop drawings from search\nOn shop drawings, a board cut to a shape (an arched valance, a curved rib) is drawn as one board. Before, lines ran across it like it was cut into strips.\nSearch finds a cabinet's build sheet and its shop drawings: pick the cabinet, then type build sheet or shop drawings.",
-  "pub_date": "2026-12-20T03:41:34.842Z",
+  "version": "0.7.290",
+  "notes": "Corbels under wall cabinets, hoods and floating shelves\nAdd corbels under a wall cabinet, a hood or a floating shelf: one under each end, or just the left or right.\nBought (the starting kind) goes on the purchase list and nothing is cut. Cut from sheet is layers glued up, cut to a curved or stepped profile.\nFind it on the wall's Trim card, by right-clicking the cabinet, or by typing corbel, bracket or support in search.",
+  "pub_date": "2026-12-20T04:18:09.414Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHo0UUcwMERoUWM4dFFlczlDdkN6bGZZZFkwSnY2Rk9OVU9EaHd1c0RYUjFOZlZqWFZDSWZRWTc5Q2Fzc3Q4M3FRTUZkVGhiNTJLYkhIVWN4Nkt3UHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzM4MDkzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjg5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjg5Cm5QeVU0U1EvWWlwbzA1dFU5Y0pLR1lUQW0yRDFxY29UMWNFNnZCeG4vRElJTW1lalI0aHBkNWdyN3BUQ3FmR1dmcm5VQTkxRndUcjFvNy9EaUJBbkN3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.289_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDl5VTV4ZzRnYWZtVTZZVFd0ZEl2ODgvQk1pZnlyNkRFNTkxanpMdk1LNEJKQVpPbVNLTFRzdlNuREFsejRmdnp5OWRHRm5QNkdkd0NjUkl3czhoUFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQwMjg3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjkwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjkwClZEM1pOK2F1U2F0aStsSTBnMDVtTkdXWk9EckFvMEREZDdoMWY5b0lSVXpEbGZMd3phbFVyQ05SV1ZVZEZvdDN0blhFcVMyRHUrM0I4NmZlNlRiTEFRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.290_x64-setup.exe"
     }
   }
 }
