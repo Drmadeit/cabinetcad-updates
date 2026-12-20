@@ -1,11 +1,11 @@
 {
-  "version": "0.7.297",
-  "notes": "Cabinet numbers on an island's back page\nIn the printed drawing set, an island's back page now shows each cabinet's number, the same number as on the plan and the front drawing.",
-  "pub_date": "2026-12-20T08:40:57.211Z",
+  "version": "0.7.298",
+  "notes": "Opens quicker on a phone\nThe first screen has less to load on a phone. Nothing looks or works differently.",
+  "pub_date": "2026-12-20T08:55:13.052Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDQvaUx0bURRWXFHTG12Nmd2eXJpUngvL1lFWVZueHV0YlRjV3Q1ZW5xUkFVKzF6SWpkUnZMaG4zQndneE5ZMU45bU1lZTQ4aVYrL1RieDV0N2NRd1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzU2MDU1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjk3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjk3CnlmaklEUC9tMWpKbGQ0bUx3aHlQc3JkMmh5VFdlRzN1Mi9QZDljbUM3WkVDa0lzc2Fwek14QmJSRnRkaEZmZHgxWVV2ZXkwTUpkQzFNYTRUa3I0WUJRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.297_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDlKeUx0WC9scTJ6dkY0K0lBblBCOElCQVdtSnJJZ29lRmordG15eUxZRnNlYzZTUWY4aVl2UWxuRlVZV1l2VURqbUNjNmg3cWNkQjZBSkhxclRHYUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzU2OTExCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjk4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjk4Cml4anRSRUZuWldlelV5bFUrU0tQS2lteGlsL01RbDFvNlMvVFF4MElYTklSMkZEQlQ4RndFMXJRMkRGQ0NoYUtMaUVKRFBOR05YbWNuRTg2dGtGM0JBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.298_x64-setup.exe"
     }
   }
 }
