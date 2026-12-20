@@ -1,11 +1,11 @@
 {
-  "version": "0.7.305",
-  "notes": "Home opens a little sooner on a phone\nA phone now fetches less before Home shows. The Sketchpad's, the drawing set's and the site measure's steps come in a moment after, with the rest of the program.",
-  "pub_date": "2026-12-20T13:57:50.163Z",
+  "version": "0.7.306",
+  "notes": "Right-click an island: Countertop overhang\nRight-click an island or peninsula and pick Countertop overhang… to land in its card with the overhang box ready to type over.",
+  "pub_date": "2026-12-20T14:38:16.872Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJ5cVZScDNFZ3R4alFpZ21zY2RzbFdrdVJnZmRyK2NyaVArQ09BVWQwbnBFbjk4ZHBHeHRQNDVwbEhoODBKSHZjMzkreE0zUVA5MVBWYUZhbmdFUWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzc1MDY4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzA1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzA1CngzWWJDakdHSEx5OTBsSFpyWHZ5L09DOXplL1dJM0FyazYrVy84MzJZR0FPUlNkVWNXZFdwaktNVDBpZmR5bEV2ZUNqYXNRdFFQaFhtZ1c0MjdPZUNBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.305_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDdMSnNONmNTbUt6WDE3Vll1RnBEaUxIY2xvL0huUmNCWktjS2hMWW9zbjdVSXU3aStFTGFZNUZzWkYwY0hReEpTOE9nVnhXLzhjRWtqOFlkN1U4U2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzc3NDk1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzA2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzA2CjFxUUYxQ3RCU25sckYxRUZ1V255Q3FPSlhURUxZWUJXK2FWeGJyMXFicktpVGZsUnVEWVNYdjRVNTJ2ZnhadzdmK0RDdUdlekllK244ckloOHE2T0FnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.306_x64-setup.exe"
     }
   }
 }
