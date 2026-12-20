@@ -1,11 +1,11 @@
 {
-  "version": "0.7.286",
-  "notes": "Arched valances\nA valance can be arched: set Valance shape to arched in Job settings, under Room, in the Valances folder.\nTwo sizes go with it: how far the arch rises, and how much board is left at each end. Both start as guesses.\nThe arch shows in 3D and on the wall drawing, and the cut list keeps the full blank size.",
-  "pub_date": "2026-12-20T01:03:58.052Z",
+  "version": "0.7.287",
+  "notes": "Decorative end and back panels wear the doors' color in 3D\nA decorative end panel or island back panel now shows in 3D in the doors' color, not as raw board.\nWhen the doors are painted, these panels are counted for paint with them.",
+  "pub_date": "2026-12-20T01:45:27.963Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdFVkU3dWZWMXdKd3JUb282aUF2VG1ON0NtZ2s0SCtjbjRHVjdHYnlvcVhGQ05MRStMVSthaWcxaXBnUURERjBUOXluRlpOMVpzUm1JWWRMMUtNTlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzI4NjM2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjg2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjg2CmxoTUxPbEh1S2RVSTNqRXloVFlXejRuNENueTdaeUV1V0tURG9tWFgzb21NZVMySXZvTmFBTTNvaHI5OTIxb1ZaZ2F3SldnRUtaTWh1OWViaGdrb0NRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.286_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC82RWhDRFFxUHlvYTRKZkdhZlQzQzFSWC8ySjlVUTdTb1ViOGh1c2VKVEZuK0JYaXlUQnZBKzVtZC94UGVQQzN5b29XVHFFcE54RTllTmI4WkFoN1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzMxMTI2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjg3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjg3ClN0cXVzQndneGtyOE4xc1ZESWg0WU50RVBOZUhuTDZCNDBUNkhaTUt4YTBndWJqdXp0M2x6SEI0Wkh1b1VvdUF2VDhmdElsTlM4eXFrNWs1RGJrK0RBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.287_x64-setup.exe"
     }
   }
 }
