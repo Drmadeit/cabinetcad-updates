@@ -1,11 +1,11 @@
 {
-  "version": "0.7.288",
-  "notes": "Crown at a valance: across it, or stopped at the cabinets\nNew setting: crown runs across a valance in one piece, or stops at the cabinet each side of it with a return.\nIt starts as running across (a guess until your shop sets it). Find it in Job settings, under Room, in the Valances folder.",
-  "pub_date": "2026-12-20T02:46:02.329Z",
+  "version": "0.7.289",
+  "notes": "Shop drawings show a shaped board as one board; build sheets and shop drawings from search\nOn shop drawings, a board cut to a shape (an arched valance, a curved rib) is drawn as one board. Before, lines ran across it like it was cut into strips.\nSearch finds a cabinet's build sheet and its shop drawings: pick the cabinet, then type build sheet or shop drawings.",
+  "pub_date": "2026-12-20T03:41:34.842Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDBtdEpsb1Y0TjJwYnJhU2d4UHp1UEpFRmVWZ1RienJzWTlmRStrdmNPMmVob0lSR1JOaU10MmZrcGk5S2owK0xLOTZvR2tTd01ZYXRWSzhRZzVhdFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzM0NzYwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjg4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjg4CnMxOU5rb3VMckszR2lVU21STGFqSjdPaVVRZ3VmV3p4SXFDVHZQRUtMZnV3WWVWRlBmUlhidEtVSDRPZlhzOUY3djZuT1R1RnRzSTFKcXhhbnJ0L0F3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.288_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHo0UUcwMERoUWM4dFFlczlDdkN6bGZZZFkwSnY2Rk9OVU9EaHd1c0RYUjFOZlZqWFZDSWZRWTc5Q2Fzc3Q4M3FRTUZkVGhiNTJLYkhIVWN4Nkt3UHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzM4MDkzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjg5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjg5Cm5QeVU0U1EvWWlwbzA1dFU5Y0pLR1lUQW0yRDFxY29UMWNFNnZCeG4vRElJTW1lalI0aHBkNWdyN3BUQ3FmR1dmcm5VQTkxRndUcjFvNy9EaUJBbkN3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.289_x64-setup.exe"
     }
   }
 }
