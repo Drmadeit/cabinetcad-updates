@@ -1,0 +1,1 @@
+var e={"builtin.piece":`bench seat`,"builtin.material":`ply-3-4-prefinished-uv`};export{e as t};
