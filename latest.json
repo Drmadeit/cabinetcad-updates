@@ -1,11 +1,11 @@
 {
-  "version": "0.7.295",
-  "notes": "Island back view on a phone: See the front is no longer covered\nOn a phone, the words above an island's back drawing sat under the room picker. Now only See the front shows there, at the right, clear of it.",
-  "pub_date": "2026-12-20T07:40:40.012Z",
+  "version": "0.7.296",
+  "notes": "Island back drawing: in the install packet, with its own cabinet list\nThe install packet now includes an island's back page when there are corbels behind it or a panel on its back.\nThe back view has its own cabinet list, in the order drawn, measured from the left as you stand behind it.",
+  "pub_date": "2026-12-20T07:54:22.893Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdiV2RVL3liV1BsYjljcWd0Zk1DR1FhRFZLeXJNYW1KYXV6SjlpUTJVSm5YTnY4ZUJNcDh4Y3BPUkF3VjhMSnRzY1MwelVOL2o5Qm5JMzRuS0wxR2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzUyNDM4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjk1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjk1CjdzRXFVcmdBWnVmVVdOV3plUjlUQVZoWk1KdUFOWUhEWHUvYVdVVGdQVnc1SElXUjdmMlB4YUlSOVNMSU5KbXZialV4RmRJdjd3eXc0NmcvVGdQTEJnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.295_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDAyTDYwOGxTSzFQYURoYzd0SldESmV2Ym10ZkVnS2ltYXA4T0d3MFI5cjVCYkw5T3k5K1d1enJSL3A4MFpkbUVuVGI4SnE5dHZxS2RUVHJlUHJiSlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzUzMjYxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjk2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjk2CkI3dUVtSWppZ0hvNHZXaUZpSUsyZGV2cXpmbjBLZWs2c3djMW05NlpleWJRUzJSQlBmR2h0Zm95QURDRjlhK29ERW9xTStJaGhZaWk1bUtyaHN2TkRnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.296_x64-setup.exe"
     }
   }
 }
