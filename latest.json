@@ -1,11 +1,11 @@
 {
-  "version": "0.7.284",
-  "notes": "Valances: on the floor plan, a fitting allowance, and the doors' color in 3D\nA valance now shows on the Room floor plan as a thin board at the front of the wall cabinets.\nNew setting: cut the valance shorter than the gap, so it slips in. It starts at 0 (a guess until your shop sets it).\nIn 3D the valance takes the doors' color, the way it gets finished.",
-  "pub_date": "2026-12-19T23:53:07.944Z",
+  "version": "0.7.285",
+  "notes": "Locker walls and laundry surrounds: found from search, and their boards are on the floor plan\nSearch now finds the built-ins: type mudroom, bench, lockers, washer or laundry and add one from there.\nThe bench seat, hook board, laundry counter and side panels now show on the Room floor plan.\nAfter adding a built-in you land on the floor plan, wherever you added it from.",
+  "pub_date": "2026-12-20T00:49:34.766Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHg3RW0yTFY5QzlQTUZrMTVOb09Za1dRREEwaG00UVVZZ2FUczlYOTd4WU5LMkM1Sk54MEtlbEtqL2NwaEE2TWFNVy9jclVzTW80Yktyb2ZCRS9IREFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzI0Mzg2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjg0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjg0Cmk4T0NNTzlmR0RpUVFtNDY3MUFYM0l5S0lrckF0b1VsQ3luakZuTzlsaVFZcDNPMnJWMjJleG83T0JYckdqbzlFS0Z2bjRkelE4bGFka1FlajFOVENBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.284_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRMUHY4ZEtpUThST2kyN1hsb2p5bkdnOWM3b0tiNTAzRVN0dzVLaWlLWUVPMDd0WDA2T2ZEbzFJMktqaGRFSDNVaW1QNE0xcFdYaHM0VWh5NFBkeVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzI3NzczCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjg1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjg1ClpRc1JDYWZlb3J6RU1qdW5OaExnQ0g4V1VqREZMdi9lMUZRenQwbnVkWGI3VTA0aFFaZjFVWi9Mb1JDb0lqc2VUTGx2bmJmVXVrczgvWjRnM2VFNENRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.285_x64-setup.exe"
     }
   }
 }
