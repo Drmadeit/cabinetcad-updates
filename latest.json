@@ -1,11 +1,11 @@
 {
-  "version": "0.7.285",
-  "notes": "Locker walls and laundry surrounds: found from search, and their boards are on the floor plan\nSearch now finds the built-ins: type mudroom, bench, lockers, washer or laundry and add one from there.\nThe bench seat, hook board, laundry counter and side panels now show on the Room floor plan.\nAfter adding a built-in you land on the floor plan, wherever you added it from.",
-  "pub_date": "2026-12-20T00:49:34.766Z",
+  "version": "0.7.286",
+  "notes": "Arched valances\nA valance can be arched: set Valance shape to arched in Job settings, under Room, in the Valances folder.\nTwo sizes go with it: how far the arch rises, and how much board is left at each end. Both start as guesses.\nThe arch shows in 3D and on the wall drawing, and the cut list keeps the full blank size.",
+  "pub_date": "2026-12-20T01:03:58.052Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRMUHY4ZEtpUThST2kyN1hsb2p5bkdnOWM3b0tiNTAzRVN0dzVLaWlLWUVPMDd0WDA2T2ZEbzFJMktqaGRFSDNVaW1QNE0xcFdYaHM0VWh5NFBkeVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzI3NzczCWZpbGU6Q2FiaW5ldENBRF8wLjcuMjg1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjg1ClpRc1JDYWZlb3J6RU1qdW5OaExnQ0g4V1VqREZMdi9lMUZRenQwbnVkWGI3VTA0aFFaZjFVWi9Mb1JDb0lqc2VUTGx2bmJmVXVrczgvWjRnM2VFNENRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.285_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdFVkU3dWZWMXdKd3JUb282aUF2VG1ON0NtZ2s0SCtjbjRHVjdHYnlvcVhGQ05MRStMVSthaWcxaXBnUURERjBUOXluRlpOMVpzUm1JWWRMMUtNTlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzI4NjM2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMjg2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjg2CmxoTUxPbEh1S2RVSTNqRXloVFlXejRuNENueTdaeUV1V0tURG9tWFgzb21NZVMySXZvTmFBTTNvaHI5OTIxb1ZaZ2F3SldnRUtaTWh1OWViaGdrb0NRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.286_x64-setup.exe"
     }
   }
 }
