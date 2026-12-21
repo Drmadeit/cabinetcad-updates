@@ -1,11 +1,11 @@
 {
-  "version": "0.7.333",
-  "notes": "A tray divider pull-out builds in a frameless base\nA tray divider pull-out would not build in a frameless base: two divider grooves in the tray's back started in the corners the slide notches cut away. They now start at the top of the notch. Air-cut a tray back before cutting one for real.\nA trash pull-out is built on its own box even when the job's drawer boxes are bought in, the way the other pull-outs already are.",
-  "pub_date": "2026-12-21T21:47:08.837Z",
+  "version": "0.7.334",
+  "notes": "A short base cabinet builds\nA base 19\" high or less (a bench or window-seat base) would not build: its shelf pin holes ran past the opening. Holes that would land outside the opening are now left off, and the cabinet builds. Air-cut one end before cutting a short base for real.",
+  "pub_date": "2026-12-21T22:45:16.436Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhJV0tJTE5ncG5hR1N2WlVqN2sreFlSREZYUTJJaGIwdldpNGp4cG5sa1Y5UEhjNldMS1VyQWFxN0hZUEEwMXJCaHAyVTFxNW8yOEF2bVBaZklUeHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODg5NjI2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzMzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzMzCkdGS0ZtRFRNRWV2RFJVQkxONU1UQjUwd1N2VnFuMU5pLzZNeE55QlpFTC9oU1htby90Z3hIczlMcEVCNllocjFnVVNJTDdtemRVcXN6TWs5bUY2Z0FBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.333_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDYwcE5leFU5S0xIMm5LSmtKTXo4MWVwdkp2WnZKS0Zub1dGalBSdzhGTkRjQW02SE5nZ2hRZW9aRXBUVGtuVlZ6YUR6SkRCME1PVlY3bC9KNmxFOXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODkzMTEzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzM0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzM0Ck15WjdiM01EQTZwTE9ydWJTQXBDcVl3dnVGTHJxblBUZW9WSW1vbWNsRThpL2NIUWJ3dGIwWkdYNlZKZGJEVk1xU2l6WjBRalJWVXB2QjRjclNRL0NBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.334_x64-setup.exe"
     }
   }
 }

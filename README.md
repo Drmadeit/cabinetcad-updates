@@ -1,12 +1,11 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.7.333 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.333_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.7.334 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.334_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.7.333: A tray divider pull-out builds in a frameless base
+What's new in 0.7.334: A short base cabinet builds
 
-- A tray divider pull-out would not build in a frameless base: two divider grooves in the tray's back started in the corners the slide notches cut away. They now start at the top of the notch. Air-cut a tray back before cutting one for real.
-- A trash pull-out is built on its own box even when the job's drawer boxes are bought in, the way the other pull-outs already are.
+- A base 19" high or less (a bench or window-seat base) would not build: its shelf pin holes ran past the opening. Holes that would land outside the opening are now left off, and the cabinet builds. Air-cut one end before cutting a short base for real.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
