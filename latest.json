@@ -1,11 +1,11 @@
 {
-  "version": "0.7.334",
-  "notes": "A short base cabinet builds\nA base 19\" high or less (a bench or window-seat base) would not build: its shelf pin holes ran past the opening. Holes that would land outside the opening are now left off, and the cabinet builds. Air-cut one end before cutting a short base for real.",
-  "pub_date": "2026-12-21T22:45:16.436Z",
+  "version": "0.7.335",
+  "notes": "A short base's shelf pins sit in the door opening\nIn a base about 25\" high or less with a top drawer, the shelf pin holes were drilled 11\" up, behind the drawer. They are now centered in the door opening, and a note says so. Taller bases are unchanged. Air-cut one end before cutting a short base for real.",
+  "pub_date": "2026-12-21T23:42:29.594Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDYwcE5leFU5S0xIMm5LSmtKTXo4MWVwdkp2WnZKS0Zub1dGalBSdzhGTkRjQW02SE5nZ2hRZW9aRXBUVGtuVlZ6YUR6SkRCME1PVlY3bC9KNmxFOXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODkzMTEzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzM0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzM0Ck15WjdiM01EQTZwTE9ydWJTQXBDcVl3dnVGTHJxblBUZW9WSW1vbWNsRThpL2NIUWJ3dGIwWkdYNlZKZGJEVk1xU2l6WjBRalJWVXB2QjRjclNRL0NBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.334_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlPQ01GaXBsbUlvU1YrdURkMGlOZ2lRYmxHcFh4d0VxM1ZRdDZwRDZJQmxOc0I4M1JHdFdudkJzQmd4cDcxYkJGdUVxWkVSQURVN242eklpbWFUWHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODk2NTQ3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzM1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzM1Ck5sV2dWU3NIMUoyUHRCWUUyNkk1NXpQRnNNamNnSHBQM0gvalh0RVA5SS92N2JPYmoxdWs2RUZLa081d1RnQWdqQ1Z1a3VIK3NIeFNSTG9TYzdhc0NRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.335_x64-setup.exe"
     }
   }
 }
