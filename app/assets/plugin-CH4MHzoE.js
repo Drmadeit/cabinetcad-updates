@@ -1,1 +1,0 @@
-import{n as e}from"./book-DiaB5L1c.js";import{r as t,t as n}from"./quote-record-FCze6XsM.js";import{Oi as r}from"./index-CSW1W3_b.js";var i={id:`price-book`,version:`1.0.0`,areas:[`all`],type:`library`,label:`Price book, rates and labor`,settings:r,commands:[e,t,n]};export{i as t};
