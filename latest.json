@@ -1,11 +1,11 @@
 {
-  "version": "0.7.321",
-  "notes": "A fridge panel's build sheet says how it goes in\nA fridge panel's build sheet now has its steps: which side the fridge is on, what its front lines up with, how tall it is, and how it is fastened.",
-  "pub_date": "2026-12-21T09:49:09.698Z",
+  "version": "0.7.322",
+  "notes": "Picking a toe ladder no longer breaks the screen, and its build sheet says how it goes together\nFixed: picking a toe kick ladder in the cabinet list right after a cabinet showed \"Something on the screen broke\". It now opens like anything else.\nA toe ladder's build sheet has its steps: rungs into the dados, screws through the pilot holes, level it and set the cabinets on it.",
+  "pub_date": "2026-12-21T10:51:28.909Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFBNkpGVEtaK3RPUCtSUDFSZEVTVGF2YnF1MWdFaGpwTkdveWVoY21ZbHI0L29HLzBLU0pWeGFLcWxLa0hzVVhaSFB1ekFvZzVNWUR5d1owcDNvN0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ2NTQ4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzIxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzIxCitFbzAwd2hIbUlGYyt1cXptWmY5dDJmS0lwNXhLQ3BiOXQvQW12cDM0ck9IWkVwaVMyd0RuaVhXdGIxQUNhYTBtK1dQd3R3a1NVc0w3SXVLbkFhNUF3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.321_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFkSDFpeVJOanQyR0ovNEFTRUFXdFQ5UlpReGo2VytJT3hhZHZ6NWQvU0tNWnVBVittMkpHM05TTHNYM0J2QjVTNSs2YWJ4NVJYTTlqNGhvOWVoS1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODUwMjg3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzIyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzIyCnZWTjgzMEgvdnk5NE5memZGYWl5ZGhVUCtta3RSQTBBNytpMFFEN2kzU1dzT1VzSUwrTDhTVkJ1ZGYwNk5HRzhmQ3RMdnAvV0g2WlZkNDdFQXkzUUFBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.322_x64-setup.exe"
     }
   }
 }
