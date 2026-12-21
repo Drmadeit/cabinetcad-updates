@@ -1,11 +1,11 @@
 {
-  "version": "0.7.328",
-  "notes": "A toe kick ladder's stretchers are in the picture\nA toe kick ladder with top and bottom stretchers now shows them: one flat on the floor under the rungs, one flat on top of them.\nWhere they sit front to back is a setting: against the front board, against the back board, or centered.",
-  "pub_date": "2026-12-21T16:46:16.438Z",
+  "version": "0.7.329",
+  "notes": "A build sheet tells roll-outs from drawers, and says where they hang\nA cabinet with roll-outs behind its door now has its own build-sheet steps for them: put the roll-outs together, then mount their slides behind the door and hang them.\nWith several in one opening the sheet says where they go: the lowest on the bottom of the opening, the rest spread evenly or a set distance apart, as your setting says.",
+  "pub_date": "2026-12-21T17:51:29.262Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlnOHRuRHhhK2xtYkVqQ1BsRThTUjVpanFNVVFlZjRYMjBvZHllbllOT0Vod1E2cjQyK1EwRWY3WnVMSzdKQUlSVlZnU0Q2SUVVWXJ2aVpRYXlCYVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODcxNTc0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzI4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzI4CjJiOXRScC9TenYwZ2h0R2R0b3RldHllMWtPamhtSWhITlBIVUZqQUc5ajlVbTgvVW5PdFB1TnZRait2SEtZZXQ0a25HWCsrTERuMU1lZVg5aVFSdEJBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.328_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNpZ0JPY0tEb3F3ejZYTEM2eHlTdE1zL2U4UFRBbGNyTnlBbDhZb2R5dmlGTUVQbkFyTEdkMC9vZHJaTVVUclVFVHRRaWxMOFd5OU9JU3VubXJ4ZmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODc1NDg2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzI5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzI5CktBNkUvR1dmUG8yTVM1eHROZUJrZkZuRSs5SlhkVlJ3ejFxN1RBcEdQZmtsN2E4Q0FTOWoxaXQweis3QVd2VG5OQWdNL29KNXJRVzdEK1lTaThvR0N3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.329_x64-setup.exe"
     }
   }
 }
