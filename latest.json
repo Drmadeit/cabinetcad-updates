@@ -1,11 +1,11 @@
 {
-  "version": "0.7.315",
-  "notes": "Home opens sooner on a phone\nHome shows sooner on a phone: what it downloads before the first screen is about a twelfth smaller. The rest of CabinetCAD comes in right after, as before.",
-  "pub_date": "2026-12-20T23:54:05.241Z",
+  "version": "0.7.316",
+  "notes": "Long names in a drawing page's Shows list stay beside their tick box\nOn the Drawings page, a page's Shows list: a long name such as \"Cabinet numbers (the same on the plan and the walls)\" now wraps beside its tick box instead of dropping under it.",
+  "pub_date": "2026-12-21T01:43:53.676Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDUvWlVGaTkzSEpkbnhveXZLK1E5YitWVTFtK1FFTGZ5NDUrZXgzR1k2WTh5aFExMTA4U0lrTHNoMVYwTHI4Z3hnUjN3aWJMVTk0TG95cmkvT2gzSGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODEwODQzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzE1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzE1CmozOVdCV3VReHlhazRFSTA2ZHU3RVlrQ0hreGFxQnVSVGZkc2NScXovRWxUc0pYNnVKb1pUWDVMZGtPZzJ0c0FtSENndlpoYXJHQVVPZHp5dGF6OEJ3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.315_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHo2My9odGZ5Tk90L1Q3TjBnMVBmN3FtR1crRkt6bEVLZGpMMXloR1BVeng0Wm9Nem5reXAwV2lyQzR4TzdVUldIeVRyTG44WVJFSC94YjQxSGJnd3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODE3NDMyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzE2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzE2CjBKRGZpQTA2c2Z2UGpNM1p4Z3hnZlpBcnlmS1FtcE0wclVkZVlFcHNXMS9Hbk4rY2pMWC95OE5EWXVTY3lGSnZWS0RjZWtBN2pTd005SE9DSWMreUJ3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.316_x64-setup.exe"
     }
   }
 }
