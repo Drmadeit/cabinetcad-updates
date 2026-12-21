@@ -1,11 +1,11 @@
 {
-  "version": "0.7.322",
-  "notes": "Picking a toe ladder no longer breaks the screen, and its build sheet says how it goes together\nFixed: picking a toe kick ladder in the cabinet list right after a cabinet showed \"Something on the screen broke\". It now opens like anything else.\nA toe ladder's build sheet has its steps: rungs into the dados, screws through the pilot holes, level it and set the cabinets on it.",
-  "pub_date": "2026-12-21T10:51:28.909Z",
+  "version": "0.7.323",
+  "notes": "A toe kick ladder is drawn: its front, its back and every rung\nPick a toe kick ladder and its picture is there, in the drawing and in 3D: the front board, the back board and every rung where it really sits. It used to say \"Nothing to draw yet.\"",
+  "pub_date": "2026-12-21T11:43:36.110Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFkSDFpeVJOanQyR0ovNEFTRUFXdFQ5UlpReGo2VytJT3hhZHZ6NWQvU0tNWnVBVittMkpHM05TTHNYM0J2QjVTNSs2YWJ4NVJYTTlqNGhvOWVoS1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODUwMjg3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzIyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzIyCnZWTjgzMEgvdnk5NE5memZGYWl5ZGhVUCtta3RSQTBBNytpMFFEN2kzU1dzT1VzSUwrTDhTVkJ1ZGYwNk5HRzhmQ3RMdnAvV0g2WlZkNDdFQXkzUUFBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.322_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHd6MU9ULzdDaEZxSUp1eFF6V2UvdVIxMGRQc2hYVk1tSTBRdjJMUXdVSTl3YzNPMCtGYUU2OFcwZmJXQjN1dWdkZGFNUHpnZ1FsZ2lRT3kwZEk2Rnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODUzNDE0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzIzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzIzCkdIRk96WStFU0U1b2k0Z3o4cDZBcTBzNnJ2WXJUK2k2M3MvRnlFWXRPNk45YzhWS0o2QkVYdHFMczNERSt2SWErU1JsQXRXQnJCUGhkTWowcG5lWUFnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.323_x64-setup.exe"
     }
   }
 }
