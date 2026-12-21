@@ -1,11 +1,11 @@
 {
-  "version": "0.7.325",
-  "notes": "Locker and laundry boards, and panels with a return, have build-sheet steps\nA locker wall's bench seat and hook board, and a laundry surround's counter and side panels, now say how they go in on their build sheets, with their heights off the floor.",
-  "pub_date": "2026-12-21T13:47:15.978Z",
+  "version": "0.7.326",
+  "notes": "Every shelf is in the picture, not just the first\nA cabinet with two or more adjustable shelves now shows all of them in its picture, in 3D and in the room, each at its own height. Only the first one used to be drawn.",
+  "pub_date": "2026-12-21T14:50:28.046Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdmU3JiMHlFSkdqc2Z0NW51MjZqcGpaU1MwbXNOVW95VUlITWwrYnBrbTRPR0tlcnF1R1dvelNoWFByWVJCYU1vNmJ6WnU4MkJXWTMwa0NhK2QzYWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODYwODMzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzI1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzI1CjJkczA2ZG5tdWJFUGFyMlpJWGoxV3dJM2VEOWp3dVZLa1lFWnJabkhjZW05RUZFRXhma3FESnBVZEZjRVlNSXhmRmVMQSthM3BqQ2ZwaC9MQTROTkNRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.325_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRBZGN3R3E4UFd4T1l3WThHM1ZudmFxVzlMV0MrVHJHZjF2YmZodVlIRE96WGZMYm91dXlzWW1lL3M2dXBBNnE1Um5vN0ZKK2l0UUVsbktseFFhTWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODY0NjI2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzI2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzI2CjBSWVh4Ym9JU0JtcUZDQlFFY0JCNWlPcEc5Zm5uZldZekVPcUxZem1hRnRGWGZoSmZGaDNWRytBNnFYL050RTlEL0xaOTB6TlVnQ3VTbHZBcE9rZkN3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.326_x64-setup.exe"
     }
   }
 }
