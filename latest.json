@@ -1,11 +1,11 @@
 {
-  "version": "0.7.327",
-  "notes": "Every roll-out behind a door is in the picture\nA door with two or three roll-outs behind it now shows every one of them, each a whole box, one above the other. Before, only the lowest was drawn.\nWhere they sit is a setting: spread evenly up the opening, or a set distance apart.",
-  "pub_date": "2026-12-21T15:48:09.107Z",
+  "version": "0.7.328",
+  "notes": "A toe kick ladder's stretchers are in the picture\nA toe kick ladder with top and bottom stretchers now shows them: one flat on the floor under the rungs, one flat on top of them.\nWhere they sit front to back is a setting: against the front board, against the back board, or centered.",
+  "pub_date": "2026-12-21T16:46:16.438Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDdTWWdBY3lDTFFBamxsOXVoV1kvVDEwd2cwdXAzVzB4WVdJbis5N0tvZlNHdHhKaFhYREdzQ1NsUUdsSmdMZzJzMzdXUWdLN3hWZ0h4cFQyZEpOYncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODY4MDg2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzI3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzI3CllIV0Jzd1dOT0J1SmZubE54cjgwRlZZbit3ck9VdVRIaTQxaGk2SHhFVXlKY08weG5NUnNXSUZ5RjJQY3Z6UmJIbW5pWlJISnEyTkZERWlWdHF0NUFBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.327_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlnOHRuRHhhK2xtYkVqQ1BsRThTUjVpanFNVVFlZjRYMjBvZHllbllOT0Vod1E2cjQyK1EwRWY3WnVMSzdKQUlSVlZnU0Q2SUVVWXJ2aVpRYXlCYVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODcxNTc0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzI4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzI4CjJiOXRScC9TenYwZ2h0R2R0b3RldHllMWtPamhtSWhITlBIVUZqQUc5ajlVbTgvVW5PdFB1TnZRait2SEtZZXQ0a25HWCsrTERuMU1lZVg5aVFSdEJBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.328_x64-setup.exe"
     }
   }
 }
