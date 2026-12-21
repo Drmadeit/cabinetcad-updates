@@ -1,11 +1,11 @@
 {
-  "version": "0.7.319",
-  "notes": "A cut corbel's build sheet says how it goes together\nA corbel cut from sheet now has steps on its build sheet: glue its layers face to face (it says how many, and how wide they come to), then where it is fastened and how high its top is off the floor.",
-  "pub_date": "2026-12-21T07:42:58.468Z",
+  "version": "0.7.320",
+  "notes": "A floating shelf's build sheet says how it goes together\nA floating shelf's build sheet now has its steps: glue and pin the ribs, skins, nosing and end caps into a box open at the back, screw the wall cleat to the studs, slide the shelf over it and screw down through the top.",
+  "pub_date": "2026-12-21T08:51:20.881Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCtJWmhLVkF6bFRjcVBoRG9OaFY5cWRXcjhwVVp5aXJFaDNVclZGY0lqSGx1ZUhIR2U2Wmk2KzFodU1BOXFoMU5ScVhZSUlXNlc5a2xacWFONVNMZXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM4OTc2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzE5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzE5ClZkdEc3N21kVXdaSWxubnl3OU1XQjlyVngrTm5HN0tJZzhsSWhDNkhEYTdKOTVmZG9YZjd3Z2E0S0VpVTkzNURrQ3JHTlJBQjlOUVdpVEVIK0lSSkN3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.319_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDc2bEUyL2ROL3dBMkh0cEFjUTB4WlpucnI4MU1jZlFBRjlxMzdHSEl0bVZPa3pHVVkxVkRkb2xSTEM0Mk5DRWhqU1BKZGx4MkZTY1A5SVFkZG8xd0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQzMDc4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzIwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzIwCnpncXF1d0VHc3NURG10Q0t3TCs0SUltWVArd0hZNEw3dFJjMFNhbGRPeHpsbktWRWFOSE5IRGhkS09DMGdGejFQbTd0T0VQQlB6aWhjQVlQVGhnR0FRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.320_x64-setup.exe"
     }
   }
 }
