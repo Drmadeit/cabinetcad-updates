@@ -1,11 +1,11 @@
 {
-  "version": "0.7.316",
-  "notes": "Long names in a drawing page's Shows list stay beside their tick box\nOn the Drawings page, a page's Shows list: a long name such as \"Cabinet numbers (the same on the plan and the walls)\" now wraps beside its tick box instead of dropping under it.",
-  "pub_date": "2026-12-21T01:43:53.676Z",
+  "version": "0.7.317",
+  "notes": "The CNC page's Sheet maps button lands on the heading, not past it\nOn a tablet or a small laptop, the CNC page's \"Sheet maps\" button and its four step cards now land with the heading in view, below the step cards at the top, instead of tucked under them.",
+  "pub_date": "2026-12-21T03:44:07.716Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHo2My9odGZ5Tk90L1Q3TjBnMVBmN3FtR1crRkt6bEVLZGpMMXloR1BVeng0Wm9Nem5reXAwV2lyQzR4TzdVUldIeVRyTG44WVJFSC94YjQxSGJnd3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODE3NDMyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzE2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzE2CjBKRGZpQTA2c2Z2UGpNM1p4Z3hnZlpBcnlmS1FtcE0wclVkZVlFcHNXMS9Hbk4rY2pMWC95OE5EWXVTY3lGSnZWS0RjZWtBN2pTd005SE9DSWMreUJ3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.316_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdlcjlkNUVXVzYvYUlNeWJpWGE5L2FTc0l4eCs5NitkUmlLMGJUYm9IeGtMYTE4YlRzNk5UYlRFMmF1bzdMRnB1eXJNUW5INWVXeEIxMUYvK1VZamdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODI0NjQ1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzE3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzE3Cm5CMHoxVEFUUXlKUlN2a2Z4NU9iSXZGRXQyUzdrNmt4Z25pZEw3TmhIVDZoaVpxY3cxQnoxN2lDMEEzVjl6UHdZV2c3bld4QitPaEpic3hwRDFGVUJBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.317_x64-setup.exe"
     }
   }
 }
