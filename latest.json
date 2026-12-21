@@ -1,11 +1,11 @@
 {
-  "version": "0.7.320",
-  "notes": "A floating shelf's build sheet says how it goes together\nA floating shelf's build sheet now has its steps: glue and pin the ribs, skins, nosing and end caps into a box open at the back, screw the wall cleat to the studs, slide the shelf over it and screw down through the top.",
-  "pub_date": "2026-12-21T08:51:20.881Z",
+  "version": "0.7.321",
+  "notes": "A fridge panel's build sheet says how it goes in\nA fridge panel's build sheet now has its steps: which side the fridge is on, what its front lines up with, how tall it is, and how it is fastened.",
+  "pub_date": "2026-12-21T09:49:09.698Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDc2bEUyL2ROL3dBMkh0cEFjUTB4WlpucnI4MU1jZlFBRjlxMzdHSEl0bVZPa3pHVVkxVkRkb2xSTEM0Mk5DRWhqU1BKZGx4MkZTY1A5SVFkZG8xd0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQzMDc4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzIwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzIwCnpncXF1d0VHc3NURG10Q0t3TCs0SUltWVArd0hZNEw3dFJjMFNhbGRPeHpsbktWRWFOSE5IRGhkS09DMGdGejFQbTd0T0VQQlB6aWhjQVlQVGhnR0FRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.320_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFBNkpGVEtaK3RPUCtSUDFSZEVTVGF2YnF1MWdFaGpwTkdveWVoY21ZbHI0L29HLzBLU0pWeGFLcWxLa0hzVVhaSFB1ekFvZzVNWUR5d1owcDNvN0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ2NTQ4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzIxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzIxCitFbzAwd2hIbUlGYyt1cXptWmY5dDJmS0lwNXhLQ3BiOXQvQW12cDM0ck9IWkVwaVMyd0RuaVhXdGIxQUNhYTBtK1dQd3R3a1NVc0w3SXVLbkFhNUF3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.321_x64-setup.exe"
     }
   }
 }
