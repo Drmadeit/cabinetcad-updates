@@ -1,11 +1,11 @@
 {
-  "version": "0.7.331",
-  "notes": "A cabinet that can't be built says why, right where its picture would be\nWhen a cabinet can't be built the way it is set, its view used to say only \"Nothing to draw yet.\" Now the reason is right there, in red, where the picture would be.\nA blind side that covers a whole opening (a vanity's drawer stack on the blind side) now says so, and what to change: a wider cabinet, a narrower blind side, or the blind on the other side.",
-  "pub_date": "2026-12-21T19:55:41.461Z",
+  "version": "0.7.332",
+  "notes": "A message names an opening by where it is\nMessages and the list of last steps now say \"the left opening\" or \"the left, top opening\", the same words the Openings list shows. They used to count: \"opening 1 › 2\".",
+  "pub_date": "2026-12-21T20:48:52.132Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhOSHY2c0VpZnVNUjdyTk1ONHZGc2lJajE4aXdzRVArSlFGbkdTdGdRaWdCU0RVbFhOVnNJY0hVby91SG5RcnJwQ3VzeW5QZm1VK0JPREljSkhSNGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODgyOTM5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzMxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzMxCkV0c3AwL1JxUHlpYzNoTHNHbWVaRkNEWGtZbVNvRlhENktrMDVBYzlnaVRWQWFXT2llVms2Wk5Kd05pMGJlQ1Y4K010K2xWRjFmZy9QSzNGWG5maEFRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.331_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9iODhLV3BYekRGcVkvQ3FpVjU4SFBReUZqRFovVkQ3Qlp0S3JjVEV0SG9uUmVUMWZBN2lmN1V4SGVlNnFTNm1SdGUvNHlwbC9SSWtDRFd1MVVJcWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODg2MTMwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzMyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzMyCitrSk45Mnc4R0VjZ1hmVFJQakdHalpOSHRJSDBPL01PUjdJSHpEdWNnTnhER3kyUkhNMDJFZ2t5VTR2K3JmM3ZpRTVicmI3T2RiclF3QmFram85QkFRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.332_x64-setup.exe"
     }
   }
 }
