@@ -1,11 +1,11 @@
 {
-  "version": "0.7.323",
-  "notes": "A toe kick ladder is drawn: its front, its back and every rung\nPick a toe kick ladder and its picture is there, in the drawing and in 3D: the front board, the back board and every rung where it really sits. It used to say \"Nothing to draw yet.\"",
-  "pub_date": "2026-12-21T11:43:36.110Z",
+  "version": "0.7.324",
+  "notes": "In the room, a toe kick ladder is its real boards\nThe room's 3D view draws a toe kick ladder as what it is: a back board against the wall, a front board, and the rungs between them. It used to be one solid block.",
+  "pub_date": "2026-12-21T12:45:02.541Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHd6MU9ULzdDaEZxSUp1eFF6V2UvdVIxMGRQc2hYVk1tSTBRdjJMUXdVSTl3YzNPMCtGYUU2OFcwZmJXQjN1dWdkZGFNUHpnZ1FsZ2lRT3kwZEk2Rnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODUzNDE0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzIzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzIzCkdIRk96WStFU0U1b2k0Z3o4cDZBcTBzNnJ2WXJUK2k2M3MvRnlFWXRPNk45YzhWS0o2QkVYdHFMczNERSt2SWErU1JsQXRXQnJCUGhkTWowcG5lWUFnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.323_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHloNEVKSElCUCtSTDRPZTdESmU2VEM0ZEdtbzJxQXZ5b3haSnFGWVRRSGIrQ0tDZTdXN0VydTFRM0EzMTlWQW41eGMxWXJ6czRRQ3J5SzBxM285MXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU3MTAwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzI0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzI0CnNFU0NuVDdSVHA5aVVUaFFMWFpiU1JDdkJlWlZpNGRJNW52RnZydEJjYXlxNEFtQ3U5OTMraWwvUUdxa2ZkNWs5c3VabmJlMStGUHU1N3gyajJLOUJ3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.324_x64-setup.exe"
     }
   }
 }
