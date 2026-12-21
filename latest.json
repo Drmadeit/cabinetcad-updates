@@ -1,11 +1,11 @@
 {
-  "version": "0.7.324",
-  "notes": "In the room, a toe kick ladder is its real boards\nThe room's 3D view draws a toe kick ladder as what it is: a back board against the wall, a front board, and the rungs between them. It used to be one solid block.",
-  "pub_date": "2026-12-21T12:45:02.541Z",
+  "version": "0.7.325",
+  "notes": "Locker and laundry boards, and panels with a return, have build-sheet steps\nA locker wall's bench seat and hook board, and a laundry surround's counter and side panels, now say how they go in on their build sheets, with their heights off the floor.",
+  "pub_date": "2026-12-21T13:47:15.978Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHloNEVKSElCUCtSTDRPZTdESmU2VEM0ZEdtbzJxQXZ5b3haSnFGWVRRSGIrQ0tDZTdXN0VydTFRM0EzMTlWQW41eGMxWXJ6czRRQ3J5SzBxM285MXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU3MTAwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzI0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzI0CnNFU0NuVDdSVHA5aVVUaFFMWFpiU1JDdkJlWlZpNGRJNW52RnZydEJjYXlxNEFtQ3U5OTMraWwvUUdxa2ZkNWs5c3VabmJlMStGUHU1N3gyajJLOUJ3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.324_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdmU3JiMHlFSkdqc2Z0NW51MjZqcGpaU1MwbXNOVW95VUlITWwrYnBrbTRPR0tlcnF1R1dvelNoWFByWVJCYU1vNmJ6WnU4MkJXWTMwa0NhK2QzYWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODYwODMzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzI1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzI1CjJkczA2ZG5tdWJFUGFyMlpJWGoxV3dJM2VEOWp3dVZLa1lFWnJabkhjZW05RUZFRXhma3FESnBVZEZjRVlNSXhmRmVMQSthM3BqQ2ZwaC9MQTROTkNRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.325_x64-setup.exe"
     }
   }
 }

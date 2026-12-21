@@ -1,11 +1,11 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.7.324 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.324_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.7.325 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.325_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.7.324: In the room, a toe kick ladder is its real boards
+What's new in 0.7.325: Locker and laundry boards, and panels with a return, have build-sheet steps
 
-- The room's 3D view draws a toe kick ladder as what it is: a back board against the wall, a front board, and the rungs between them. It used to be one solid block.
+- A locker wall's bench seat and hook board, and a laundry surround's counter and side panels, now say how they go in on their build sheets, with their heights off the floor.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
