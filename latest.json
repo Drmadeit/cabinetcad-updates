@@ -1,11 +1,11 @@
 {
-  "version": "0.7.330",
-  "notes": "Drawer builder: an insert that won't fit says why\nIn the Drawer box builder, tapping Paper towel drawer on a box too short for a roll used to do nothing you could see. Now the card says \"Won't fit\" and the reason is right beside the picture, with the height it needs.\nThe box keeps what was already in it when the new insert is refused.",
-  "pub_date": "2026-12-21T18:49:23.615Z",
+  "version": "0.7.331",
+  "notes": "A cabinet that can't be built says why, right where its picture would be\nWhen a cabinet can't be built the way it is set, its view used to say only \"Nothing to draw yet.\" Now the reason is right there, in red, where the picture would be.\nA blind side that covers a whole opening (a vanity's drawer stack on the blind side) now says so, and what to change: a wider cabinet, a narrower blind side, or the blind on the other side.",
+  "pub_date": "2026-12-21T19:55:41.461Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHo5cHcrQkRsRTB5YlJCRTFwNDUrSDkrZktvcTRiM1I1NHZuUTROUHVRK3gxZ3FERm1SUS9GcE9jYkxXNkV3Z0xsS1dqYUZNRTJrL1FocFpnMWFEUXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODc4OTYxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzMwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzMwClJEcmNDSEw5eXdZREcya2tXYWREYkNqQUkzd2dxbTZpM2xvdXRCUHNiRGdadjhLZWNzcnFzek9tL1JpT1pWYmhMWnplVUF6N3h5VTVsdHdIdDE4bUFRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.330_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhOSHY2c0VpZnVNUjdyTk1ONHZGc2lJajE4aXdzRVArSlFGbkdTdGdRaWdCU0RVbFhOVnNJY0hVby91SG5RcnJwQ3VzeW5QZm1VK0JPREljSkhSNGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODgyOTM5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzMxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzMxCkV0c3AwL1JxUHlpYzNoTHNHbWVaRkNEWGtZbVNvRlhENktrMDVBYzlnaVRWQWFXT2llVms2Wk5Kd05pMGJlQ1Y4K010K2xWRjFmZy9QSzNGWG5maEFRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.331_x64-setup.exe"
     }
   }
 }
