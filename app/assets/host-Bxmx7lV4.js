@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-XKyaHtl9.js";import{t}from"./commands-CWUEBDfc.js";import{La as n}from"./index-DzqUt5Ay.js";var r=e({loadPlugins:()=>i,loadPluginsOver:()=>n});function i(e){return n(t,e)}export{i as n,r as t};
