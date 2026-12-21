@@ -1,11 +1,11 @@
 {
-  "version": "0.7.317",
-  "notes": "The CNC page's Sheet maps button lands on the heading, not past it\nOn a tablet or a small laptop, the CNC page's \"Sheet maps\" button and its four step cards now land with the heading in view, below the step cards at the top, instead of tucked under them.",
-  "pub_date": "2026-12-21T03:44:07.716Z",
+  "version": "0.7.318",
+  "notes": "A valance's build sheet says how it goes up\nA valance's build sheet now has its steps: where it sits between the two cabinets (face flush or set back, how high its top is), then how it is fastened.\nNew setting, Job settings › Valances › \"A valance is fastened with\": screws through the cabinet ends from inside the cabinets, or pocket screws from the back of the valance. Per job or per valance.",
+  "pub_date": "2026-12-21T06:46:11.387Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdlcjlkNUVXVzYvYUlNeWJpWGE5L2FTc0l4eCs5NitkUmlLMGJUYm9IeGtMYTE4YlRzNk5UYlRFMmF1bzdMRnB1eXJNUW5INWVXeEIxMUYvK1VZamdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODI0NjQ1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzE3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzE3Cm5CMHoxVEFUUXlKUlN2a2Z4NU9iSXZGRXQyUzdrNmt4Z25pZEw3TmhIVDZoaVpxY3cxQnoxN2lDMEEzVjl6UHdZV2c3bld4QitPaEpic3hwRDFGVUJBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.317_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHlRYU5ta1NRdDZBYVBtNSt5eldkVHRwRnFucU1IaXN1b1J6Y3U1T3l4azhkK1llUlQ1VEF0THA4NjdCZS9NR25saTJrcnlvMkhxTTdIcS95RTcyaHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM1NTY5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzE4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzE4CmZxR3R1UGY1TkV2ZThuWFRNM2NXSFBzcmRVdlBRQ1NkMzl0eDFaV3RuNThmLzRwajhWWUExN0dpR25tSk1zbllBUUduSE1GY3o3MC84LzhpeUxOekJ3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.318_x64-setup.exe"
     }
   }
 }
