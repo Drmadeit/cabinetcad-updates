@@ -1,11 +1,11 @@
 {
-  "version": "0.7.344",
-  "notes": "Openings typed bigger than the cabinet say what to change\nType an opening size bigger than the cabinet has room for, and the message now ends with what to do: make one smaller, or the cabinet taller (or wider, for openings side by side).",
-  "pub_date": "2026-12-22T11:45:03.719Z",
+  "version": "0.7.345",
+  "notes": "Openings split until nothing is left say so, and tiny fronts keep their holes on the part\nSplit an opening again and again until the shelves or partitions alone take more than the space, and the cabinet now says there's no room for that many openings: split it into fewer, or make the cabinet bigger. Before, it said the openings \"add up to more than the space\" when no size had been typed.",
+  "pub_date": "2026-12-22T12:46:48.490Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhMMjZKZmpSUnNJanVTRFIxQ1V6TEcvNThRWWJZMkMvODlycFRrempQTktjT0ZuaWNQa29LZnpMKzNjWGJvVXRrOHZKZVNLbmlwaG00dEwxZ3FwSEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTM5OTAxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzQ0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzQ0Ck9JRjNsU05VWlBPNVFkOUV3eHMydWlZT3h1cXJuVWs2bngzeXM1WEw3VFdIZzlkbkdjOGFxaEFpUVN5M2ozeWxXakVHbkFXZmJ1NTdkMnFRdkFUNENnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.344_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDduRnA0TXYwVC9LTTJLM3JVV0JaVHkxOU54ZHhyQU9DTHhXWTU2VUxselBpN1V6T0ozOFpKeHNJeFJvVFhuU1VXYk04OTEraCttaFVZOTRrNWlYZndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTQzNjA2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzQ1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzQ1CjFFOC8vN1VUZWd5WEduNmlVNWdmRmVnQW85NkVCV0RQTlRtc1FJYSt2ZzkwM3JLQ0IxSGFWcmJWTjZ1TWFuMUR3dithS3dXT3ZUeDh5OVJ6bXk0TkR3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.345_x64-setup.exe"
     }
   }
 }
