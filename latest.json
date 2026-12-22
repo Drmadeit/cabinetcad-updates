@@ -1,11 +1,11 @@
 {
-  "version": "0.7.339",
-  "notes": "Drawer builder: a box that can't be made says why, on a phone too\nDrawer builder: when a box can't be made, the reason now shows up front in a yellow box on every screen. On a phone the card read \"no box\" with the reason tucked behind the small (i).",
-  "pub_date": "2026-12-22T03:45:12.853Z",
+  "version": "0.7.340",
+  "notes": "Hood builder: a hood that can't be built says why, where its picture would be\nHood builder: when a hood can't be built the way it is set, the page used to say only \"Nothing to draw yet.\" Now the reason is right there in red, on every screen size.",
+  "pub_date": "2026-12-22T04:45:08.425Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDBuQVhFZlEzQjQ3cW5uaUk1REJQdk1qMmNyS2NBN2RyQU13WUtjZXV2YjlMUWgvVXIxSDJrYW1hSE5sRTErZmZsQ21FVlYzTmlFQk9qMEJIenZ2V1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTExMTEwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzM5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzM5ClVLMitPTHE1WU5JaXl5WGsxQ2tGRFRQbzlVbkVBUXpDM09OTlJlcS9hS01GN2VMRXBkdUJ4Z040RDdLWUZzeExEYlJhc0RvTE9ZMVBWUmgrQUtseENBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.339_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNSVDgzT0JGVVVVREtVL2lPdERTd2VzSWt1RktWKzF3OXJNL1dsZGtDVGxDcHc4cWNzRXhtMTZSSExPUmpjeU1WZzJUV0p5RUhKS0dLUkhDKzczVFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTE0NzA2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzQwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzQwCmd0OWFQL3JscENGcXJoaWRpcXVUYnoxSGwvVWNNWmRHVGMrY05YZUJvU1pwc2E0SWpSSHpDVmJ4WWNRWXN0elYrY1hBeGxSb0ZiM0w3bXgwdXFuUkRBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.340_x64-setup.exe"
     }
   }
 }
