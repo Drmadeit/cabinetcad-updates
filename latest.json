@@ -1,11 +1,11 @@
 {
-  "version": "0.7.343",
-  "notes": "A false front over two door openings builds, and narrow fronts keep their pull holes\nA face-frame base with a false front on top and the opening below split into two doors side by side would not build at all. It builds now: the mid stile runs up behind the false front to the top rail.",
-  "pub_date": "2026-12-22T10:48:10.574Z",
+  "version": "0.7.344",
+  "notes": "Openings typed bigger than the cabinet say what to change\nType an opening size bigger than the cabinet has room for, and the message now ends with what to do: make one smaller, or the cabinet taller (or wider, for openings side by side).",
+  "pub_date": "2026-12-22T11:45:03.719Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9mYml6U1gzNVBSTFVxUFBieUtOUHRSalJEUElORGd1UGpxSEo5Ui9BUEhsaUJFa2lqeEsxS0VIZ3A5WnE4bGI3aWtqRkdKNFhwWlJBUFNlRU9OamdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTM2NDg4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzQzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzQzCnZ2Nm1OMGxzWnBoT29WYVpKZSs1YXZrSzh6TmdQa2o0TFVOeWRPVjI3UGhDeGFqY2FPTXpWT0JNanhWeTZ3NzZXQUx0RmYrQlJHTnlqeTU0N3NtRUR3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.343_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhMMjZKZmpSUnNJanVTRFIxQ1V6TEcvNThRWWJZMkMvODlycFRrempQTktjT0ZuaWNQa29LZnpMKzNjWGJvVXRrOHZKZVNLbmlwaG00dEwxZ3FwSEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTM5OTAxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzQ0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzQ0Ck9JRjNsU05VWlBPNVFkOUV3eHMydWlZT3h1cXJuVWs2bngzeXM1WEw3VFdIZzlkbkdjOGFxaEFpUVN5M2ozeWxXakVHbkFXZmJ1NTdkMnFRdkFUNENnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.344_x64-setup.exe"
     }
   }
 }
