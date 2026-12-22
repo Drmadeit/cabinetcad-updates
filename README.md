@@ -1,11 +1,11 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.7.347 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.347_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.7.348 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.348_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.7.347: A part with no size names the setting that caused it
+What's new in 0.7.348: A frameless base with no toe kick gets plain ends and a working program
 
-- When a part comes out with no size because of a setting (a face-frame rail width typed as 0), the message now names that setting. Before, it said only to check the cabinet's sizes.
+- Set the toe kick height or recess to 0 on a frameless base (a box on leveling legs) and the ends are now plain rectangles with no notch. Before, the ends kept a notch with no size and the CNC program came out with moves to nowhere.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
