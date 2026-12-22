@@ -1,11 +1,11 @@
 {
-  "version": "0.7.338",
-  "notes": "A drawer box that won't fit says which way, and by how much\nDrawer builder: an opening too small for a box now says whether it is too short, too shallow or too narrow, how much room it leaves, and the shortest standard box.\nHood builder: ledge strips set to nothing, or ribs too wide for the hood, now say what to change.",
-  "pub_date": "2026-12-22T02:55:30.736Z",
+  "version": "0.7.339",
+  "notes": "Drawer builder: a box that can't be made says why, on a phone too\nDrawer builder: when a box can't be made, the reason now shows up front in a yellow box on every screen. On a phone the card read \"no box\" with the reason tucked behind the small (i).",
+  "pub_date": "2026-12-22T03:45:12.853Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdUOFRqOEUwMmp4ZFc2QmtjMSs0YWxHRzFtZEZoV1lUYXNzOUw3cmZ3R3NTNlRWNGs1NVlORTFYVy9pemlMQWMxd2RSMHQ1cHRZYnhJVGpvZlpqRmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA4MTI4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzM4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzM4CkRJSlkveGtTeDFYdGlHcm0xTVVMaktEWFVxM2ZMaUlWWmwvKzkxNHE3TXFwdkorT1NsTnBMbVhKREY1SXhOOTB3T1JGU2NNWjAxb3FQYUpLQU9sMkNnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.338_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDBuQVhFZlEzQjQ3cW5uaUk1REJQdk1qMmNyS2NBN2RyQU13WUtjZXV2YjlMUWgvVXIxSDJrYW1hSE5sRTErZmZsQ21FVlYzTmlFQk9qMEJIenZ2V1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTExMTEwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzM5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzM5ClVLMitPTHE1WU5JaXl5WGsxQ2tGRFRQbzlVbkVBUXpDM09OTlJlcS9hS01GN2VMRXBkdUJ4Z040RDdLWUZzeExEYlJhc0RvTE9ZMVBWUmgrQUtseENBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.339_x64-setup.exe"
     }
   }
 }
