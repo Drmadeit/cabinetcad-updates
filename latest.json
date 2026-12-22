@@ -1,11 +1,11 @@
 {
-  "version": "0.7.341",
-  "notes": "Accessories with too many shelves, bins or slots say what to change\nA spice pull-out, utensil pull-out, door spice rack or utensil dividers with more shelves, bins or slots than fit now names the setting to turn down.",
-  "pub_date": "2026-12-22T06:45:27.238Z",
+  "version": "0.7.342",
+  "notes": "A door too short for its pull gets the pull turned across, or a knob\nOn a very short door (the 5\" door under the drawer of an 18\" bench base) a pull has no room to run up the stile: its second hole landed off the door. The pull is now turned to lie across on the rail, or the door gets a knob: your pick.",
+  "pub_date": "2026-12-22T08:45:32.811Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhVdStYRGlQaUlsb2ZNSkw3MXUrVXFHOEZlckswTy9PcUcrWEZTbHpYbUZhYW5YL0xBbllnWk1vU3ZzZkwwVjlFak9qc3BiSTN3TkgrWEh5K05ickFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTIxOTI0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzQxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzQxCmgzbk1pdDBOdXRKSkI0aGl6RDNlRkhpdEtJTkNZTVRBeUdDTDBpamI0MWdhcXlIeXhGUGRkei9lYzlXNGQ5cFNxbHUyRVl6eXBRaXYvZy8wN211Q0JRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.341_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDBJNnFqQ29TZ0toUFV4Q0NMeHJURzJ1MldmcklVYVZMMmx0RWNNc1RRUFY2bXFtdjR1SjY2eVFWWVdjRjNKWFBHWlBNanU0VElLWC9ZRGtpTTRXNEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTI5MTMwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzQyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzQyCnVCQWxoTUU1L0dPTDBMYXdseXlQQlhJV3FRT3BXQXJON0RvOEwweDlwRFNuOVpKSW4ycG1tU0IrNkFubWJjRkJESGYrWU1SMTRLaDFSbGhnQkRCdkFBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.342_x64-setup.exe"
     }
   }
 }
