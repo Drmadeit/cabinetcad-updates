@@ -1,11 +1,11 @@
 {
-  "version": "0.7.351",
-  "notes": "Making a wall longer and adding a cabinet works in a corner\nOn a wall whose far corner is filled by the next wall's corner cabinet (an L-shaped kitchen's sink wall), making the wall longer and picking \"Add a cabinet\" used to be refused with \"B12 would run into BBC42 L there\". The new cabinet now goes at the end of the run, against the last base and up to the corner cabinet.\nMaking a wall exactly 1\" longer and adding a filler was refused with \"Width can't be less than 1\"\". It now puts the 1\" filler in.",
-  "pub_date": "2026-12-22T20:48:12.315Z",
+  "version": "0.7.352",
+  "notes": "The purchase list doesn't call a bought corbel a cabinet\nWhen something bought in isn't a cabinet (a corbel, a panel), the order on the purchase list is headed \"Bought cabinets and pieces to order\" and its column reads \"Item\". An order of cabinets only reads as it always has.",
+  "pub_date": "2026-12-22T21:41:24.801Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdLaWdPc2hYRnJXVGlGZEprUEZ4OVJza0IrYkp4ZHlYWnZnb2xWUjZHR01nSmRCeVFaVDBhb0Z4czhPTG5LUVdja1V2MTFOWUk4ck9jdDNtazc3b0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTcyNDg5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzUxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzUxCnlrdnYrN2pDelF4akNzdWFiMWxHZUxpZk16dCswQWpocTE2aHNFaS9sYUh6NDVkN1FZUlB0MzVkbnBjMU1BZGJZQTRDajdqdVIrOStzUTZVZG43Z0FBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.351_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDN6a28xT1IvTGZMZ1c2WHNOZEczQ0VRZVU5dGFsRGhvQ1ZFTjFJaDhtdVlDdWNQT1htL0VYa0pJWlQwSzUvQkRsS1AyM0M1NXdPRnh0ME94QURIekE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTc1NjgzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzUyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzUyCjAwT1dNblZ2aXhwY25tQ1hTVmJLWnozbnZYVEswYTNIOG9Ccm96QjBGamNSRi9kSTUrYXBzNlFMM1E3d0xUQlVEVGZ2R1pZekhtaTQzT25RRUV4QkJnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.352_x64-setup.exe"
     }
   }
 }
