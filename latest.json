@@ -1,11 +1,11 @@
 {
-  "version": "0.7.342",
-  "notes": "A door too short for its pull gets the pull turned across, or a knob\nOn a very short door (the 5\" door under the drawer of an 18\" bench base) a pull has no room to run up the stile: its second hole landed off the door. The pull is now turned to lie across on the rail, or the door gets a knob: your pick.",
-  "pub_date": "2026-12-22T08:45:32.811Z",
+  "version": "0.7.343",
+  "notes": "A false front over two door openings builds, and narrow fronts keep their pull holes\nA face-frame base with a false front on top and the opening below split into two doors side by side would not build at all. It builds now: the mid stile runs up behind the false front to the top rail.",
+  "pub_date": "2026-12-22T10:48:10.574Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDBJNnFqQ29TZ0toUFV4Q0NMeHJURzJ1MldmcklVYVZMMmx0RWNNc1RRUFY2bXFtdjR1SjY2eVFWWVdjRjNKWFBHWlBNanU0VElLWC9ZRGtpTTRXNEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTI5MTMwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzQyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzQyCnVCQWxoTUU1L0dPTDBMYXdseXlQQlhJV3FRT3BXQXJON0RvOEwweDlwRFNuOVpKSW4ycG1tU0IrNkFubWJjRkJESGYrWU1SMTRLaDFSbGhnQkRCdkFBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.342_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9mYml6U1gzNVBSTFVxUFBieUtOUHRSalJEUElORGd1UGpxSEo5Ui9BUEhsaUJFa2lqeEsxS0VIZ3A5WnE4bGI3aWtqRkdKNFhwWlJBUFNlRU9OamdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTM2NDg4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzQzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzQzCnZ2Nm1OMGxzWnBoT29WYVpKZSs1YXZrSzh6TmdQa2o0TFVOeWRPVjI3UGhDeGFqY2FPTXpWT0JNanhWeTZ3NzZXQUx0RmYrQlJHTnlqeTU0N3NtRUR3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.343_x64-setup.exe"
     }
   }
 }
