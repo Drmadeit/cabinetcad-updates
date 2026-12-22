@@ -1,11 +1,12 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.7.348 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.348_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.7.349 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.349_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.7.348: A frameless base with no toe kick gets plain ends and a working program
+What's new in 0.7.349: A hood too small, or with too deep a top, says what to change
 
-- Set the toe kick height or recess to 0 on a frameless base (a box on leveling legs) and the ends are now plain rectangles with no notch. Before, the ends kept a notch with no size and the CNC program came out with moves to nowhere.
+- A hood made too small now says which size is the trouble: "it is 4" tall and needs to be taller than 4". Make it bigger."
+- A hood whose top is deeper than the front allows now says how to fix it: make the top shallower (Depth at the top), or the hood deeper.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.

@@ -1,11 +1,11 @@
 {
-  "version": "0.7.348",
-  "notes": "A frameless base with no toe kick gets plain ends and a working program\nSet the toe kick height or recess to 0 on a frameless base (a box on leveling legs) and the ends are now plain rectangles with no notch. Before, the ends kept a notch with no size and the CNC program came out with moves to nowhere.",
-  "pub_date": "2026-12-22T15:53:37.922Z",
+  "version": "0.7.349",
+  "notes": "A hood too small, or with too deep a top, says what to change\nA hood made too small now says which size is the trouble: \"it is 4\" tall and needs to be taller than 4\". Make it bigger.\"\nA hood whose top is deeper than the front allows now says how to fix it: make the top shallower (Depth at the top), or the hood deeper.",
+  "pub_date": "2026-12-22T16:55:23.036Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDI3YnFySFVJcTYxdi8zTE93bjk4bDNaNi81dzkwZU55WXBMU3FHa21LZDRxUWN6M0NhNUF3L2VyT2VwMHpQT3VzNFRKSWEvZVRVd2FRaWRxUlVDWHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU0ODE1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzQ4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzQ4ClpYMVZWZUpzQU5LTGZxR1lPZWFFb2s4MlU2Ly9jak1vT3NNQy9mbDEyV1dYd00zNDZUSmN6eFhxRFFHZldCbVZiK3Qwc0oyRGl4SGNhdFA2M3IzN0N3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.348_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHpQdmJRMWM1UFZ6NFIwNHExeUMwVXlrNldrYVBJT0VzeERFQW9MSFpYc2VleTV5VG5WbnpLTWp1dmJsRGdPTVNuUVFHY3FxSm1pT2Z2WTdsQ1NudVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU4NTIwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzQ5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzQ5CmF3YUhrZzdMTUdEc1g3RG9yazZmeVJlazJ0NmtrMEtSYTJaQTM3dXgzZG03WDNHbm1NY1I2WXVUdnRvM3NuSlBjOG0wRzhiajd3WG9GRUIwamJEdEN3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.349_x64-setup.exe"
     }
   }
 }
