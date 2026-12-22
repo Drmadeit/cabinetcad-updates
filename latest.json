@@ -1,11 +1,11 @@
 {
-  "version": "0.7.340",
-  "notes": "Hood builder: a hood that can't be built says why, where its picture would be\nHood builder: when a hood can't be built the way it is set, the page used to say only \"Nothing to draw yet.\" Now the reason is right there in red, on every screen size.",
-  "pub_date": "2026-12-22T04:45:08.425Z",
+  "version": "0.7.341",
+  "notes": "Accessories with too many shelves, bins or slots say what to change\nA spice pull-out, utensil pull-out, door spice rack or utensil dividers with more shelves, bins or slots than fit now names the setting to turn down.",
+  "pub_date": "2026-12-22T06:45:27.238Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNSVDgzT0JGVVVVREtVL2lPdERTd2VzSWt1RktWKzF3OXJNL1dsZGtDVGxDcHc4cWNzRXhtMTZSSExPUmpjeU1WZzJUV0p5RUhKS0dLUkhDKzczVFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTE0NzA2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzQwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzQwCmd0OWFQL3JscENGcXJoaWRpcXVUYnoxSGwvVWNNWmRHVGMrY05YZUJvU1pwc2E0SWpSSHpDVmJ4WWNRWXN0elYrY1hBeGxSb0ZiM0w3bXgwdXFuUkRBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.340_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhVdStYRGlQaUlsb2ZNSkw3MXUrVXFHOEZlckswTy9PcUcrWEZTbHpYbUZhYW5YL0xBbllnWk1vU3ZzZkwwVjlFak9qc3BiSTN3TkgrWEh5K05ickFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTIxOTI0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzQxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzQxCmgzbk1pdDBOdXRKSkI0aGl6RDNlRkhpdEtJTkNZTVRBeUdDTDBpamI0MWdhcXlIeXhGUGRkei9lYzlXNGQ5cFNxbHUyRVl6eXBRaXYvZy8wN211Q0JRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.341_x64-setup.exe"
     }
   }
 }
