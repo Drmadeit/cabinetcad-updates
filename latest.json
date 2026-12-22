@@ -1,11 +1,11 @@
 {
-  "version": "0.7.349",
-  "notes": "A hood too small, or with too deep a top, says what to change\nA hood made too small now says which size is the trouble: \"it is 4\" tall and needs to be taller than 4\". Make it bigger.\"\nA hood whose top is deeper than the front allows now says how to fix it: make the top shallower (Depth at the top), or the hood deeper.",
-  "pub_date": "2026-12-22T16:55:23.036Z",
+  "version": "0.7.350",
+  "notes": "A very short drawer box builds instead of stopping\nA drawer box about 1\" tall, typed by its own size, used to stop with \"a screw pilot hole is off the edge of the part\". It now builds, with one pilot at the middle of the side's height at each end.\nA box typed by its own size whose back is too short for the slide hook holes is now told to make the box taller, not the opening.",
+  "pub_date": "2026-12-22T17:54:00.348Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHpQdmJRMWM1UFZ6NFIwNHExeUMwVXlrNldrYVBJT0VzeERFQW9MSFpYc2VleTV5VG5WbnpLTWp1dmJsRGdPTVNuUVFHY3FxSm1pT2Z2WTdsQ1NudVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU4NTIwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzQ5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzQ5CmF3YUhrZzdMTUdEc1g3RG9yazZmeVJlazJ0NmtrMEtSYTJaQTM3dXgzZG03WDNHbm1NY1I2WXVUdnRvM3NuSlBjOG0wRzhiajd3WG9GRUIwamJEdEN3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.349_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdJWEZCaWxFNzFkUnpVSUJzQkprM01VL2wxV0xPRnVzVlEzZyt1dkF0WWxiOHNlU3cxNDEyVXNuVXUvWmVFYWwvRGhLOEFqaFZORVRvbGxnZlFmU0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTYyMDM4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzUwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzUwCkRFd2pWaFdCYUI0eU81cWkyWm9hVFFKM2k5OWsvU3RmQkpDT1RqbXF1VmR2K0JxYkZCUlJjTVdTaXJ3MG11SUI4ak84bEM2cmdQdGlLMFJ0UDhYb0JBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.350_x64-setup.exe"
     }
   }
 }
