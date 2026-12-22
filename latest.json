@@ -1,11 +1,11 @@
 {
-  "version": "0.7.345",
-  "notes": "Openings split until nothing is left say so, and tiny fronts keep their holes on the part\nSplit an opening again and again until the shelves or partitions alone take more than the space, and the cabinet now says there's no room for that many openings: split it into fewer, or make the cabinet bigger. Before, it said the openings \"add up to more than the space\" when no size had been typed.",
-  "pub_date": "2026-12-22T12:46:48.490Z",
+  "version": "0.7.346",
+  "notes": "An opening too narrow for a shelf says so\nAn opening split so narrow that an adjustable shelf can't drop in now gets no shelf, and a note on the cabinet says which opening and how wide it is. Before, the cabinet would not build and said only \"the Adjustable Shelf comes out with no size\".",
+  "pub_date": "2026-12-22T13:45:15.228Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDduRnA0TXYwVC9LTTJLM3JVV0JaVHkxOU54ZHhyQU9DTHhXWTU2VUxselBpN1V6T0ozOFpKeHNJeFJvVFhuU1VXYk04OTEraCttaFVZOTRrNWlYZndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTQzNjA2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzQ1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzQ1CjFFOC8vN1VUZWd5WEduNmlVNWdmRmVnQW85NkVCV0RQTlRtc1FJYSt2ZzkwM3JLQ0IxSGFWcmJWTjZ1TWFuMUR3dithS3dXT3ZUeDh5OVJ6bXk0TkR3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.345_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDZpeEtBRFNEWTA1bkJ0Y05Sak9HSG1IMVcvMDN1QVU0Mk9VTU5nZGhOUXAxUlpEZTgyMFZRMDNobnA0M1ViSFdhUENaM0VSM2JUWlZXYUo1YndjWlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTQ3MTEyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzQ2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzQ2CjhkRjBiL3BsVmtoUHJFN3VFbjFmcjBCMnlBQjNWZG9IczNkQkNvNXVmOWsrSUVTSU4yM3BvTUFSdEdPVXZwVlNJd0xJQU1GcElpY1pLVVUyLzFnSkR3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.346_x64-setup.exe"
     }
   }
 }
