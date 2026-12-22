@@ -1,11 +1,11 @@
 {
-  "version": "0.7.350",
-  "notes": "A very short drawer box builds instead of stopping\nA drawer box about 1\" tall, typed by its own size, used to stop with \"a screw pilot hole is off the edge of the part\". It now builds, with one pilot at the middle of the side's height at each end.\nA box typed by its own size whose back is too short for the slide hook holes is now told to make the box taller, not the opening.",
-  "pub_date": "2026-12-22T17:54:00.348Z",
+  "version": "0.7.351",
+  "notes": "Making a wall longer and adding a cabinet works in a corner\nOn a wall whose far corner is filled by the next wall's corner cabinet (an L-shaped kitchen's sink wall), making the wall longer and picking \"Add a cabinet\" used to be refused with \"B12 would run into BBC42 L there\". The new cabinet now goes at the end of the run, against the last base and up to the corner cabinet.\nMaking a wall exactly 1\" longer and adding a filler was refused with \"Width can't be less than 1\"\". It now puts the 1\" filler in.",
+  "pub_date": "2026-12-22T20:48:12.315Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdJWEZCaWxFNzFkUnpVSUJzQkprM01VL2wxV0xPRnVzVlEzZyt1dkF0WWxiOHNlU3cxNDEyVXNuVXUvWmVFYWwvRGhLOEFqaFZORVRvbGxnZlFmU0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTYyMDM4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzUwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzUwCkRFd2pWaFdCYUI0eU81cWkyWm9hVFFKM2k5OWsvU3RmQkpDT1RqbXF1VmR2K0JxYkZCUlJjTVdTaXJ3MG11SUI4ak84bEM2cmdQdGlLMFJ0UDhYb0JBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.350_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdLaWdPc2hYRnJXVGlGZEprUEZ4OVJza0IrYkp4ZHlYWnZnb2xWUjZHR01nSmRCeVFaVDBhb0Z4czhPTG5LUVdja1V2MTFOWUk4ck9jdDNtazc3b0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTcyNDg5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzUxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzUxCnlrdnYrN2pDelF4akNzdWFiMWxHZUxpZk16dCswQWpocTE2aHNFaS9sYUh6NDVkN1FZUlB0MzVkbnBjMU1BZGJZQTRDajdqdVIrOStzUTZVZG43Z0FBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.351_x64-setup.exe"
     }
   }
 }

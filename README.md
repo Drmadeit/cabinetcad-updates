@@ -1,12 +1,12 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.7.350 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.350_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.7.351 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.351_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.7.350: A very short drawer box builds instead of stopping
+What's new in 0.7.351: Making a wall longer and adding a cabinet works in a corner
 
-- A drawer box about 1" tall, typed by its own size, used to stop with "a screw pilot hole is off the edge of the part". It now builds, with one pilot at the middle of the side's height at each end.
-- A box typed by its own size whose back is too short for the slide hook holes is now told to make the box taller, not the opening.
+- On a wall whose far corner is filled by the next wall's corner cabinet (an L-shaped kitchen's sink wall), making the wall longer and picking "Add a cabinet" used to be refused with "B12 would run into BBC42 L there". The new cabinet now goes at the end of the run, against the last base and up to the corner cabinet.
+- Making a wall exactly 1" longer and adding a filler was refused with "Width can't be less than 1"". It now puts the 1" filler in.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
