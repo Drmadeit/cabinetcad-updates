@@ -1,11 +1,11 @@
 {
-  "version": "0.7.352",
-  "notes": "The purchase list doesn't call a bought corbel a cabinet\nWhen something bought in isn't a cabinet (a corbel, a panel), the order on the purchase list is headed \"Bought cabinets and pieces to order\" and its column reads \"Item\". An order of cabinets only reads as it always has.",
-  "pub_date": "2026-12-22T21:41:24.801Z",
+  "version": "0.7.353",
+  "notes": "A drawer box made on its own gets its assembly steps\nThe build sheet for a drawer box made on its own now says how it goes together: front and back into the sides, bottom in its groove, screws at the pilot holes, notched edge of the back down, check for square.\nThe steps follow the box's own settings: rabbets or dados, a back that stands on the bottom, pilot holes on or off, and how many boxes.",
+  "pub_date": "2026-12-22T22:44:45.931Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDN6a28xT1IvTGZMZ1c2WHNOZEczQ0VRZVU5dGFsRGhvQ1ZFTjFJaDhtdVlDdWNQT1htL0VYa0pJWlQwSzUvQkRsS1AyM0M1NXdPRnh0ME94QURIekE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTc1NjgzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzUyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzUyCjAwT1dNblZ2aXhwY25tQ1hTVmJLWnozbnZYVEswYTNIOG9Ccm96QjBGamNSRi9kSTUrYXBzNlFMM1E3d0xUQlVEVGZ2R1pZekhtaTQzT25RRUV4QkJnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.352_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHo1NU5YQWN1Zm9vaUxJZ0tKaXVGUFRZeElTNGltL3M3SGFiVVNmaVdVV0RmNVNtai9ZU1dWZGU4dGNLWk5wTmxOYXB0dmV6dEw1VVdlYXNiZTlwMmdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTc5NDg0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzUzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzUzClpHSTFCUHNIczlPQVU2ZkJKMlZ1d1pqSThwbHE1d3Z6bHRZcSswdWorZnhCdjRDOExEVmtJTzV1QWpBZDZLZTJ0YUx6MCtnSlQvSGQxUkI0Y1ozNENRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.353_x64-setup.exe"
     }
   }
 }
