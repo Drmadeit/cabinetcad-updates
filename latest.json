@@ -1,11 +1,11 @@
 {
-  "version": "0.7.336",
-  "notes": "A cut that lands off its part names the settings behind it\n\"A shelf pin hole is off the edge of the part\" now ends with what to look at: the setting you changed, by the name the screen shows, or the few settings that place that cut.",
-  "pub_date": "2026-12-22T00:45:47.157Z",
+  "version": "0.7.337",
+  "notes": "Room warnings say by how much\nA cabinet that runs past the end of a wall now says how far: \"Fridge 36 runs 1/2\\\" past the end of Wall 1\".\nA ceiling warning says which it is: the cabinet is taller than the ceiling, or its top hangs so many inches above it.",
+  "pub_date": "2026-12-22T01:49:07.058Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDBzdnh5VWlacGxJQmVtRjBrRitsNDJEdTMwNXZ5Nzd3RVhoNE5RVUFSYkNQemlhRGlTenJneHJ0SEtuOS9ZY3h6RkNPNDVTQUxudXRja2VLRWYwNFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTAwMzQ1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzM2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzM2CkZWM2ROd0lXZFlLNFRyM2Z3TkdBc0VmT2JWVlJmNWt4SXhsWElHTVVxYUNEajIzcmttVmFmbllPNlo0RVFEK2lzSUx3NzNiRVZISGMvSklIRlZrUkNRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.336_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9JVmlBVDJwRDRrc25CSCtTaTJLdUlVVUcyaVFMK1RFRWFDSGJiQ2pzSTZ3MlVSalgrZDBJOWIxZzBrN01xUjJzYm9SRFg0NzhMSUhZTHJFQTYyb3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA0MTQ0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzM3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzM3ClZFUFBUMlJ3OVJBK1FjZVhwT1NIdjhoSjlHckIwTW80ZjFkVGZRdHQ3bThxbG4vdGYvbUp2WkovYTc5OThBZUtVYjlscFlEQkZrYXhBTm8wMW1waEFRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.337_x64-setup.exe"
     }
   }
 }
