@@ -1,11 +1,11 @@
 {
-  "version": "0.7.375",
-  "notes": "A changed cabinet size reads the way you say it\nChanging a cabinet's size now reads \"B15: 18\" wide, now B18\" in the Undo list. Before, it read \"Set B15 width 18\", now B18\".",
-  "pub_date": "2026-12-23T21:41:45.071Z",
+  "version": "0.7.376",
+  "notes": "The bottom drawer box in a frameless stack sits above the cabinet bottom\nIn a frameless drawer stack, the bottom drawer box is now measured from the cabinet's bottom, not from the bottom edge of its front. Before, it was drawn about an inch down into the bottom, and could get a box one size too tall.",
+  "pub_date": "2026-12-23T22:46:26.611Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDZMSGcxQmxIYTJRT2gwclQvdjRhMkNwUDVPMFkwM1g1SnpGRzdONXQrY1hNRUtHRWp2M0VqT2lsWlZKQ2NkS2VSMmV0UmZlYjBRTmRFZmpFZ2I5QkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYyMTAwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzc1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzc1CnVwdXY4U2Q4dmdHS1BYK09Fc3RWZkYwRnh6c3VuSHJzL3paakpXRVhXMzFwZU1BMG1NdFBEcHF0bVVYWXZaVG1iUzdjWVByYXVjbEY1WGEyS2NGVkNRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.375_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDZHYXNJWnJCT1ZIT2VCRnNKa2c4ZHE4VTdpWFloOGt1MjRXV2dnUkFGZW1YbGVuVkhOa1NrREplQ2RRQnZzS3NhdDZ5dFVOenFSYW8wbFpBLzcyQkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDY1OTg0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzc2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzc2CkhnZUVxNm1rZGVTSndYeExHK0Nzc2JjREc3RVRnYnNtclpUVjNCdGZtSERsMGpMS2ZzcWRCT0VmT0dORGlGZjVWdDgvTCs1eHhna05Zb2JaVC8vTEJ3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.376_x64-setup.exe"
     }
   }
 }
