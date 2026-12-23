@@ -1,11 +1,11 @@
 {
-  "version": "0.7.369",
-  "notes": "A door too narrow for a hinge says so\nA cabinet so narrow that its door cannot take a hinge cup now gets a note. It gives the door's width and the least width that works, for example: Door is 1-1/4\" wide, too narrow for a hinge: the 35 mm cup, 3 mm in from the edge, needs a door at least 1-5/8\" wide.",
-  "pub_date": "2026-12-23T14:42:12.937Z",
+  "version": "0.7.370",
+  "notes": "A face-frame cabinet no wider than its stiles says so\nA face-frame cabinet only as wide as its two stiles now says why it will not build: the two 1-1/2\" stiles take up the whole 3\" width, so there is no opening and no rail between them. Before, it said only \"the Top Rail comes out with no size\".",
+  "pub_date": "2026-12-23T15:43:11.307Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDR5VFpCOCtPSGhmMG1tZDhHL1owb3JNQ0Exd1h6VnNSTmM3T1kvUURDakwwbXRGakFpVnJBZzB0UTRLUlJJcElDK0tnbGFyRlNGQ1gybWJWekFpRmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM2OTMwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzY5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzY5Cll3aFZCdkJONlIra09IMEYxTGYrejNydUdmakZxVldxSlRFMHB3WUZZM3RHQWpNdDJTdzZYTGJuSnhqdU5WSGpIOFFLS3l3RmNPd25GbXBoc1hJbENRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.369_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHgwaW9TVGplZ1VyQ09rSlZIWWlTNDhJNmEvVE5HMW53aWZWK21lOFJLUEM4TFlxSU1zQ2M1Q0dTckhRbHJoSjloSGpIMVZmQVFjRHgxOTk1OEVoUncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQwNTg4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzcwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzcwCi9KTVpXczROSjc4WVZYRkJqeVkrbkJPVlpkT0lXVWhHeGZlUHdXREpSa1hWS3RJQUk0SmpxTGlzcTJHOXg4YjVOdVFRRmRvZDR5QUNabVU1eHhEeUR3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.370_x64-setup.exe"
     }
   }
 }
