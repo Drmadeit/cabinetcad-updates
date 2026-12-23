@@ -1,11 +1,11 @@
 {
-  "version": "0.7.360",
-  "notes": "A side-mount drawer box with a flush bottom is no longer held\nA side-mount drawer box with its bottom flush with the bottom edge had its CNC program held by the check \"No bit is wider than a pocket or dado it cuts\". The program was right; the check was reading the corner wrong. It passes now.",
-  "pub_date": "2026-12-23T05:40:00.290Z",
+  "version": "0.7.361",
+  "notes": "A sheet-edge setting that is too small is named in plain words\nIf \"Keep clear of the sheet edges\" is set smaller than the cut-out bit needs, the CNC page now says so by the setting's name and gives the smallest value that works.",
+  "pub_date": "2026-12-23T06:46:11.896Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhiUmRKbWQ5OStHc293MzM5UFhXODMxdlVISEtRczI2ME1lR1ZNTmtyaS8vZUVxdHdVbUJEcGdoeEpRRHVGQkt1NXk1MUg2NnZnQU9rT0lTaGkyZXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA0Mzk4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzYwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzYwCm1OL1VEUVRmcVdteGJaU0ovOFA2TWtwWHU0b2FEN1NYbmdkNzZQcXdkMlB3dFJtY1hibzN6ZHIxRG9ZTldVTnFCb3lmZGZZVGFIa0ZRODMxVU0vR0F3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.360_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNrN1d0YU5WM1hXWEU4REJBcjU3aEFTampheWxyUWMvY1NlZXdOUDBuM2xWZkJjR3J6dmE1WGh1SnBLa0t5RE5HNUZsb2dhZ0JEdXoydFdFaytyaXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA4MzY3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzYxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzYxCmRrMy9rMThHSmEzK3I2anVnRTN1UGxySkVBa1c4Rm56OGFLVEw5dkx2aVdsVk5ZYUlUNHNPQUlJdFJvVzNySUtkNExmUFU3SU1EQS8zczdScWNaS0FBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.361_x64-setup.exe"
     }
   }
 }
