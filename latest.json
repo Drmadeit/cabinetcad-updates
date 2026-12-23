@@ -1,11 +1,11 @@
 {
-  "version": "0.7.354",
-  "notes": "The install packet calls a drawer box a drawer box\nA drawer box made on its own now reads \"Drawer box\" on the install packet's load list and wall pages. It used to show the program's own word for it.",
-  "pub_date": "2026-12-22T23:43:59.325Z",
+  "version": "0.7.355",
+  "notes": "The cabinet list calls a drawer box a drawer box\nIn the list of cabinets, a drawer box made on its own now reads 18\" drawer box. It used to show the program's own word for it.",
+  "pub_date": "2026-12-23T00:40:43.416Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUC9tL0Q4Q3JDNXpKZDJnMFJqS2RhZGgyLzhORXVzSXI2SHpzayt6Qk5aSmo0SUVYUU5xRTNuT1duU0Iyb1ZxZytNTjA5WXk5dUFJdkxJSVlHSXB2d2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTgzMDM3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzU0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzU0CjJYNmdTakJQTjE5WmoxUUQzTWw5TnF3S05hVXRqL3BHVHdkZ2UwQVhGTWIwSkttOGY3YzRueU51QU5rbDlpUkJWdGhTOWFxdFU1WERlS1RTWFFSSEFnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.354_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDB3bkpIVFYvakVmenNDcjZJNjdONkVzSGllK0dSTnZiTHQ4eEJQd2J1K2lCaE9kOC9EckVSbjl5TVM4cmJBcmJqa0x5bG95ems4SllzWGJxUHFYcUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTg2NDQxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzU1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzU1CkZydHRYOTFXc0gxc0tlZ2VrSTdLY1gwVEZwMm40VndWMDdvZWt2dkRNc0FRRHg4YXNxOHpOZWR1MGl4cjU4bThjRmRDNG1lOXIxTWxaRjh6TkN3SkNRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.355_x64-setup.exe"
     }
   }
 }
