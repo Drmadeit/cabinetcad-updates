@@ -1,11 +1,11 @@
 {
-  "version": "0.7.362",
-  "notes": "A part spacing that is too small is named in plain words\nIf \"Space between parts\" is set smaller than the bits need, the CNC page now names the setting, says it once, and gives the smallest value that works in mm and inches.",
-  "pub_date": "2026-12-23T07:41:37.061Z",
+  "version": "0.7.363",
+  "notes": "A shop with no CNC never sees its saw plan called CNC\nWith \"Cutting on a CNC\" switched off, the Saw plan button's hover hint and the page's title bar now say Saw plan.",
+  "pub_date": "2026-12-23T08:40:22.045Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDhJdFlUZ3RZMndDQzlUQ0dqSzUwUUhPdlowTHZESVNDOXlHanc0UFkzZ0J1cjVYT3VBQU5CK2dxYTFhTVpPSzFKeTRjRHR5cWJDTXpuZlZOdHlTNVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDExNjk1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzYyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzYyCkxuRFdhU1B1M0VyaDZpQUc3TnYyNjE3R2VXdWR2VTgvbStEMDcyZldNL0JuckxNOEplcW51WU5JRWhIYUNQZHJLVWlJL2loTVFHR0tZbHVmSWNtS0F3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.362_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDg2TkcvYzJ2VUplancxcTJWZkJ2RWt4Y0xuaUhDYmYxZTc2ZTcwcnpxNUVTeVVTL3JZRW5KZGd2K2RTdEE2TnJ3dEF1ZWQzMWhPelpOZjZnM1pLTUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDE1MjIwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzYzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzYzCmdMVkFOS2UwLyszZk5QUCtuY1JUZ3A2aHVwZkhPLy9ORUhsczhsVjk2RFo5Wi85Q3lvQ1YvZnFkN3hxN0Q3TmQzUjR1MG5IVnRqbUNvTjlOTGxVTEJnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.363_x64-setup.exe"
     }
   }
 }
