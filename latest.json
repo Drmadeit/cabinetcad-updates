@@ -1,11 +1,11 @@
 {
-  "version": "0.7.368",
-  "notes": "Matched fronts set too close: the message gives the least that works\nIf \"Extra between matched fronts, on top of the bit\" is set too small, the CNC page now gives the smallest value that works, in mm and inches, and says it once.",
-  "pub_date": "2026-12-23T13:43:57.646Z",
+  "version": "0.7.369",
+  "notes": "A door too narrow for a hinge says so\nA cabinet so narrow that its door cannot take a hinge cup now gets a note. It gives the door's width and the least width that works, for example: Door is 1-1/4\" wide, too narrow for a hinge: the 35 mm cup, 3 mm in from the edge, needs a door at least 1-5/8\" wide.",
+  "pub_date": "2026-12-23T14:42:12.937Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJuVXFVOFVWVEVEV05GbzdzQWErNnlpdUNzTWR3dTlDWkNVOEFNbzhjSDVpVkZXMktYZkQ1QnN5TUFUY2M2MEl4WTR5UFdacEd3MWE2UUZBK2JpRHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDMzNDM1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzY4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzY4ClBZRHdBeUVOM1VGYlNBZzNTMEVmVS9DRnRsRit4Nm05cTV5a2ZzWXBranpjVEs3cWdKRDdMc0lPR1VsSUV3VEpRQTdDbVBzNHlMRSt5SlF2L29lK0FRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.368_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDR5VFpCOCtPSGhmMG1tZDhHL1owb3JNQ0Exd1h6VnNSTmM3T1kvUURDakwwbXRGakFpVnJBZzB0UTRLUlJJcElDK0tnbGFyRlNGQ1gybWJWekFpRmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM2OTMwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzY5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzY5Cll3aFZCdkJONlIra09IMEYxTGYrejNydUdmakZxVldxSlRFMHB3WUZZM3RHQWpNdDJTdzZYTGJuSnhqdU5WSGpIOFFLS3l3RmNPd25GbXBoc1hJbENRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.369_x64-setup.exe"
     }
   }
 }
