@@ -1,11 +1,11 @@
 {
-  "version": "0.7.364",
-  "notes": "The Community page follows the Cabinets switch\nA shop with Cabinets switched off is no longer offered shared cabinets on the Community page.",
-  "pub_date": "2026-12-23T09:43:21.383Z",
+  "version": "0.7.365",
+  "notes": "Undo steps for a changed setting read as a sentence\nA setting whose name starts a sentence now reads straight on in the Undo list: \"A new corbel is cut from sheet, for Corbel\" instead of \"Set A new corbel is to cut from sheet for Corbel\".",
+  "pub_date": "2026-12-23T10:41:27.446Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDN5QTRlVjE0M05hWmZocXVoRUVkUzlNUlJvMC9LTVF6NldQYWFiSFoveERya0V5T1laU0NRQ0RBd1R2WEJqd1gxUVJpNW5zbkVUNkFWOUg4OElwYUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDE4OTk5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzY0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzY0CjZKSk5jOS9HWi9iTzBHY1hHYzF4clM5Q3VRTk1mMWxrS3YyNCtkTzg1TGVxRUJZbmxvYlFUa2QybVFBaHh6bTFsQnM4S3ppQWI3cWNENFlZUGcwZ0RRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.364_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhVWVB1UVNKUVpRT0p3UUVSc3FNM3paZ2tHWXNPUlA5RHRSVmFGQ1crcWhXYlVHb09NVGFqQmNPK053Vjl6UGxmMEJxSEpwa0srQUtIQXNwSkJqN3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDIyMzY3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzY1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzY1CmRIL2pONG9nandySGdmRHJTRUV0SkRZWVhPQ0swTkd3MFZ6MHRTbjRCUjhrUUxjOE9taVhiTi9oUmZKS0VFSzhKL0R0dldnbUVwL2pzKzVqWGRGc0JRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.365_x64-setup.exe"
     }
   }
 }
