@@ -1,11 +1,11 @@
 {
-  "version": "0.7.359",
-  "notes": "A refused piece is explained in plain words\nAsking for a kind of piece a way of building can't make now answers in plain words: \"That way of building can't make base cabinets yet.\" It used to show the program's own name for it.",
-  "pub_date": "2026-12-23T04:38:49.080Z",
+  "version": "0.7.360",
+  "notes": "A side-mount drawer box with a flush bottom is no longer held\nA side-mount drawer box with its bottom flush with the bottom edge had its CNC program held by the check \"No bit is wider than a pocket or dado it cuts\". The program was right; the check was reading the corner wrong. It passes now.",
+  "pub_date": "2026-12-23T05:40:00.290Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHc1SW5QZEVHaGtMTGJKdWJONktwRTZpbjZrOWZDNXJKRzdSbXhTWkVmY25BVlA0NVJSQ0pOVWN4bzBQSzJQY2U2bUlCNEdCb0M5b2RLZU1zd0svZUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDAwNzI3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzU5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzU5ClZaQWU1ZzNvZGpKMWFuWGFmUE9kTVFDd0xXYTFoYkFLQkxzek5qeW01MW1nbXI5UUNYY00zUkdvZFgyMHF2OENLWEpPZHVUNXpkNFIycnIvNFNTM0RBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.359_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhiUmRKbWQ5OStHc293MzM5UFhXODMxdlVISEtRczI2ME1lR1ZNTmtyaS8vZUVxdHdVbUJEcGdoeEpRRHVGQkt1NXk1MUg2NnZnQU9rT0lTaGkyZXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA0Mzk4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzYwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzYwCm1OL1VEUVRmcVdteGJaU0ovOFA2TWtwWHU0b2FEN1NYbmdkNzZQcXdkMlB3dFJtY1hibzN6ZHIxRG9ZTldVTnFCb3lmZGZZVGFIa0ZRODMxVU0vR0F3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.360_x64-setup.exe"
     }
   }
 }
