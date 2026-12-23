@@ -1,11 +1,11 @@
 {
-  "version": "0.7.371",
-  "notes": "A job's own price reads plainly in the Undo list\nGiving one job its own price for an item now reads \"This job's price: Closet rod, $9 each\" in the Undo list. Before, it read \"Set Closet rod, each ($) to 9 for the job\".",
-  "pub_date": "2026-12-23T16:40:27.926Z",
+  "version": "0.7.372",
+  "notes": "One shelf reads as \"1 adjustable shelf\" in the Undo list\nSetting an opening to one shelf now reads \"B18, the whole box: 1 adjustable shelf\" in the Undo list, and none reads \"no adjustable shelves\". Before, they read \"1 adjustable shelves\" and \"0 adjustable shelves\".",
+  "pub_date": "2026-12-23T17:40:40.009Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFVL1g0R2VlK1JndkM3ZVpld0UyTHRuWFkvaUZnVjRTOWJUOG5Melg5V3B3YnExcy9GUDFMOFFPZkdDMXIvSWt0eWxmeHRuNFVHSGlkeEpsMTF3VHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ0MDI1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzcxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzcxCmpFUzRoTHlCTGpTYXF1alc5WjJNeitmT0c5ZVQ2Y1IySHE2cm5IVUdGdzAyeFp1eEIwNFBBODJBSVY1RGFmcnlDd2dpd3lJdnBLRk1YZHNSNGs3Q0N3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.371_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDNDVTM4em1nNzlvb2dvbW9RcHhJL0k1OHFzaU93alRZa3N4b2piY1A5amVWb1NIQ1k1Y1dXdWlGbUJlTUpsWTNXeDgvSk0rZ05KbkhDNVYzVGU2bGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ3NjM3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzcyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzcyClg4K2FVZXk5NjZFUTVZSm8vZVBUTXlvSVhUNUxaRm1XWFdSdWJvVm9YazhqN0ErVTR5YWhqZ0l4bVl6UXlIdUt6V2RxODA1ZXQ1bW4zZ0I4VzI2aUR3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.372_x64-setup.exe"
     }
   }
 }
