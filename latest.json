@@ -1,11 +1,11 @@
 {
-  "version": "0.7.374",
-  "notes": "A corner cabinet that isn't square gives both sizes\nA lazy susan or diagonal corner whose width and depth differ now says: a lazy susan corner fills a square corner, so it is as deep as it is wide. This one is 36\" wide and 24\" deep: make them the same. Before, it gave no sizes and did not say what to do.",
-  "pub_date": "2026-12-23T19:40:05.852Z",
+  "version": "0.7.375",
+  "notes": "A changed cabinet size reads the way you say it\nChanging a cabinet's size now reads \"B15: 18\" wide, now B18\" in the Undo list. Before, it read \"Set B15 width 18\", now B18\".",
+  "pub_date": "2026-12-23T21:41:45.071Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCt5V1htOUI4Mlo3aXVFem1sSzNmU1VmbHhwUTJCOE82VEhoKzhLRGxXRndwWm8welJMWDlTQWlnVE1sdW45YzdjT3lDOUltQ25kS0xhUVFaUUdMSlFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU0ODAzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzc0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzc0Cmtna0V3Slc4Y095MThUZDFGNmZCenJVdlVZeVkwRC83RGlMeWVmRUIwZmNlOFZIZWFJRE9mRHBlTEJlWmx5WTRQUkFiTW5mS2oyZ1pTTEZVRTNYZER3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.374_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDZMSGcxQmxIYTJRT2gwclQvdjRhMkNwUDVPMFkwM1g1SnpGRzdONXQrY1hNRUtHRWp2M0VqT2lsWlZKQ2NkS2VSMmV0UmZlYjBRTmRFZmpFZ2I5QkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYyMTAwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzc1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzc1CnVwdXY4U2Q4dmdHS1BYK09Fc3RWZkYwRnh6c3VuSHJzL3paakpXRVhXMzFwZU1BMG1NdFBEcHF0bVVYWXZaVG1iUzdjWVByYXVjbEY1WGEyS2NGVkNRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.375_x64-setup.exe"
     }
   }
 }
