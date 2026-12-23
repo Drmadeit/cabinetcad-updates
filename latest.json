@@ -1,11 +1,11 @@
 {
-  "version": "0.7.358",
-  "notes": "Undo steps name the piece in plain words\nIn the Undo list, adding an upper now reads \"Add W3030 (upper, 30\" wide)\" and a drawer box reads \"(drawer box, ...)\". They used to show the program's own words.\n\"Make this the starting size\" now says who it's for in plain words: upper cabinets, drawer boxes, toe kick ladders, hoods.\nA price, percent or minutes typed with a long tail reads to the thousandth in the Undo list (29.333). The job keeps the full number.",
-  "pub_date": "2026-12-23T03:40:36.668Z",
+  "version": "0.7.359",
+  "notes": "A refused piece is explained in plain words\nAsking for a kind of piece a way of building can't make now answers in plain words: \"That way of building can't make base cabinets yet.\" It used to show the program's own name for it.",
+  "pub_date": "2026-12-23T04:38:49.080Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDkybVR5bXFtUXdyblBldFlmNW8ya0lkK0cyL1R3Q2pnMDFKUG9ZRzhQWmtEcFJ1bm5tSjREQzd0STQzQzE1M09sYnlrWFJtWFRrY2lvMW54M3ErcGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTk3MjM0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzU4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzU4CkhzaFYyUlNFb1Bqa1ZmUFpVRGpkcGZHcFIzUW9BR242M1RpTk9NYXIrZjRvTTZaelhxV3lVTnJwbkh5TVN4S0ZnanFkbnk3N0wvK0hKcUlMY0pQWkFnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.358_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHc1SW5QZEVHaGtMTGJKdWJONktwRTZpbjZrOWZDNXJKRzdSbXhTWkVmY25BVlA0NVJSQ0pOVWN4bzBQSzJQY2U2bUlCNEdCb0M5b2RLZU1zd0svZUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDAwNzI3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzU5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzU5ClZaQWU1ZzNvZGpKMWFuWGFmUE9kTVFDd0xXYTFoYkFLQkxzek5qeW01MW1nbXI5UUNYY00zUkdvZFgyMHF2OENLWEpPZHVUNXpkNFIycnIvNFNTM0RBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.359_x64-setup.exe"
     }
   }
 }
