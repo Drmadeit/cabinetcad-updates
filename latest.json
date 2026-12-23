@@ -1,11 +1,11 @@
 {
-  "version": "0.7.355",
-  "notes": "The cabinet list calls a drawer box a drawer box\nIn the list of cabinets, a drawer box made on its own now reads 18\" drawer box. It used to show the program's own word for it.",
-  "pub_date": "2026-12-23T00:40:43.416Z",
+  "version": "0.7.356",
+  "notes": "A \"not ready\" line names a shop choice's source in plain words\nWhen a program is held for a shop choice that is still a guess, the line now says where the choice comes from in plain words, like \"from Dado-built boxes (shared rules)\". It used to show the program's own word for it.",
+  "pub_date": "2026-12-23T01:40:40.365Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDB3bkpIVFYvakVmenNDcjZJNjdONkVzSGllK0dSTnZiTHQ4eEJQd2J1K2lCaE9kOC9EckVSbjl5TVM4cmJBcmJqa0x5bG95ems4SllzWGJxUHFYcUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTg2NDQxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzU1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzU1CkZydHRYOTFXc0gxc0tlZ2VrSTdLY1gwVEZwMm40VndWMDdvZWt2dkRNc0FRRHg4YXNxOHpOZWR1MGl4cjU4bThjRmRDNG1lOXIxTWxaRjh6TkN3SkNRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.355_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDBONWF4ZFU4Z3ZNaGxBVmM3N1FCaVo4TXYzcFpBMXlFVEptRFJzcUNmMWs5MXkvV2VWRlh4RU9IMEZRSllDY3dUSnZRVUhSSzgrY2dCOU9xQXp0andjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTkwMDM4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzU2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzU2Ci9FNFgyVUdPQytVTVhGOXRlbnBVMWZuSlhFc1pzbkk2eGtIUE9KbWQzaVBLemEyVzV6Uk00UytyRjRuZTVSMSt4LzJLWnI3d0ZIRXpJSGVBS1h4dEJRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.356_x64-setup.exe"
     }
   }
 }
