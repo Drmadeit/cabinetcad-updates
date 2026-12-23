@@ -1,11 +1,11 @@
 {
-  "version": "0.7.356",
-  "notes": "A \"not ready\" line names a shop choice's source in plain words\nWhen a program is held for a shop choice that is still a guess, the line now says where the choice comes from in plain words, like \"from Dado-built boxes (shared rules)\". It used to show the program's own word for it.",
-  "pub_date": "2026-12-23T01:40:40.365Z",
+  "version": "0.7.357",
+  "notes": "A hood setting's help line no longer names a picture file\nThe help line for \"Hood base material\" used to end with the name of a picture file. It now reads in plain words.",
+  "pub_date": "2026-12-23T02:38:58.781Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDBONWF4ZFU4Z3ZNaGxBVmM3N1FCaVo4TXYzcFpBMXlFVEptRFJzcUNmMWs5MXkvV2VWRlh4RU9IMEZRSllDY3dUSnZRVUhSSzgrY2dCOU9xQXp0andjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTkwMDM4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzU2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzU2Ci9FNFgyVUdPQytVTVhGOXRlbnBVMWZuSlhFc1pzbkk2eGtIUE9KbWQzaVBLemEyVzV6Uk00UytyRjRuZTVSMSt4LzJLWnI3d0ZIRXpJSGVBS1h4dEJRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.356_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJOVEVsOGp0b1ZVTGJGMUd6U2Z2OEtEM2NIMUtJbDRjSnUxbUtIZHFKTVROU0J2OFE0eXVSR2xOWGkvSW8vQUxjeDZ3eWl6aVJRbDlFVHdsbEFVb3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTkzNTM3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzU3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzU3CjZvcjhNbktzeUM4ZGIxb2NuR0JtSkQrQXFUUzVERXA4YzlPelJOS1V5R0cxTDZzbi9FTlJ3YXpvOHZKK1JCM2YzNHZzSEtpeFcrQndnNGxyamlZdkRRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.357_x64-setup.exe"
     }
   }
 }
