@@ -1,11 +1,11 @@
 {
-  "version": "0.7.376",
-  "notes": "The bottom drawer box in a frameless stack sits above the cabinet bottom\nIn a frameless drawer stack, the bottom drawer box is now measured from the cabinet's bottom, not from the bottom edge of its front. Before, it was drawn about an inch down into the bottom, and could get a box one size too tall.",
-  "pub_date": "2026-12-23T22:46:26.611Z",
+  "version": "0.7.377",
+  "notes": "A spice rack on the door is drawn on the back of the door\nA spice rack on the door was drawn about an inch out in front of the door, hanging in the room. In 3D it now hangs on the back of the door and reaches into the cabinet, stopping short of the loose shelves.",
+  "pub_date": "2026-12-23T23:42:54.800Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDZHYXNJWnJCT1ZIT2VCRnNKa2c4ZHE4VTdpWFloOGt1MjRXV2dnUkFGZW1YbGVuVkhOa1NrREplQ2RRQnZzS3NhdDZ5dFVOenFSYW8wbFpBLzcyQkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDY1OTg0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzc2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzc2CkhnZUVxNm1rZGVTSndYeExHK0Nzc2JjREc3RVRnYnNtclpUVjNCdGZtSERsMGpMS2ZzcWRCT0VmT0dORGlGZjVWdDgvTCs1eHhna05Zb2JaVC8vTEJ3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.376_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJCN04zaUpkSzhmNm5qWGFJdk9TdnVVSERqRlo0SVFBbjYzcG9mRWNaVWFnMEF6SnM0Rk9CamgveGl3MFp5WHF5R3J5VjBYay9LT2QvemdlN0xGcmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDY5MzcyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzc3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzc3CnBpamZUdFkvQTI0cHQra1BjLyswZ0NRdFNzL0dFQzFIbXdPOFZ2aDJwa2kyTE4wWEdteitkZ0dYcjlzSlYyS1VRNjMwdWw5L2ZScFBFL0JLMWxJSER3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.377_x64-setup.exe"
     }
   }
 }
