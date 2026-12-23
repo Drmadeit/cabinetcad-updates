@@ -1,11 +1,11 @@
 {
-  "version": "0.7.366",
-  "notes": "Putting a setting back, and setting a whole wall, read as a sentence in the Undo list\nA setting put back to its default now reads \"Corbels are cut from: back to the default, for the job\" when its name starts a sentence.\nGrain matching set for a whole wall reads \"Grain matching on fronts: continuous; Fronts match with the run along the wall, for the 3 cabinets on Wall 1\".",
-  "pub_date": "2026-12-23T11:40:44.574Z",
+  "version": "0.7.367",
+  "notes": "Every setting now has a help line\n41 settings that had no help line now say what they are when you hover over them: trash, tray and roll-out pull-outs, sheet dividers, labor times, the saw plan and supplier orders.",
+  "pub_date": "2026-12-23T12:46:12.756Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHhxQkh0dG90Tk5iUnMwU2lIZk0ySUtRSjB5Q0pQa0hROVRtQTREV0NxbW1NaE5XcXBBRHlQei9PTlhPenhZdmluTU4vTlUzT09QWDZSdEduREhaNHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI2MDM4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzY2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzY2ClYwVWR6UXlIWU4rR0NYREZrZnhNT1JCSFJkUURVRzFNZVR6MHNMSldzZ3Rvd1BSTThnK0QyYVdXLzJHVUpubUx0SFJoa1B3VU5pZWtkTHBLV2xBV0R3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.366_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdiemt2cXRuZ0RFeXgvUi9HRjVsK3Z0b0tBejFiU0dmSkU5ZXpCMlI0K2JzTG4zNUtkTlZhRXF0a3NCV0RNYWp1ejlHVWJiNHoxd3ZhcDFXNXB5NEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI5OTcwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzY3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzY3Cm9zQWc0dFlLb1dEVnQzMy9PeFRwVVFXbzFmd21ubUVEVjkxVURuRkdsUHJjbUlaRGI3VlFDTU5LTEtZbkZxbnBLZjVtY0ZzeHRCSFBvYUo1ZElNVUJRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.367_x64-setup.exe"
     }
   }
 }
