@@ -1,11 +1,11 @@
 {
-  "version": "0.7.363",
-  "notes": "A shop with no CNC never sees its saw plan called CNC\nWith \"Cutting on a CNC\" switched off, the Saw plan button's hover hint and the page's title bar now say Saw plan.",
-  "pub_date": "2026-12-23T08:40:22.045Z",
+  "version": "0.7.364",
+  "notes": "The Community page follows the Cabinets switch\nA shop with Cabinets switched off is no longer offered shared cabinets on the Community page.",
+  "pub_date": "2026-12-23T09:43:21.383Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDg2TkcvYzJ2VUplancxcTJWZkJ2RWt4Y0xuaUhDYmYxZTc2ZTcwcnpxNUVTeVVTL3JZRW5KZGd2K2RTdEE2TnJ3dEF1ZWQzMWhPelpOZjZnM1pLTUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDE1MjIwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzYzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzYzCmdMVkFOS2UwLyszZk5QUCtuY1JUZ3A2aHVwZkhPLy9ORUhsczhsVjk2RFo5Wi85Q3lvQ1YvZnFkN3hxN0Q3TmQzUjR1MG5IVnRqbUNvTjlOTGxVTEJnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.363_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDN5QTRlVjE0M05hWmZocXVoRUVkUzlNUlJvMC9LTVF6NldQYWFiSFoveERya0V5T1laU0NRQ0RBd1R2WEJqd1gxUVJpNW5zbkVUNkFWOUg4OElwYUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDE4OTk5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzY0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzY0CjZKSk5jOS9HWi9iTzBHY1hHYzF4clM5Q3VRTk1mMWxrS3YyNCtkTzg1TGVxRUJZbmxvYlFUa2QybVFBaHh6bTFsQnM4S3ppQWI3cWNENFlZUGcwZ0RRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.364_x64-setup.exe"
     }
   }
 }
