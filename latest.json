@@ -1,7 +1,7 @@
 {
   "version": "0.7.381",
   "notes": "A frameless drawer box is drawn centered between the ends\nIn a frameless cabinet, every drawer box and roll-out was drawn 1/2\" to the left, its left side inside the left end. In 3D it now sits in its opening, the same gap to each end.",
-  "pub_date": "2026-12-24T03:57:30.423Z",
+  "pub_date": "2026-12-24T03:59:06.885Z",
   "platforms": {
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRYaGNTdVk0UjIrZG9NVlZWa2RwdUFoSkdHVnhGdGV6UGs1LzNkY0tZeDBRZG9GZ3h5WVdDM3M0eUh2bGJmYm94ZWdBWEVSNVB5Z0xWTUJDZnRyK1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDgzODUyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzgxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzgxCms5bDZ1WmRUZmhpcEJiU01XMjJxUXI1NXNLUjc2UU1jN3Q0SVR1STlmNEQydUkwUFJJb3JVd2tsT0FUUDUrWGMvamE4ZlpCRTBNTk5VeHhaWUZUSUJRPT0K",
