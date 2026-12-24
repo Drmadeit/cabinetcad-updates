@@ -1,11 +1,11 @@
 {
-  "version": "0.7.378",
-  "notes": "An opening split inside another is named the way you point at it\nAn opening split inside an opening split the same way read \"the right, left opening\". It now reads \"the left opening inside the right one\", in messages and in the Undo list.",
-  "pub_date": "2026-12-24T00:41:13.853Z",
+  "version": "0.7.379",
+  "notes": "Roll-outs over a fixed shelf sit on top of the shelf\nIn a frameless cabinet, the lowest roll-out or drawer box in an opening over a fixed shelf was drawn 1/4\" down into the shelf. In 3D it now sits on top of the shelf.",
+  "pub_date": "2026-12-24T01:41:14.370Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDI2dlpaMm5uSWtQOTJhUUJPOUloVzhiWnU4RExwMEpJaVRITWxXbGh1VUM5dHVmb241emxQc2tSaVd1YjQ1YTdNK0hjZjRkY05wVGVuN1RWS1BWcHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDcyODcxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzc4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzc4CnpJM3VxL2dYNWJZMm91b01HTlFabzNvMDcvcXAvNzg0WjZCalYrdXNqSytFandKU2ZhcjdHcmlSZlpyL2kyOHp2a1pDNkxTc1lhalczS0M4c3IrN0RBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.378_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVpNWk4d2hQQXRBT0MzMFJ2Mnh5aW9wVytHNFRrT09Zb3k5Qkk0OHBhYWJLZHFtbHdMcXhIRmhJb2lDYlJnM1FUaEhWMTdUK3lqMGVEVWdzOUFTaHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc2NDcxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzc5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzc5ClNiN2Q0UXQvYjhiL2ZDYnQ4TGF1WjZsUCtiS3pYL0pkSnBETnFZeTZCOWUwVWs1aXZadlovRlVGTTZmcFpSRE1sYStSVGpGbzNwUjRVc3BxellZMENnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.379_x64-setup.exe"
     }
   }
 }
