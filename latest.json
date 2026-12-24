@@ -1,11 +1,11 @@
 {
-  "version": "0.7.377",
-  "notes": "A spice rack on the door is drawn on the back of the door\nA spice rack on the door was drawn about an inch out in front of the door, hanging in the room. In 3D it now hangs on the back of the door and reaches into the cabinet, stopping short of the loose shelves.",
-  "pub_date": "2026-12-23T23:42:54.800Z",
+  "version": "0.7.378",
+  "notes": "An opening split inside another is named the way you point at it\nAn opening split inside an opening split the same way read \"the right, left opening\". It now reads \"the left opening inside the right one\", in messages and in the Undo list.",
+  "pub_date": "2026-12-24T00:41:13.853Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJCN04zaUpkSzhmNm5qWGFJdk9TdnVVSERqRlo0SVFBbjYzcG9mRWNaVWFnMEF6SnM0Rk9CamgveGl3MFp5WHF5R3J5VjBYay9LT2QvemdlN0xGcmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDY5MzcyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzc3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzc3CnBpamZUdFkvQTI0cHQra1BjLyswZ0NRdFNzL0dFQzFIbXdPOFZ2aDJwa2kyTE4wWEdteitkZ0dYcjlzSlYyS1VRNjMwdWw5L2ZScFBFL0JLMWxJSER3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.377_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDI2dlpaMm5uSWtQOTJhUUJPOUloVzhiWnU4RExwMEpJaVRITWxXbGh1VUM5dHVmb241emxQc2tSaVd1YjQ1YTdNK0hjZjRkY05wVGVuN1RWS1BWcHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDcyODcxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzc4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzc4CnpJM3VxL2dYNWJZMm91b01HTlFabzNvMDcvcXAvNzg0WjZCalYrdXNqSytFandKU2ZhcjdHcmlSZlpyL2kyOHp2a1pDNkxTc1lhalczS0M4c3IrN0RBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.378_x64-setup.exe"
     }
   }
 }
