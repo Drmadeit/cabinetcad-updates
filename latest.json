@@ -1,11 +1,11 @@
 {
-  "version": "0.7.382",
-  "notes": "An opening changed to a drawer no longer keeps hidden roll-outs\nRoll-outs set on an opening with doors stayed on the cut list after the opening was changed to a drawer, in the same space as the drawer box, with nothing on the opening's card to take them off. A drawer opening now has no roll-outs. Change it back to doors and they return.",
-  "pub_date": "2026-12-24T04:40:53.163Z",
+  "version": "0.7.383",
+  "notes": "No roll-outs behind a false front\nA false front doesn't open, so nothing behind it can be reached. An opening with a false front no longer offers roll-outs, and roll-outs left on it are not built. Change it back to doors and they return.",
+  "pub_date": "2026-12-24T05:41:20.472Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRUck1KQ1AvVHM1c1pJL0N4WnJwb29ReHB6VlRmZXBlU3poLzRieHVzaDR6M1YrbGo0aFRna0RQUlFUMUJUNVJCTGtMcnpSMGhaQmlFV1plK1JRY0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDg3MjI5CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzgyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzgyCmIxQ0MremY2am5xUms2RHVzcmVSN01jaW5WOUREMG1FTWp4QUQvZVRoMXV2eXpDaFJzUWU1d1Vac2lnd09td1RtTmpsMk81OUkrdFF4QXYxOVRGVUFRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.382_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHkxTnVKRk9aWS96VzZVek1YNjhxdWxGV082U3dpUFh5QnQ4T015dFdaKzdKSUpHbU40TEtlRGs2RzNhMUhXY2RMM0pZbGd3emp4dUEzUVp6Vi9KaHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDkwODc4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzgzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzgzCk50SnFnaXNRS0NTNTRZRkhERThBNEdzejJYRmNhQ05TQkIwb01CZllvbW45MGcxSmVMQjY2dnpod3ljbXBFKzhQcUc5VnNNSTRtWnY1akVXUEpmYkRRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.383_x64-setup.exe"
     }
   }
 }
