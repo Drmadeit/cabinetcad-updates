@@ -1,11 +1,11 @@
 {
-  "version": "0.7.379",
-  "notes": "Roll-outs over a fixed shelf sit on top of the shelf\nIn a frameless cabinet, the lowest roll-out or drawer box in an opening over a fixed shelf was drawn 1/4\" down into the shelf. In 3D it now sits on top of the shelf.",
-  "pub_date": "2026-12-24T01:41:14.370Z",
+  "version": "0.7.380",
+  "notes": "A corner cabinet the wrong size says what size works\nA corner too small for the runs beside it now names the smallest that works: \"a 30\" corner is too small for 24\" deep runs. Make it 33\" or bigger\", and points at the setting for how deep those runs are.",
+  "pub_date": "2026-12-24T02:41:50.080Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVpNWk4d2hQQXRBT0MzMFJ2Mnh5aW9wVytHNFRrT09Zb3k5Qkk0OHBhYWJLZHFtbHdMcXhIRmhJb2lDYlJnM1FUaEhWMTdUK3lqMGVEVWdzOUFTaHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc2NDcxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzc5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzc5ClNiN2Q0UXQvYjhiL2ZDYnQ4TGF1WjZsUCtiS3pYL0pkSnBETnFZeTZCOWUwVWs1aXZadlovRlVGTTZmcFpSRE1sYStSVGpGbzNwUjRVc3BxellZMENnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.379_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDIzaVlLM205VUc1VU9WQkpNTEJJYWZ6enRsNDVtUUF0aHhmeW9CTWRoZnh4V0h0cUxPWnZGZ2U1MW1MWG5UK3NkQ2t0NG11bGgzQVpMWStZcVAzVlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDgwMTA3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzgwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzgwCmowRmhSYVdta3JKM3BJTnN4YnFmQlhlVFNLWFpjNmxJcndVRWU3cTZQT3R3VXlubXlPb3R1RVFIV0U2ZmZRRmdCQ09zYWEyZkUyMFZqSlZTUGVKZ0F3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.380_x64-setup.exe"
     }
   }
 }
