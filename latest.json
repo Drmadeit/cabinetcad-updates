@@ -1,11 +1,11 @@
 {
-  "version": "0.7.380",
-  "notes": "A corner cabinet the wrong size says what size works\nA corner too small for the runs beside it now names the smallest that works: \"a 30\" corner is too small for 24\" deep runs. Make it 33\" or bigger\", and points at the setting for how deep those runs are.",
-  "pub_date": "2026-12-24T02:41:50.080Z",
+  "version": "0.7.381",
+  "notes": "A frameless drawer box is drawn centered between the ends\nIn a frameless cabinet, every drawer box and roll-out was drawn 1/2\" to the left, its left side inside the left end. In 3D it now sits in its opening, the same gap to each end.",
+  "pub_date": "2026-12-24T03:57:30.423Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDIzaVlLM205VUc1VU9WQkpNTEJJYWZ6enRsNDVtUUF0aHhmeW9CTWRoZnh4V0h0cUxPWnZGZ2U1MW1MWG5UK3NkQ2t0NG11bGgzQVpMWStZcVAzVlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDgwMTA3CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzgwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzgwCmowRmhSYVdta3JKM3BJTnN4YnFmQlhlVFNLWFpjNmxJcndVRWU3cTZQT3R3VXlubXlPb3R1RVFIV0U2ZmZRRmdCQ09zYWEyZkUyMFZqSlZTUGVKZ0F3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.380_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDRYaGNTdVk0UjIrZG9NVlZWa2RwdUFoSkdHVnhGdGV6UGs1LzNkY0tZeDBRZG9GZ3h5WVdDM3M0eUh2bGJmYm94ZWdBWEVSNVB5Z0xWTUJDZnRyK1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDgzODUyCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzgxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzgxCms5bDZ1WmRUZmhpcEJiU01XMjJxUXI1NXNLUjc2UU1jN3Q0SVR1STlmNEQydUkwUFJJb3JVd2tsT0FUUDUrWGMvamE4ZlpCRTBNTk5VeHhaWUZUSUJRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.381_x64-setup.exe"
     }
   }
 }
