@@ -1,11 +1,11 @@
 {
-  "version": "0.7.383",
-  "notes": "No roll-outs behind a false front\nA false front doesn't open, so nothing behind it can be reached. An opening with a false front no longer offers roll-outs, and roll-outs left on it are not built. Change it back to doors and they return.",
-  "pub_date": "2026-12-24T05:41:20.472Z",
+  "version": "0.7.384",
+  "notes": "No loose shelf with roll-outs, and the blind drawer slide hangs on the panel\nAn opening with roll-outs no longer gets an adjustable shelf when its shelves are left on auto. The shelf was drawn through the roll-outs. A new setting, Adjustable shelves in an opening with roll-outs, turns them back on, and a number of shelves you set yourself always stands.\nA frameless blind corner base now comes with its drawer slide on the blind panel and a rear bracket. It came with a partition. The partition is still a choice under Blind corner drawer slide (frameless).",
+  "pub_date": "2026-12-25T22:05:29.809Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHkxTnVKRk9aWS96VzZVek1YNjhxdWxGV082U3dpUFh5QnQ4T015dFdaKzdKSUpHbU40TEtlRGs2RzNhMUhXY2RMM0pZbGd3emp4dUEzUVp6Vi9KaHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDkwODc4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzgzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzgzCk50SnFnaXNRS0NTNTRZRkhERThBNEdzejJYRmNhQ05TQkIwb01CZllvbW45MGcxSmVMQjY2dnpod3ljbXBFKzhQcUc5VnNNSTRtWnY1akVXUEpmYkRRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.383_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdqWXUzdnNFbU14V290SC9pN0JtRjA4QnUvb21yK09yUFFFQlZNM25ia05XR0tiM1pKZ2ZxbllmS3pnbjJNOUU3TkxHZGhvckRRckNzQWJLd1ZqZ1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjM2MzI4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzg0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzg0CnJ0U2FYeDhGTVdhSDdraERrQkwvOTZMbE80OUNxQmIxWGZXVmtuNGNLKys2b2NzNHFZdFFWL2RvWmN2SklVVUFiU0NmdkVJV3BvM3h0OXl2VVRyaURnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.384_x64-setup.exe"
     }
   }
 }
