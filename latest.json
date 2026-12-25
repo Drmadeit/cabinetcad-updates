@@ -1,11 +1,11 @@
 {
-  "version": "0.7.385",
-  "notes": "Wide dados are cut, and edge rabbets no longer leave a fin\nA dado or rabbet wider than two passes of the bit is now cut. It was held with \"more than two bit-widths wide, which isn't supported yet\", so a box of 3/4\" material, and drawer boxes of 3/4\", could not get a program.\nA rabbet on the edge of a part, wider than one and a half times the bit (a 5/8\" rabbet with a 3/8\" bit), left a fin about 1/16\" wide standing down its middle. It now gets passes up the middle, so the rabbet is cleared.\nThis changes G-code. Air-cut the next program before cutting material.",
-  "pub_date": "2026-12-25T22:53:06.680Z",
+  "version": "0.7.386",
+  "notes": "Two accessory messages read right\n\"Peg board for dishes doesn't go in a tall cabinet.\" It said \"don't\".\n\"Roll-out shelves: they go behind a door, and this cabinet has no door opening.\" It said \"it goes\".",
+  "pub_date": "2026-12-25T23:39:24.779Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVnbFlvRGFISmVlcDBGbGQyVjFUNU92QkNiNk9hYk1JM2VCSm1kUnQ3aGxIM3F1SFhzUmR1eDBINmo3L2FSeWhwek9IVjhweHdZT1hobEh3WWJ6Z2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjM5MTg1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzg1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzg1ClRoVlQ1ZjZxOUdPVThXYzF2T2pqR3d6TjQ2b1BqeHZRMHJvUStPNVZzcUFjU245T1ZrdjFVNzdpZ0w3c2pxNC94NHJlbmdUMlEveGRXY2gwK2lJY0FBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.385_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJkcm5jNFVDZ25LUEZQVlZ2K0l0cHppQjdISTRwMHRsMkRFUDMxSlIyVEdwbytaTnhSQ0ovYi9TbVE3RXo2amtwcUZoaVVUaHpncDhyM1hoRXV2SlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjQxOTYzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzg2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzg2Ck95MmR4a1hhQjdtQjBidDJkQjdTcW9oTWhWUlRtN1JTanpDYnV1VDUyU2lHRUNpME1RR0lmMWdtK2N1SC9aaXJLaDd3SVdVWXlPaWJuZ1Q2K295YkNBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.386_x64-setup.exe"
     }
   }
 }
