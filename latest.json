@@ -1,11 +1,11 @@
 {
-  "version": "0.7.391",
-  "notes": "Drawer box builder: making several alike no longer warns about roll-outs\nIn the Drawer box builder, asking for two or more of a box no longer says the roll-outs don't fit in the opening. That message is for roll-outs stacked behind one door, and the builder's count is how many boxes to make.\nThe picture shows one box for the line, as it does for a single box. The copies were being drawn stacked through each other.\nSizes, the cut list and the slide count are unchanged.",
-  "pub_date": "2026-12-26T04:45:16.868Z",
+  "version": "0.7.392",
+  "notes": "A clearer message when an end already has a panel on it\nPutting a skin or a panel on an end that already has one now reads right: \"B24 already has an end panel on its left end.\" It used to say \"a end panel, left on its left end\".\nNothing else changed: sizes, cut lists and programs are the same.",
+  "pub_date": "2026-12-26T08:39:54.667Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDViQWxKb0lvdXdRTXhvdXg3bzM5QklVN1NwUENYV21rWVV1QmJGeURNekIxVWJib1I2ejA4cStWVHEwYnBZei9Zc1FDTmxKTW1FajBNdHhpTnlmOXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjYwMzE1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzkxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzkxCkZpU1g3MVlEZ1JjOGl0ZmdxTER6My82RnBoUUY3MmFjOUxENTl2V1lxV1pza1daV1d2ZnVTeXRSSzJETGpJbzIrS3RIbjZxVzBPb2tzYTkxZjlrZ0J3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.391_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHpXTlI4Rmgvc3VIRkFOSDh3Z1ZkdEFyR2tVcVVHS01pT3ZrTHdGWkhBelFTYXdMcUpOV1Rvc1lkYnl5QlRoME5wczJRYkRLekI1UmpmQUxZUjErVWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjc0MzkzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzkyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzkyClJxamZyVzkxNnlGQ2pRUER5cnY5VlI1UjV5TkRzVDlUdWIyK1VrREFFVWhIN0x1MUY2UVJNa2VOeGhjZTVmdjJoalFQcHZRb001dWZQSlAxalh1UkFnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.392_x64-setup.exe"
     }
   }
 }
