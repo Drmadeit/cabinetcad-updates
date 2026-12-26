@@ -1,11 +1,11 @@
 {
-  "version": "0.7.393",
-  "notes": "Quotes and change orders: long names and addresses stay on the page\nA long shop name on a quote or change order now goes onto a second line. It used to run off the page and over the word QUOTE.\nA long customer name or address stays on its own side of the page, so it no longer runs under the date and job name.\nA change order now says \"an 18\" base cabinet\", not \"a 18\" base cabinet\".\nNo prices, sizes, cut lists or programs changed.",
-  "pub_date": "2026-12-26T12:41:41.800Z",
+  "version": "0.7.394",
+  "notes": "Install packet: the truck list stays on the page\nOn the install packet's truck list, a long hardware bag line now goes onto more lines. It used to run off the right edge of the page and would have been cut off in print.\nA second room made from the same ready-made layout is now numbered (\"Single wall 2\"), so no two install pages or quote lines share a name.\nNo sizes, cut lists or programs changed.",
+  "pub_date": "2026-12-26T14:41:17.049Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCt0QnpTb3Y3RjVnakpTOFlIbUc0bzJ6aCtieTlsb1F6ZEEwNlFid1FQdU42NE5YVmFLcDdwUVJDL29pNllQelczZ0paSjJDL3prRUp2cHFDU1ZkS3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjg4OTAwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzkzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzkzCnRRNzNDRlJrVkJ4dFRiakJoZzI5MEpPZzhEYmo4ZWVRM1dtdVBiajN2TUgyK1N6emFuSjU3TVljMjF2RFAzWURxVzAzTHF5ZFlGdzVKaWlYSVcyZ0J3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.393_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFzdXNFMlVYUyt0bVByU0Z0U3RmUkdyd3RZYmJOaWNQSUxjYlYvNThxLzgyMlNOcy9xSXFncUlDUmhRMVBvTWlVQlUvMEtCbENra3ZQcklLZzgxQXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjk2MDc1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzk0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzk0CjdmNXQ3clVxdGVRRFZsMmxPM3FCaXJQVGxtSGJUWkc0TnJ5NSthK3ltLzNlOW1RdXIwc1VnZ2VSQkZZMGt5TmxvRUdEaFBLSkp5OExRbVhFRnVmY0R3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.394_x64-setup.exe"
     }
   }
 }
