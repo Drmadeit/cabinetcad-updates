@@ -1,13 +1,13 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.7.389 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.389_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.7.390 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.390_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.7.389: Corner cabinet doors get their pulls on the purchase list
+What's new in 0.7.390: Build sheets read right for roll-outs, pull-outs and fixed shelves
 
-- A corner cabinet's doors now carry a pull or knob on the hardware and purchase lists, like every other door. They had hinges and no pulls, so a kitchen's order came up short.
-- A lazy susan's folding pair gets one pull, on the door that folds. A diagonal corner's door gets one, and an angled pair gets one each.
-- The build sheet has a step for it. The holes are not placed or drilled on the CNC for corner doors: drill them by hand, and the cabinet says so when your other fronts are drilled on the CNC.
+- Roll-outs added as an accessory are called roll-outs on the build sheet, with their own step. They were counted as drawer boxes, so a base with one drawer said to put the drawer front on the drawer boxes.
+- A trash or tray pull-out gets its own steps, and its door is screwed to the front of the pull-out. The sheet used to say to drill hinge cups and hang that door.
+- Two fixed shelves read as both fixed shelves, and one as the fixed shelf.
 
 ---
 For invited testers. © David Reyna. All rights reserved: no license is given to copy, share or change this software.
