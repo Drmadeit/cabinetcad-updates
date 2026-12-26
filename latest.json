@@ -1,11 +1,11 @@
 {
-  "version": "0.7.388",
-  "notes": "Part codes for accessories read right, and a pantry's doors say upper and lower\nAccessory parts are numbered by the part: B24TD2 for Tray Divider 2 (it was B24TD1-2), B24RO2SideL for the second roll-out's left side (it was B24ROSL1-2).\nA back and a bottom of the same thing no longer share a code: B24TDBack and B24TDBot for the trash drawer.\nA pantry's two pairs of doors are named Upper left door, Lower left door and so on, with codes like P2484TopLDoor and P2484BotLDoor. Both pairs were called Left door and Right door.",
-  "pub_date": "2026-12-26T01:44:07.974Z",
+  "version": "0.7.389",
+  "notes": "Corner cabinet doors get their pulls on the purchase list\nA corner cabinet's doors now carry a pull or knob on the hardware and purchase lists, like every other door. They had hinges and no pulls, so a kitchen's order came up short.\nA lazy susan's folding pair gets one pull, on the door that folds. A diagonal corner's door gets one, and an angled pair gets one each.\nThe build sheet has a step for it. The holes are not placed or drilled on the CNC for corner doors: drill them by hand, and the cabinet says so when your other fronts are drilled on the CNC.",
+  "pub_date": "2026-12-26T02:44:50.097Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJ5ek5ZbEJNellEWE5FcXF4RXY0UVVvTWYrQnpBajY4M1dPR0NGZDZpRlpFa2syT2FUMWZpaW1sdEpGK2RxVmIzUS9UR1k2T2tkTTBiOTl4am5aSVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjQ5NDQ1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzg4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzg4CjJ1K24zU0JYT2NtNG1Xb2JkNGczM3AwblBZeUt1NEx5YUg3NVdhQnNNWFhIVXpBeEVidVp3U0VZSUdkZllXbjhPYWU2akxTb0VMOStvdC9IVFRCS0FRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.388_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDg2VXFpaFBSSnFZMnF3b0ZldWR4eHJjc0w3clIwaklBNi8zdEU1UWgwMzhYVnpOOEVtSDFaQW42aFFxMFFhNlJnaHJtenQ0RWZ5eE9ZVy93UkE4THdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjUzMDg4CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzg5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzg5CjRTYWNTUUJ5R0MxdkVibnBaMS9rb2wwaitVZGVLZTJjSHhzY1U1MHBrazVORnViT2ZWeVVWa0c1NG9ST1orWmJWS0dnVnpicjNVNkp3Zm45RllGMEFnPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.389_x64-setup.exe"
     }
   }
 }
