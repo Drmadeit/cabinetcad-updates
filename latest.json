@@ -1,11 +1,11 @@
 {
-  "version": "0.7.392",
-  "notes": "A clearer message when an end already has a panel on it\nPutting a skin or a panel on an end that already has one now reads right: \"B24 already has an end panel on its left end.\" It used to say \"a end panel, left on its left end\".\nNothing else changed: sizes, cut lists and programs are the same.",
-  "pub_date": "2026-12-26T08:39:54.667Z",
+  "version": "0.7.393",
+  "notes": "Quotes and change orders: long names and addresses stay on the page\nA long shop name on a quote or change order now goes onto a second line. It used to run off the page and over the word QUOTE.\nA long customer name or address stays on its own side of the page, so it no longer runs under the date and job name.\nA change order now says \"an 18\" base cabinet\", not \"a 18\" base cabinet\".\nNo prices, sizes, cut lists or programs changed.",
+  "pub_date": "2026-12-26T12:41:41.800Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHpXTlI4Rmgvc3VIRkFOSDh3Z1ZkdEFyR2tVcVVHS01pT3ZrTHdGWkhBelFTYXdMcUpOV1Rvc1lkYnl5QlRoME5wczJRYkRLekI1UmpmQUxZUjErVWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjc0MzkzCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzkyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzkyClJxamZyVzkxNnlGQ2pRUER5cnY5VlI1UjV5TkRzVDlUdWIyK1VrREFFVWhIN0x1MUY2UVJNa2VOeGhjZTVmdjJoalFQcHZRb001dWZQSlAxalh1UkFnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.392_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUCt0QnpTb3Y3RjVnakpTOFlIbUc0bzJ6aCtieTlsb1F6ZEEwNlFid1FQdU42NE5YVmFLcDdwUVJDL29pNllQelczZ0paSjJDL3prRUp2cHFDU1ZkS3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjg4OTAwCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzkzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzkzCnRRNzNDRlJrVkJ4dFRiakJoZzI5MEpPZzhEYmo4ZWVRM1dtdVBiajN2TUgyK1N6emFuSjU3TVljMjF2RFAzWURxVzAzTHF5ZFlGdzVKaWlYSVcyZ0J3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.393_x64-setup.exe"
     }
   }
 }
