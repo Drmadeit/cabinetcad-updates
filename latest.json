@@ -1,11 +1,11 @@
 {
-  "version": "0.7.394",
-  "notes": "Install packet: the truck list stays on the page\nOn the install packet's truck list, a long hardware bag line now goes onto more lines. It used to run off the right edge of the page and would have been cut off in print.\nA second room made from the same ready-made layout is now numbered (\"Single wall 2\"), so no two install pages or quote lines share a name.\nNo sizes, cut lists or programs changed.",
-  "pub_date": "2026-12-26T14:41:17.049Z",
+  "version": "0.7.395",
+  "notes": "Build sheets: the parts table stays on the page\nOn a build sheet, a part with several labels no longer pushes the last column past the edge of the page. The part's name, labels, material and banding now go onto more lines when they need to.\nThe number, count, size and thickness still stay on one line each. The phone is unchanged.\nNo sizes, cut lists or programs changed.",
+  "pub_date": "2026-12-26T15:38:48.014Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDFzdXNFMlVYUyt0bVByU0Z0U3RmUkdyd3RZYmJOaWNQSUxjYlYvNThxLzgyMlNOcy9xSXFncUlDUmhRMVBvTWlVQlUvMEtCbENra3ZQcklLZzgxQXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjk2MDc1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzk0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzk0CjdmNXQ3clVxdGVRRFZsMmxPM3FCaXJQVGxtSGJUWkc0TnJ5NSthK3ltLzNlOW1RdXIwc1VnZ2VSQkZZMGt5TmxvRUdEaFBLSkp5OExRbVhFRnVmY0R3PT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.394_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVEWWV2a2lFOTlDRjg2UXZ6TGxiV0pES2hiYUc3aTdyOVFlUE1hTmFGR2ZKbWo1bjl0clUwdTMzRnB4RytqdWFXcUk3c09FdlhrS0tXZTYvMGNJMkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjk5NTI2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzk1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzk1CjE0eElvbGlqTkFMeVUveksrMVE0TXA3NjhTbDFJUDEvOWg5UGxLUXl4TjJhd2Y4TUMwcExkMWMwd2h6UFZUeitVQTE4YXlYYWV6MGVrNmlQTkNuOERBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.395_x64-setup.exe"
     }
   }
 }
