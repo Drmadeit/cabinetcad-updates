@@ -1,11 +1,11 @@
 {
-  "version": "0.7.390",
-  "notes": "Build sheets read right for roll-outs, pull-outs and fixed shelves\nRoll-outs added as an accessory are called roll-outs on the build sheet, with their own step. They were counted as drawer boxes, so a base with one drawer said to put the drawer front on the drawer boxes.\nA trash or tray pull-out gets its own steps, and its door is screwed to the front of the pull-out. The sheet used to say to drill hinge cups and hang that door.\nTwo fixed shelves read as both fixed shelves, and one as the fixed shelf.",
-  "pub_date": "2026-12-26T03:40:53.028Z",
+  "version": "0.7.391",
+  "notes": "Drawer box builder: making several alike no longer warns about roll-outs\nIn the Drawer box builder, asking for two or more of a box no longer says the roll-outs don't fit in the opening. That message is for roll-outs stacked behind one door, and the builder's count is how many boxes to make.\nThe picture shows one box for the line, as it does for a single box. The copies were being drawn stacked through each other.\nSizes, the cut list and the slide count are unchanged.",
+  "pub_date": "2026-12-26T04:45:16.868Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDJ4ZGUvM2VhNW44eUJhYnRPRFR2MHdRQzZDUFgzRlFJNFJZN00xVXRteTBVaEM2TFdpMGlrZEVnd21YN0grUkI5OXF4OVlxQlRVNXVHZWg1L1JkTWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjU2NDUxCWZpbGU6Q2FiaW5ldENBRF8wLjcuMzkwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzkwCm92aFROYnFNd0o5VHJqMm01TlR3M0FzUGtGdHV3SExibEFiSVdCVjRHb1FBbi9zRXBuWmdLREcrVE1mdnpIeTlpUytQQTJYRmVkaG5NS2xHZnU3RERnPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.390_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDViQWxKb0lvdXdRTXhvdXg3bzM5QklVN1NwUENYV21rWVV1QmJGeURNekIxVWJib1I2ejA4cStWVHEwYnBZei9Zc1FDTmxKTW1FajBNdHhpTnlmOXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjYwMzE1CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzkxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzkxCkZpU1g3MVlEZ1JjOGl0ZmdxTER6My82RnBoUUY3MmFjOUxENTl2V1lxV1pza1daV1d2ZnVTeXRSSzJETGpJbzIrS3RIbjZxVzBPb2tzYTkxZjlrZ0J3PT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.391_x64-setup.exe"
     }
   }
 }
