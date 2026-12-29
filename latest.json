@@ -1,11 +1,11 @@
 {
-  "version": "0.7.395",
-  "notes": "Build sheets: the parts table stays on the page\nOn a build sheet, a part with several labels no longer pushes the last column past the edge of the page. The part's name, labels, material and banding now go onto more lines when they need to.\nThe number, count, size and thickness still stay on one line each. The phone is unchanged.\nNo sizes, cut lists or programs changed.",
-  "pub_date": "2026-12-26T15:38:48.014Z",
+  "version": "0.7.396",
+  "notes": "Sketchpad is always there\nSketchpad can no longer be put away. \"What do you make?\" now asks three things: Cabinets, Range hoods and Cutting on a CNC. The Furniture and anything else tick is gone.\nIf you had unticked it, Sketchpad is back on Home and in the page tabs the next time you open CabinetCAD.\nNo sizes, cut lists or programs changed.",
+  "pub_date": "2026-12-29T02:42:56.588Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDVEWWV2a2lFOTlDRjg2UXZ6TGxiV0pES2hiYUc3aTdyOVFlUE1hTmFGR2ZKbWo1bjl0clUwdTMzRnB4RytqdWFXcUk3c09FdlhrS0tXZTYvMGNJMkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjk5NTI2CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzk1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzk1CjE0eElvbGlqTkFMeVUveksrMVE0TXA3NjhTbDFJUDEvOWg5UGxLUXl4TjJhd2Y4TUMwcExkMWMwd2h6UFZUeitVQTE4YXlYYWV6MGVrNmlQTkNuOERBPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.395_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDgvTnhXUlh5WDJBSVVIZHFCSjF6d01PVyt0dG9VK3J5ZnVoSmVmN1Z4ZXRXQmpjcWFGWTdIZVFIUmk5cmxTNEc5dXJzakgydUkzakZqTnljLzZkUkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTEyMTc0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzk2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzk2ClRmSWFqakR0d1A4SzlacHRKd2s1SGZ2MG5PbGJvQjcyUjZucHkzZjhCQ1ZrQ2JnNWk2S1FWcXlzUEhvVFhxamJxSGFVeDRINmttd09WNTZaaU1hL0RRPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.396_x64-setup.exe"
     }
   }
 }
