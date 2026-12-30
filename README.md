@@ -1,12 +1,13 @@
 # CabinetCAD
 
-**[Download CabinetCAD 0.7.396 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.396_x64-setup.exe)**, then double-click it.
+**[Download CabinetCAD 0.7.397 for Windows](https://github.com/Drmadeit/cabinetcad-updates/raw/main/CabinetCAD_0.7.397_x64-setup.exe)**, then double-click it.
 It installs just for you (no administrator needed). Once it's installed, CabinetCAD tells you when a new version is ready.
 
-What's new in 0.7.396: Sketchpad is always there
+What's new in 0.7.397: The sample kitchens are the place to try things
 
-- Sketchpad can no longer be put away. "What do you make?" now asks three things: Cabinets, Range hoods and Cutting on a CNC. The Furniture and anything else tick is gone.
-- If you had unticked it, Sketchpad is back on Home and in the page tabs the next time you open CabinetCAD.
+- The Practice job button is gone from Home. The three sample kitchens in Your jobs do the same thing: open one, change anything, and nothing is kept unless you save it.
+- The first time CabinetCAD opens on a device, the button reads "Start with a sample kitchen" and opens the first sample.
+- Typing "practice", "example", "demo" or "how do I start" in the search box finds the sample kitchens.
 - No sizes, cut lists or programs changed.
 
 ---

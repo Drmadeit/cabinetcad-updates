@@ -1,11 +1,11 @@
 {
-  "version": "0.7.396",
-  "notes": "Sketchpad is always there\nSketchpad can no longer be put away. \"What do you make?\" now asks three things: Cabinets, Range hoods and Cutting on a CNC. The Furniture and anything else tick is gone.\nIf you had unticked it, Sketchpad is back on Home and in the page tabs the next time you open CabinetCAD.\nNo sizes, cut lists or programs changed.",
-  "pub_date": "2026-12-29T02:42:56.588Z",
+  "version": "0.7.397",
+  "notes": "The sample kitchens are the place to try things\nThe Practice job button is gone from Home. The three sample kitchens in Your jobs do the same thing: open one, change anything, and nothing is kept unless you save it.\nThe first time CabinetCAD opens on a device, the button reads \"Start with a sample kitchen\" and opens the first sample.\nTyping \"practice\", \"example\", \"demo\" or \"how do I start\" in the search box finds the sample kitchens.\nNo sizes, cut lists or programs changed.",
+  "pub_date": "2026-12-30T21:09:06.558Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUDgvTnhXUlh5WDJBSVVIZHFCSjF6d01PVyt0dG9VK3J5ZnVoSmVmN1Z4ZXRXQmpjcWFGWTdIZVFIUmk5cmxTNEc5dXJzakgydUkzakZqTnljLzZkUkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTEyMTc0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzk2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzk2ClRmSWFqakR0d1A4SzlacHRKd2s1SGZ2MG5PbGJvQjcyUjZucHkzZjhCQ1ZrQ2JnNWk2S1FWcXlzUEhvVFhxamJxSGFVeDRINmttd09WNTZaaU1hL0RRPT0K",
-      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.396_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaWdXb0xtZ0ZnUHdZUFJGL2FJQ2Vxc0FacGRDejI3NmZ5V1k3ZGEzc0paMGduSGNsVTk5UFdXWjFkZU8vNjJmblloMGdESUVpbHpIcEgwWFlPeTlrRkhORnRXMzJKV3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjY0OTQ0CWZpbGU6Q2FiaW5ldENBRF8wLjcuMzk3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzk3ClgyaXltOWVWSGRwaFlXc1ZRRGVuazcxOThJclJsMCtVV2ZUclZIeldZQUdtNm9RUVVYcTZMZW1zR2VDdkZCRUd4YmlUOWUxM3I1TVZTZmN6dWJUa0FBPT0K",
+      "url": "https://raw.githubusercontent.com/Drmadeit/cabinetcad-updates/main/CabinetCAD_0.7.397_x64-setup.exe"
     }
   }
 }
